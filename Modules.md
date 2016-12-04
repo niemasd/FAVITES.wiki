@@ -1,12 +1,12 @@
 As mentioned in the FAVITES description, the simulation process was broken down into a series of interactions between abstract modules, and the user has the freedom to choose which implementation of each module to use (or to implement a module from scratch, if need be) to fully customize the simulation process.
 
 ## List of Modules
-* [ContactNetwork](./Module:-ContactNetwork)
-* [ContactNetworkEdge](./Module:-ContactNetworkEdge)
-* [ContactNetworkNode](./Module:-ContactNetworkNode)
-* [Driver](./Module:-Driver)
-* [EndCriteria](./Module:-EndCriteria)
-* NodeEvolution
+* [ContactNetwork](Module:-ContactNetwork)
+* [ContactNetworkEdge](Module:-ContactNetworkEdge)
+* [ContactNetworkNode](Module:-ContactNetworkNode)
+* [Driver](Module:-Driver)
+* [EndCriteria](Module:-EndCriteria)
+* [NodeEvolution](Module:-NodeEvolution)
 * NodeSample
 * PostValidation
 * SeedSelection
