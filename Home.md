@@ -26,9 +26,9 @@ To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Each
     ```
 
 ## Usage
-To run FAVITES, you can use ``run_favites.py``. You can print out a help message listing the arguments using ``run_favites.py -h`` or ``run_favites.py --help``.
+To run FAVITES, you can use [run_favites.py](../blob/master/run_favites.py). You can print out a help message listing the arguments using ``run_favites.py -h`` or ``run_favites.py --help``.
 
-We have also included a small example contact network that you can use to test FAVITES. Below is an example in which we run FAVITES on ``test/example_contact_network.txt`` using defaults for everything possible, using the ``EndCriteria_Transmissions`` module (ending after 2 transmission events), and using a fixed transmission time delta of 10:
+We have also included a small example contact network that you can use to test FAVITES. Below is an example in which we run FAVITES on [test/example_contact_network.txt](../blob/master/test/example_contact_network.txt) using defaults for everything possible, using the [EndCriteria_Transmissions](../blob/master/EndCriteria_Transmissions.py) module (ending after 2 transmission events), and using a fixed transmission time delta of 10:
 
 ```
 run_favites.py --ContactNetworkFile=test/example_contact_network.txt --EndCriteriaModule=Transmissions --EndTransmissions=2 --FixedTransmissionTimeDelta=10
