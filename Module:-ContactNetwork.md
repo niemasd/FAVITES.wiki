@@ -3,7 +3,7 @@ The ContactNetwork module stores (and manipulates) the inputted contact network.
 ## List of Implementations
 * **[ContactNetwork_NetworkX](../blob/master/ContactNetwork_NetworkX.py)**
     * Implements the ContactNetwork module using the [NetworkX](https://networkx.github.io/) Python package
-    * Uses the [ContactNetworkEdge_NetworkX]((../blob/master/ContactNetworkEdge_NetworkX) implementation of the ContactNetworkEdge module
-    * Uses the [ContactNetworkNode_NetworkX]((../blob/master/ContactNetworkNode_NetworkX) implementation of the ContactNetworkNode module
+    * Uses the [ContactNetworkEdge_NetworkX](../blob/master/ContactNetworkEdge_NetworkX) implementation of the ContactNetworkEdge module
+    * Uses the [ContactNetworkNode_NetworkX](../blob/master/ContactNetworkNode_NetworkX) implementation of the ContactNetworkNode module
     * Requirements:
         * [NetworkX](https://networkx.github.io/)
