@@ -9,7 +9,7 @@ As mentioned in the FAVITES description, the simulation process was broken down 
 * [NodeEvolution](./Module:-NodeEvolution)
 * [NodeSample](./Module:-NodeSample)
 * [PostValidation](./Module:-PostValidation)
-* SeedSelection
+* [SeedSelection](./Module:-SeedSelection)
 * SeedSequence
 * SourceSample
 * TransmissionNodeSample
