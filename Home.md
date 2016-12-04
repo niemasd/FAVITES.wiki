@@ -5,7 +5,8 @@
 * [Requirements](#requirements)
 * [Usage](#usage)
 * [General Workflow](./General-Workflow)
-* [Contact Network Input Format](Contact-Network-Input-Format)
+* [Contact Network Input Format](./Contact-Network-Input-Format)
+* [Modules](./Modules)
 
 ## Installing
 Simply clone the [FAVITES git repository](https://github.com/niemasd/FAVITES.git) to the desired location on your machine.
