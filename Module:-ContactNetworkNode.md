@@ -1,4 +1,4 @@
-The ContactNetworkNode module represents an node in the [ContactNetwork](./Module:-ContactNetwork) module. See the [source code](../blob/master/modules/ContactNetworkNode.py) to see what is defined by the abstract class.
+The **ContactNetworkNode** module represents an node in the [ContactNetwork](./Module:-ContactNetwork) module. See the [source code](../blob/master/modules/ContactNetworkNode.py) to see what is defined by the abstract class.
 
 ## List of Implementations
 * **[ContactNetworkNode_NetworkX](../blob/master/modules/ContactNetworkNode_NetworkX.py)**
