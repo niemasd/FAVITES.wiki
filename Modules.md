@@ -5,7 +5,7 @@ As mentioned in the FAVITES description, the simulation process was broken down 
 * [ContactNetworkEdge](./Module:-ContactNetworkEdge)
 * [ContactNetworkNode](./Module:-ContactNetworkNode)
 * [Driver](./Module:-Driver)
-* EndCriteria
+* [EndCriteria](./Module:-EndCriteria)
 * NodeEvolution
 * NodeSample
 * PostValidation
