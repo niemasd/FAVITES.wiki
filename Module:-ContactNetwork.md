@@ -1,4 +1,4 @@
-The ContactNetwork module stores (and manipulates) the inputted contact network. See the [source code](../blob/master/modules/ContactNetwork.py) to see what is defined by the abstract class.
+The **ContactNetwork** module stores (and manipulates) the inputted contact network. See the [source code](../blob/master/modules/ContactNetwork.py) to see what is defined by the abstract class.
 
 ## List of Implementations
 * **[ContactNetwork_NetworkX](../blob/master/modules/ContactNetwork_NetworkX.py)**
