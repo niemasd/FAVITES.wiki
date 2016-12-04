@@ -2,7 +2,7 @@ As mentioned in the FAVITES description, the simulation process was broken down 
 
 ## List of Modules
 * [ContactNetwork](./Module:-ContactNetwork)
-* ContactNetworkEdge
+* [ContactNetworkEdge](./Module:-ContactNetworkEdge)
 * ContactNetworkNode
 * Driver
 * EndCriteria
