@@ -16,7 +16,7 @@ git clone https://github.com/niemasd/FAVITES.git
 ```
 
 ## Requirements
-To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Each module implementation may have its own additional dependencies (see below). To guarantee that your setup works with *all* module implementations, here is a comprehensive list of dependencies across all current module implementations:
+To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Each module implementation may have its own additional dependencies (see corresponding module pages for more info). To guarantee that your setup works with *all* module implementations, here is a comprehensive list of dependencies across all current module implementations:
 * [DendroPy](http://www.dendropy.org/) (any version should work, but use the newest version just in case)
 
     ```
