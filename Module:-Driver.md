@@ -1,4 +1,4 @@
-The Driver module orchestrates the simulation process. See the [source code](../blob/master/modules/Driver.py) to see what is defined by the abstract class.
+The **Driver** module orchestrates the simulation process. See the [source code](../blob/master/modules/Driver.py) to see what is defined by the abstract class.
 
 ## List of Implementations
 * **[Driver_Default](../blob/master/modules/Driver_Default.py)**
