@@ -1,4 +1,4 @@
-The **SeedSelection** module chooses which nodes in the [ContactNetwork](./Module-ContactNetwork) object to be initially infected. See the [source code](../blob/master/modules/SeedSelection.py) to see what is defined by the abstract class.
+The **SeedSelection** module chooses which nodes in the [ContactNetwork](./Module:-ContactNetwork) object to be initially infected. See the [source code](../blob/master/modules/SeedSelection.py) to see what is defined by the abstract class.
 
 ## List of Implementations
 * **[SeedSelection_Random](../blob/master/modules/SeedSelection_Random.py)**
