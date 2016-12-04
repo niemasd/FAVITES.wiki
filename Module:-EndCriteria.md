@@ -1,4 +1,4 @@
-The EndCriteria module determines whether or not the simulation process should terminate at any given moment. See the [source code](../blob/master/modules/EndCriteria.py) to see what is defined by the abstract class.
+The **EndCriteria** module determines whether or not the simulation process should terminate at any given moment. See the [source code](../blob/master/modules/EndCriteria.py) to see what is defined by the abstract class.
 
 ## List of Implementations
 * **[EndCriteria_FirstTimeTransmissions](../blob/master/modules/EndCriteria_FirstTimeTransmissions.py)**
