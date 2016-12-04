@@ -7,7 +7,7 @@ As mentioned in the FAVITES description, the simulation process was broken down 
 * [Driver](./Module:-Driver)
 * [EndCriteria](./Module:-EndCriteria)
 * [NodeEvolution](./Module:-NodeEvolution)
-* NodeSample
+* [NodeSample](./Module:-NodeSample)
 * PostValidation
 * SeedSelection
 * SeedSequence
