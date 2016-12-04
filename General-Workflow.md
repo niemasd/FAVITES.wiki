@@ -2,7 +2,7 @@
 2. The **[Driver](../blob/master/Driver.py)** module then orchestrates the simulation process:
     1. The **[Driver](../blob/master/Driver.py)** module initializes the Transmission Network:
         * The **[Driver](../blob/master/Driver.py)** calls the **[SeedSelection](../blob/master/SeedSelection.py)** module to choose which nodes in the **[ContactNetwork](../blob/master/ContactNetwork.py)** object to be initially infected
-        * Then, for each of these "seed" nodes, the **[Driver](../blob/master/Driver.py)** module calls the **[SeedSequence](../blob/master/SeedSequence.py)** module to generate initial infection sequence(s) and infection time for each seed node
+        * Then, for each of these "seed" nodes, the **[Driver](../blob/master/Driver.py)** module calls the **[SeedSequence](../blob/master/SeedSequence.py)** module to generate initial infection sequence(s) and infection time(s) for each seed node
         * Then, for each "seed" node, the **[Driver](../blob/master/Driver.py)** module calls the **[NodeEvolution](../blob/master/NodeEvolution.py)** module, which simulates the evolution (phylogeny and sequence) for the node given its seed sequence(s)
     2. The **[Driver](../blob/master/Driver.py)** module then repeatedly creates transmission events until the ending criteria in the **[EndCriteria](../blob/master/EndCriteria.py)** module are reached:
         * The **[Driver](../blob/master/Driver.py)** module calls the **[TransmissionNodeSample](../blob/master/TransmissionNodeSample.py)** module to choose two nodes to be involved in a transmission event
