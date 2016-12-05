@@ -9,11 +9,10 @@
 * [Modules](./Modules)
 
 ## Installing
-[repo]: ../../FAVITES.git
-Simply clone the [FAVITES repository][repo] to the desired location on your machine.
+Simply clone the [FAVITES repository][../../FAVITES.git] to the desired location on your machine.
 
 ```
-git clone [repo]
+git clone https://github.com/niemasd/FAVITES.git
 ```
 
 ## Requirements
