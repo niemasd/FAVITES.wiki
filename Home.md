@@ -5,7 +5,7 @@
 * [Requirements](#requirements)
 * [Usage](#usage)
 * [General Workflow](./General-Workflow)
-* [Contact Network Input Format](./Contact-Network-Input-Format)
+* [File Formats](./File-Formats)
 * [Modules](./Modules)
 
 ## Installing
