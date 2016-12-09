@@ -22,3 +22,26 @@ Below is an example of this file format. Note that `<TAB>` is referring to a sin
     NODE<TAB>Curt<TAB>.
     EDGE<TAB>Bill<TAB>Eric<TAB>.<TAB>d
     EDGE<TAB>Curt<TAB>Eric<TAB>Friends<TAB>u
+
+## User Configuration File Format
+The user configuration file format is a JSON file with certain restrictions. Specifically, it must be in the following format:
+    {
+        "ContactNetwork":                "NetworkX",
+        "Driver":                        "Default",
+        "EndCriteria":                   "Transmissions",
+        "NodeEvolution":                 "Dummy",
+        "NodeSample":                    "Perfect",
+        "PostValidation":                "Dummy",
+        "SeedSelection":                 "Random",
+        "SeedSequence":                  "Random",
+        "SourceSample":                  "Dummy",
+        "TransmissionNodeSample":        "Random",
+        "TransmissionTimeSample":        "Fixed",
+        "TreeNode":                      "DendroPy",
+        "contact_network_file":          "~/GitHub/FAVITES/test/example_contact_network.txt",
+        "end_transmissions":             2,
+        "fixed_transmission_time_delta": 10,
+        "num_seeds":                     1,
+        "out_dir":                       "~/FAVITES_output",
+        "seed_sequence_length":          100
+    }
