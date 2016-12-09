@@ -48,3 +48,5 @@ The user configuration file format is a JSON file with certain restrictions. Spe
     "seed_sequence_length":          100
 }
 ```
+
+You must specify an implementation for every module, and for any modules that have additional parameters, you must specify their respective parameters. The list of module implementations and their respective parameters can be found in [modules/FAVITES_ModuleList.json](../modules/FAVITES_ModuleList.json).
