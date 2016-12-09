@@ -29,6 +29,10 @@ To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Each
     ```
 
 ## Usage
-To run FAVITES, you can use [run_favites.py](../blob/master/run_favites.py). You can print out a help message listing the arguments using ``run_favites.py -h`` or ``run_favites.py --help``.
+To run FAVITES, you can use [run_favites.py](../blob/master/run_favites.py):
+
+```
+./run_favites.py -c CONFIG
+```
 
 Note that, to use FAVITES, you must have a configuration file as well as a contact network, both in the formats we require. We have included an example configuration file and an example contact network file in [example](../example). For more information on both file formats, refer to the [File Formats](./File-Formats) of the Wiki.
