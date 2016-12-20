@@ -12,7 +12,7 @@ The user configuration file format is a JSON file with certain restrictions. Spe
     "SeedSelection":                 "Random",
     "SeedSequence":                  "Random",
     "SequenceEvolution":             "NoMutation",
-    "SequencingError":               "Perfect",
+    "Sequencing":                    "Perfect",
     "SourceSample":                  "Random",
     "TransmissionNodeSample":        "RandomMultiInfection",
     "TransmissionTimeSample":        "Fixed",
