@@ -1,7 +1,7 @@
-The **Tree** module stores (and manipulates) a specific phylogenetic tree. See the [source code](../blob/master/modules/TreeNode.py) to see what is defined by the abstract class.
+The **TreeNode** module stores (and manipulates) a specific node in a phylogenetic tree. A phylogenetic tree is accessible by its root node. See the [source code](../blob/master/modules/TreeNode.py) to see what is defined by the abstract class.
 
 ## List of Implementations
-* **[TreeNode_DendroPy](../blob/master/modules/TreeNode_DendroPy.py)**
-    * Implements the Tree module using the [DendroPy](http://www.dendropy.org/) Python package
+* **[TreeNode_Simple](../blob/master/modules/TreeNode_Simple.py)**
+    * Implements the TreeNode module simply using pointers
     * Requirements:
-        * [DendroPy](http://www.dendropy.org/) (any version *should* work, but use the newest version just in case)
+        * None
