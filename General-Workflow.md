@@ -3,11 +3,11 @@
     1. The **[Driver](./Module:-Driver)** module initializes the Transmission Network:
         * The **[Driver](./Module:-Driver)** calls the **[SeedSelection](./Module:-SeedSelection)** module to choose which nodes in the **[ContactNetwork](./Module:-ContactNetwork)** object to be initially infected
         * Then, for each of these "seed" nodes, the **[Driver](./Module:-Driver)** module calls the **[SeedSequence](./Module:-SeedSequence)** module to generate initial infection sequence(s) and infection time(s) for each seed node
-        * Then, for each "seed" node, the **[Driver](./Module:-Driver)** module calls the **[NodeEvolution](./Module:-NodeEvolution)** module, which simulates the evolution (phylogeny and sequence) for the node given its seed sequence(s)
+        * Then, for each "seed" node, the **[Driver](./Module:-Driver)** module calls the **[NodeEvolution](./Module:-NodeEvolution)** module, which simulates the tree evolution for the node
     2. The **[Driver](./Module:-Driver)** module then repeatedly creates transmission events until the ending criteria in the **[EndCriteria](./Module:-EndCriteria)** module are reached:
         * The **[Driver](./Module:-Driver)** module calls the **[TransmissionNodeSample](./Module:-TransmissionNodeSample)** module to choose two nodes to be involved in a transmission event
         * The **[Driver](./Module:-Driver)** module calls the **[TransmissionTimeSample](./Module:-TransmissionTimeSample)** module to choose the time of the transmission event
-        * The **[Driver](./Module:-Driver)** module calls the **[NodeEvolution](./Module:-NodeEvolution)** module on the source node to ensure the source node is evolved until the transmission time
+        * The **[Driver](./Module:-Driver)** module calls the **[NodeEvolution](./Module:-NodeEvolution)** and the **[SequenceEvolution](./Module:-SequenceEvolution) modules on the source node to ensure the source node is evolved until the transmission time
         * The **[Driver](./Module:-Driver)** module calls the **[SourceSample](./Module:-SourceSample)** module on the source node, passing in the time of transmission, and the
           **[SourceSample](./Module:-SourceSample)** module will choose which edge(s) of the source node's viral phylogenetic tree(s) (and thus which viral sequence(s)) to transmit
     3. Once the transmission iterations have completed, the **[Driver](./Module:-Driver)** module outputs the full Transmission Network, the full phylogenetic tree(s), the full population size profile, and the full sequence data (i.e., the full simulation output)
