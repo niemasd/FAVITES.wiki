@@ -21,3 +21,12 @@ from EndCriteria import EndCriteria
 class EndCriteria_Time(EndCriteria):
     # fill in the class
 ```
+
+## FAVITES Global Context
+If you look through the existing implementations of FAVITES modules, you will notice that many include the following import:
+
+```python
+import FAVITES_GlobalContext as GC
+```
+
+Basically, instead of having variables be passed around as function arguments, we created this "Global Context" that is accessible by all module implementations. If your module implementation requires global variables, we recommend storing them here instead of as static variables of the class.
