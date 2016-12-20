@@ -1,7 +1,12 @@
 As we mentioned, FAVITES was designed to be modular such that future development of module implementations would be simple and clean for developers.
 
 ## Module Definitions
-Each module is defined by an abstract class located inside the [modules](../blob/master/modules/) folder following the naming convention ``MODULENAME.py``, which defines the functions that must be implemented. For example, the [EndCriteria](./Module:-EndCriteria) module is defined by the file [EndCriteria.py](../blob/master/modules/EndCriteria.py) file. You **should not** modify these abstract classes! Simply use them to guide you in your implementation.
+Each module is defined by an abstract class located inside the [modules](../blob/master/modules/) folder following the naming convention ``MODULENAME.py``, which contains a class ``MODULENAME`` that defines the functions that must be implemented. For example, the [EndCriteria](./Module:-EndCriteria) module is defined by the EndCriteria class in the file [EndCriteria.py](../blob/master/modules/EndCriteria.py) file. You **should not** modify these abstract classes! Simply use them to guide you in your implementation.
 
 ## Module Implementations
 To actually, implement a given module, you will create a new Python3 script in the [modules](../blob/master/modules/) folder. Let's say we wish to implement a module named ``MODULENAME``, and our implementation's name is called ``IMPLEMENTATIONNAME``. To follow the naming convention FAVITES uses, we would create a new file called ``MODULENAME_IMPLEMENTATIONNAME.py``. For example, one of the implementations of the [EndCriteria](./Module:-EndCriteria) module is called Time, so the Python3 script we created to implement the module is [EndCriteria_Time.py](../blob/master/modules/EndCriteria_Time.py).
+
+When you create your new ``MODULENAME_IMPLEMENTATIONNAME.py`` file, it should contain a class called ``MODULENAME_IMPLEMENTATIONNAME``, and this class must be derived from the ``MODULENAME`` class. The syntax to do so is the following:
+    from MODULENAME import MODULENAME
+    class MODULENAME_IMPLEMENTATIONNAME(MODULENAME):
+        # fill out the class
