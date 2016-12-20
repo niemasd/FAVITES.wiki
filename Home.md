@@ -7,6 +7,7 @@
 * [General Workflow](./General-Workflow)
 * [File Formats](./File-Formats)
 * [Modules](./Modules)
+* [Development Guide](./Development-Guide)
 
 ## Installing
 Simply clone the [FAVITES repository](../../FAVITES.git) to the desired location on your machine.
