@@ -53,6 +53,7 @@ Below is an example of this file format. Note that `<TAB>` is referring to a sin
 
 ## Transmission Network File Format
 The file format of the transmission networks that are outputted by FAVITES are in the standard edge list format. Each line represents a single edge via three tab-delimited attributes:
+
     1. The label of the node from which this edge leaves
     2. The label of the node to which this edge goes
     3. The time at which this transmission event occurred
