@@ -11,5 +11,13 @@ When you create your new ``MODULENAME_IMPLEMENTATIONNAME.py`` file, it should co
 ```python
 from MODULENAME import MODULENAME
 class MODULENAME_IMPLEMENTATIONNAME(MODULENAME):
-    # fill out the class
+    # fill in the class
+```
+
+For example, below is how the [EndCriteria_Time](../blob/master/modules/EndCriteria_Time.py) implementation of the [EndCriteria](./Module:-EndCriteria) module would look:
+
+```python
+from EndCriteria import EndCriteria
+class EndCriteria_Time(EndCriteria):
+    # fill in the class
 ```
