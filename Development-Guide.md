@@ -8,8 +8,8 @@ To actually, implement a given module, you will create a new Python3 script in t
 
 When you create your new ``MODULENAME_IMPLEMENTATIONNAME.py`` file, it should contain a class called ``MODULENAME_IMPLEMENTATIONNAME``, and this class must be derived from the ``MODULENAME`` class. The syntax to do so is the following:
 
-```python3
+```python
 from MODULENAME import MODULENAME
 class MODULENAME_IMPLEMENTATIONNAME(MODULENAME):
-# fill out the class
+    # fill out the class
 ```
