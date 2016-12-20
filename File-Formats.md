@@ -17,7 +17,7 @@ The user configuration file format is a JSON file with certain restrictions. Spe
     "TransmissionNodeSample":        "RandomMultiInfection",
     "TransmissionTimeSample":        "Fixed",
     "TreeNode":                      "Simple",
-    "contact_network_file":          "~/GitHub/FAVITES/example/example_contact_network.txt",
+    "contact_network_file":          "~/FAVITES/example/example_contact_network.txt",
     "end_transmissions":             5,
     "fixed_transmission_time_delta": 1,
     "num_seeds":                     1,
