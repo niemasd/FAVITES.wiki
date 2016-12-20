@@ -22,6 +22,27 @@ class EndCriteria_Time(EndCriteria):
     # fill in the class
 ```
 
+## ModuleList.json
+To simplify the process of loading the available module implementations, we have created a JSON database, [ModuleList.json](../blob/master/modules/ModuleList.json), which contains the usage information for each module implementation. Specifically, for each module, it contains all implementations, and for each implementation, it contains a list of required user arguments to be contained in the user's configuration file. Below is the general structure of the database:
+
+```json
+{
+    "MODULE1": {
+        "IMPLEMENTATION1": {
+            "req": ["req1", "req2", ...]
+        },
+        "IMPLEMENTATION2": {
+            ...
+        },
+        ...
+    },
+    "MODULE2": {
+        ...
+    },
+    ...
+}
+```
+
 ## FAVITES Global Context
 If you look through the existing implementations of FAVITES modules, you will notice that many include the following import:
 
@@ -30,3 +51,6 @@ import FAVITES_GlobalContext as GC
 ```
 
 Basically, instead of having variables be passed around as function arguments, we created this "Global Context" that is accessible by all module implementations. If your module implementation requires global variables, we recommend storing them here instead of as static variables of the class.
+
+## Summary
+In summation, to create a new implementation of a given 
