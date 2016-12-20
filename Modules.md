@@ -11,7 +11,7 @@ As mentioned in the [FAVITES description](./), the simulation process was broken
 * [PostValidation](./Module:-PostValidation)
 * [SeedSelection](./Module:-SeedSelection)
 * [SeedSequence](./Module:-SeedSequence)
-* [SequencingError](./Module:-SequencingError)
+* [Sequencing](./Module:-Sequencing)
 * [SourceSample](./Module:-SourceSample)
 * [TransmissionNodeSample](./Module:-TransmissionNodeSample)
 * [TransmissionTimeSample](./Module:-TransmissionTimeSample)
