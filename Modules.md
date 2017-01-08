@@ -3,6 +3,7 @@ As mentioned in the [FAVITES description](./), the simulation process was broken
 ## List of Modules
 * [ContactNetwork](./Module:-ContactNetwork)
 * [ContactNetworkEdge](./Module:-ContactNetworkEdge)
+* [ContactNetworkGenerator](./Module:-ContactNetworkGenerator)
 * [ContactNetworkNode](./Module:-ContactNetworkNode)
 * [Driver](./Module:-Driver)
 * [EndCriteria](./Module:-EndCriteria)
