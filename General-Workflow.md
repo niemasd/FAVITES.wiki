@@ -1,5 +1,6 @@
-1. The **[Driver](./Module:-Driver)** module receives as input the Contact Network (in the form of an instance of the **[ContactNetwork](./Module:-ContactNetwork)** module)
-2. The **[Driver](./Module:-Driver)** module then orchestrates the simulation process:
+1. The **[Driver](./Module:-Driver)** module calls the **[ContactNetworkGenerator](./Module:-ContactNetworkGenerator)** module to create an edge list that represents the contact network (either read one from file or generate one)
+2. The **[Driver](./Module:-Driver)** module creates an instance of the **[ContactNetwork](./Module:-ContactNetwork)** module, using the edge list returned by the **[ContactNetworkGenerator](./Module:-ContactNetworkGenerator)** module
+3. The **[Driver](./Module:-Driver)** module then orchestrates the simulation process:
     1. The **[Driver](./Module:-Driver)** module initializes the Transmission Network:
         * The **[Driver](./Module:-Driver)** calls the **[SeedSelection](./Module:-SeedSelection)** module to choose which nodes in the **[ContactNetwork](./Module:-ContactNetwork)** object to be initially infected
         * Then, for each of these "seed" nodes, the **[Driver](./Module:-Driver)** module calls the **[SeedSequence](./Module:-SeedSequence)** module to generate initial infection sequence(s) and infection time(s) for each seed node
@@ -11,7 +12,7 @@
         * The **[Driver](./Module:-Driver)** module calls the **[SourceSample](./Module:-SourceSample)** module on the source node, passing in the time of transmission, and the
           **[SourceSample](./Module:-SourceSample)** module will choose which edge(s) of the source node's viral phylogenetic tree(s) (and thus which viral sequence(s)) to transmit
     3. Once the transmission iterations have completed, the **[Driver](./Module:-Driver)** module outputs the full Transmission Network, the full phylogenetic tree(s), the full population size profile, and the full sequence data (i.e., the full simulation output)
-3. The **[PostValidation](./Module:-PostValidation)** module then takes in the full simulation output provided by the **[Driver](./Module:-Driver)** module and computes a validity score (i.e., how well the output matches what we would expect).  
-4. The **[Driver](./Module:-Driver)** module then takes in the full error-free simulation output and introduces real data artifacts:
+4. The **[PostValidation](./Module:-PostValidation)** module then takes in the full simulation output provided by the **[Driver](./Module:-Driver)** module and computes a validity score (i.e., how well the output matches what we would expect).  
+5. The **[Driver](./Module:-Driver)** module then takes in the full error-free simulation output and introduces real data artifacts:
     1. The **[Driver](./Module:-Driver)** module first calls the **[NodeSample](./Module:-NodeSample)** module, which subsamples the nodes in the Transmission Network (to simulate imperfect epidemiological efforts)
     2. The **[Driver](./Module:-Driver)** module then calls the **[Sequencing](./Module:-Sequencing)** module (passing in the output of the **[NodeSample](./Module:-NodeSample)** module), which simulates sequencing imperfections (sequence subsampling per individual, sequencing error, post-processing, consensus, ambiguity, etc.)
