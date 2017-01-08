@@ -23,6 +23,11 @@ To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Each
     ```
     pip3 install networkx
     ```
+* [NumPy](http://www.numpy.org/)
+
+    ```
+    pip3 install numpy
+    ```
 
 ## Usage
 To run FAVITES, you can use [run_favites.py](../blob/master/run_favites.py):
