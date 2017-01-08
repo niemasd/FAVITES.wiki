@@ -5,3 +5,8 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
     * Implements the ContactNetworkGenerator module such that the contact network edge list is read from file
     * Requirements:
         * None
+* **[ContactNetworkGenerator_RandomNumsNodeEdge](../blob/master/modules/ContactNetworkGenerator_RandomNumsNodeEdge.py)**
+    * Implements the ContactNetworkGenerator by creating a user-specified number of nodes and then randomly placing a user-specified number of edges on the graph (via the uniform distribution)
+    * The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
+    * Requirements:
+        * None
