@@ -4,8 +4,8 @@ The **NodeEvolution** module evolves the phylogenetic trees of the viruses withi
 * **[NodeEvolution_DualBirth](../blob/master/modules/NodeEvolution_DualBirth.py)**
     * Evolves viral phylogenetic trees based on the [Dual-Birth](https://github.com/niemasd/Dual-Birth-Model) model
     * Requirements:
-        * None
+        * [NumPy](http://www.numpy.org/)
 * **[NodeEvolution_Yule](../blob/master/modules/NodeEvolution_Yule.py)**
     * Evolves viral phylogenetic trees based on the [Yule](https://en.wikipedia.org/wiki/Yule%E2%80%93Simon_distribution) model
     * Requirements:
-        * None
+        * [NumPy](http://www.numpy.org/)
