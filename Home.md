@@ -18,11 +18,7 @@ git clone https://github.com/niemasd/FAVITES.git
 
 ## Requirements
 To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Each module implementation may have its own additional dependencies (see corresponding module pages for more information). To guarantee that your setup works with *all* module implementations, here is a comprehensive list of dependencies across all current module implementations:
-* [NetworkX](https://networkx.github.io/)
-
-    ```
-    pip3 install networkx
-    ```
+* [NetworkX](https://networkx.github.io/): ```pip3 install networkx```
 * [NumPy](http://www.numpy.org/)
 
     ```
