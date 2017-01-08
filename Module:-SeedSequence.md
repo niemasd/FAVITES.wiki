@@ -5,3 +5,7 @@ The **SeedSequence** module generates initial infection sequence(s) and infectio
     * Seed sequences are randomly generated from the DNA alphabet with equal probability for each nucleotide
     * Requirements:
         * None
+* **[SeedSequence_User](../blob/master/modules/SeedSequence_User.py)**
+    * Seed sequences specified by the user
+    * Requirements:
+        * None
