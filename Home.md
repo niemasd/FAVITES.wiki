@@ -20,6 +20,7 @@ git clone https://github.com/niemasd/FAVITES.git
 To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Each module implementation may have its own additional dependencies (see corresponding module pages for more information). To guarantee that your setup works with *all* module implementations, here is a comprehensive list of dependencies across all current module implementations:
 * [NetworkX](https://networkx.github.io/): ```pip3 install networkx```
 * [NumPy](http://www.numpy.org/): ```pip3 install numpy```
+* [Pyvolve](http://sjspielman.org/pyvolve/): ```pip3 install pyvolve```
 
 ## Usage
 To run FAVITES, you can use [run_favites.py](../blob/master/run_favites.py):
