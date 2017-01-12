@@ -5,3 +5,5 @@ The **ContactNetworkEdge** module represents an edge in the [ContactNetwork](./M
     * Implements the ContactNetworkEdge module using the [NetworkX](https://networkx.github.io/) Python package
     * Requirements:
         * [NetworkX](https://networkx.github.io/)
+    * Config Parameters:
+        * None
