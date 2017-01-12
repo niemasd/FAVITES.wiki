@@ -6,7 +6,7 @@ The **Sequencing** module simulates sequencing imperfections (sequence subsampli
     * Requirements:
         * None
     * Config Parameters:
-        * None
+        * `out_dir`: The simulation's output directory
 * **[Sequencing_DWGSIM](../blob/master/modules/Sequencing_DWGSIM.py)**
     * Uses DWGSIM to simulate realistic NGS sequence data from the true sequences
     * Generates one sequencing run per sampled individual
