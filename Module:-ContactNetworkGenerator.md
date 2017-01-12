@@ -12,3 +12,8 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
     * The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
     * Requirements:
         * None
+    * Config Parameters:
+        * `num_cn_nodes`: Desired number of nodes in the contact network
+        * `num_cn_edges`: Desired number of edges in the contact network
+        * `d_or_u`: "d" if you want directed edges, or "u" if you want undirected edges
+        * `out_dir`: The simulation's output directory
