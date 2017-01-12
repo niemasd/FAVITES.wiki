@@ -5,3 +5,5 @@ The **ContactNetworkNode** module represents an node in the [ContactNetwork](./M
     * Implements the ContactNetworkNode module using the [NetworkX](https://networkx.github.io/) Python package
     * Requirements:
         * [NetworkX](https://networkx.github.io/)
+    * Config Parameters:
+        * None
