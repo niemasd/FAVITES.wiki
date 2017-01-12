@@ -5,3 +5,5 @@ The **SourceSample** module chooses which edge(s) of the source node's viral phy
     * For each transmission, a virus is chosen at random from the present-day viruses in the source node's viral phylogenetic tree
     * Requirements:
         * None
+    * Config Parameters:
+        * None
