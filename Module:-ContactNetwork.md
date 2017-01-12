@@ -7,3 +7,5 @@ The **ContactNetwork** module stores (and manipulates) the inputted contact netw
     * Uses the [ContactNetworkNode_NetworkX](../blob/master/modules/ContactNetworkNode_NetworkX.py) implementation of the ContactNetworkNode module
     * Requirements:
         * [NetworkX](https://networkx.github.io/)
+    * Config Parameters:
+        * None
