@@ -5,11 +5,18 @@ The **EndCriteria** module determines whether or not the simulation process shou
     * The user can specify both an end time *and* a number of transmissions as ending criteria, and the first to be reached will end the simulation
     * Requirements:
         * None
+    * Config Parameters:
+        * `end_time`: The time at which to end the transmission simulation
+        * `end_transmissions`: The number of transmissions after which to end the transmission simulation
 * **[EndCriteria_Time](../blob/master/modules/EndCriteria_Time.py)**
     * The user can specify an end time, and the simulation will end when the time is reached
     * Requirements:
         * None
+    * Config Parameters:
+        * `end_time`: The time at which to end the transmission simulation
 * **[EndCriteria_Transmissions](../blob/master/modules/EndCriteria_Transmissions.py)**
     * The user can specify an ending number of transmissions, and the simulation will end when the number of transmissions is reached
     * Requirements:
         * None
+    * Config Parameters:
+        * `end_transmissions`: The number of transmissions after which to end the transmission simulation
