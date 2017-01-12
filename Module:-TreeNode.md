@@ -5,3 +5,5 @@ The **TreeNode** module stores (and manipulates) a specific node in a phylogenet
     * Implements the TreeNode module simply using pointers
     * Requirements:
         * None
+    * Config Parameters:
+        * None
