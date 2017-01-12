@@ -5,3 +5,14 @@ The **Sequencing** module simulates sequencing imperfections (sequence subsampli
     * Returns full error-free sequences for all viruses
     * Requirements:
         * None
+    * Config Parameters:
+        * None
+* **[Sequencing_DWGSIM](../blob/master/modules/Sequencing_DWGSIM.py)**
+    * Uses DWGSIM to simulate realistic NGS sequence data from the true sequences
+    * Generates one sequencing run per sampled individual
+    * Requirements:
+        * [DWGSIM](https://github.com/nh13/DWGSIM)
+    * Config Parameters:
+        * `dwgsim_path`: The path to your DWGSIM executable (or simply `"dwgsim"` if it is in your `PATH` variable
+        * `dwgsim_options`: The command-line options with which to run DWGSIM (just the options, not `<in.ref.fa>` or `<out.prefix>`
+        * `out_dir`: The simulation's output directory
