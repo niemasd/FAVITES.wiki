@@ -5,7 +5,11 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
     * Each transmission event occurs after some time delta after the previous transmission event, where delta is sampled from an exponential distribution with a user-specified rate
     * Requirements:
         * [NumPy](http://www.numpy.org/)
+    * Config Parameters:
+        * `time_sample_rate`: Rate of the exponential distribution from which to sample time deltas
 * **[TransmissionTimeSample_Fixed](../blob/master/modules/TransmissionTimeSample_Fixed.py)**
     * Each transmission event occurs a fixed time delta after the previous transmission event
     * Requirements:
         * None
+    * Config Parameters:
+        * `fixed_transmission_time_delta`: Fixed time delta between consecutive transmission events
