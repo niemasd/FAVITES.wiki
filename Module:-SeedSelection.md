@@ -5,3 +5,5 @@ The **SeedSelection** module chooses which nodes in the [ContactNetwork](./Modul
     * Seed nodes are selected from the set of all nodes in the contact network with equal probability
     * Requirements:
         * None
+    * Config Parameters:
+        * `num_seeds`: The desired number of seed nodes
