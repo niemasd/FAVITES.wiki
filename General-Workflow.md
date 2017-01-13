@@ -1,4 +1,4 @@
-1. The **[Driver](./Module:-Driver)** module calls the **[ContactNetworkGenerator](./Module:-ContactNetworkGenerator)** module to create an edge list that represents the contact network (either read one from file or generate one)
+1. The **[Driver](./Module:-Driver)** module calls the **[ContactNetworkGenerator](./Module:-ContactNetworkGenerator)** module to create an edge list that represents the contact network (either read one from file or randomly generate one)
 2. The **[Driver](./Module:-Driver)** module creates an instance of the **[ContactNetwork](./Module:-ContactNetwork)** module, using the edge list returned by the **[ContactNetworkGenerator](./Module:-ContactNetworkGenerator)** module
 3. The **[Driver](./Module:-Driver)** module then orchestrates the simulation process:
     1. The **[Driver](./Module:-Driver)** module initializes the Transmission Network:
