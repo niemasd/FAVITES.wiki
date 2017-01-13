@@ -10,7 +10,7 @@
         * The **[Driver](./Module:-Driver)** module calls the **[NodeEvolution](./Module:-NodeEvolution)** and the **[SequenceEvolution](./Module:-SequenceEvolution)** modules on the source node to ensure the source node is evolved until the transmission time
         * The **[Driver](./Module:-Driver)** module calls the **[SourceSample](./Module:-SourceSample)** module on the source node, passing in the time of transmission, and the
           **[SourceSample](./Module:-SourceSample)** module will choose which edge(s) of the source node's viral phylogenetic tree(s) (and thus which viral sequence(s)) to transmit
-    3. Once the transmission iterations have completed, the **[Driver](./Module:-Driver)** module outputs the full Transmission Network, the full phylogenetic tree(s), the full population size profile, and the full sequence data (i.e., the full simulation output)
+    3. Once the transmission iterations have completed, the **[Driver](./Module:-Driver)** module outputs the full Transmission Network, the full phylogenetic tree(s), and the full sequence data (i.e., the full simulation output)
 4. The **[PostValidation](./Module:-PostValidation)** module then takes in the full simulation output provided by the **[Driver](./Module:-Driver)** module and computes a validity score (i.e., how well the output matches what we would expect).  
 5. The **[Driver](./Module:-Driver)** module then takes in the full error-free simulation output and introduces real data artifacts:
     1. The **[Driver](./Module:-Driver)** module first calls the **[NodeSample](./Module:-NodeSample)** module, which subsamples the nodes in the Transmission Network (to simulate imperfect epidemiological efforts)
