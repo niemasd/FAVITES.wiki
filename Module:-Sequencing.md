@@ -14,5 +14,5 @@ The **Sequencing** module simulates sequencing imperfections (sequence subsampli
         * [DWGSIM](https://github.com/nh13/DWGSIM)
     * Config Parameters:
         * `dwgsim_path`: The path to your DWGSIM executable (or simply `"dwgsim"` if it is in your `PATH` variable
-        * `dwgsim_options`: The command-line options with which to run DWGSIM (just the options, not `<in.ref.fa>` or `<out.prefix>`
+        * `dwgsim_options`: The command-line options with which to run DWGSIM (just the options, not `<in.ref.fa>` or `<out.prefix>`). To use default settings, simply use the empty string (i.e., `""`)
         * `out_dir`: The simulation's output directory
