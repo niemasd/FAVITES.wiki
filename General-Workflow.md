@@ -4,7 +4,6 @@
     1. The **[Driver](./Module:-Driver)** module initializes the Transmission Network:
         * The **[Driver](./Module:-Driver)** calls the **[SeedSelection](./Module:-SeedSelection)** module to choose which nodes in the **[ContactNetwork](./Module:-ContactNetwork)** object to be initially infected
         * Then, for each of these "seed" nodes, the **[Driver](./Module:-Driver)** module calls the **[SeedSequence](./Module:-SeedSequence)** module to generate initial infection sequence(s) and infection time(s) for each seed node
-        * Then, for each seed node, the **[Driver](./Module:-Driver)** module calls the **[NodeEvolution](./Module:-NodeEvolution)** module, which simulates the tree evolution for the node
     2. The **[Driver](./Module:-Driver)** module then repeatedly creates transmission events until the ending criteria in the **[EndCriteria](./Module:-EndCriteria)** module are reached:
         * The **[Driver](./Module:-Driver)** module calls the **[TransmissionNodeSample](./Module:-TransmissionNodeSample)** module to choose two nodes to be involved in a transmission event
         * The **[Driver](./Module:-Driver)** module calls the **[TransmissionTimeSample](./Module:-TransmissionTimeSample)** module to choose the time of the transmission event
