@@ -18,11 +18,11 @@ git clone https://github.com/niemasd/FAVITES.git
 
 ## Requirements
 To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Each module implementation may have its own additional dependencies (see corresponding module pages for more information). To guarantee that your setup works with *all* module implementations, here is a comprehensive list of dependencies across all current module implementations:
-* Python 3 Modules:
+* **Python 3 Modules:**
     * [NetworkX](https://networkx.github.io/): ```pip3 install networkx```
     * [NumPy](http://www.numpy.org/): ```pip3 install numpy```
     * [Pyvolve](http://sjspielman.org/pyvolve/): ```pip3 install pyvolve```
-* Software:
+* **Software:**
     * [DWGSIM](https://github.com/nh13/DWGSIM)
     * [HMMER](http://hmmer.org/)
 
