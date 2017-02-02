@@ -1,11 +1,14 @@
 The **Sequencing** module simulates sequencing imperfections (sequence subsampling per individual, sequencing error, post-processing, consensus, ambiguity, etc.). See the [source code](../blob/master/modules/Sequencing.py) to see what is defined by the abstract class.
 
 ## List of Implementations
-* **[Sequencing_Perfect](../blob/master/modules/Sequencing_Perfect.py)**
-    * Returns full error-free sequences for all viruses
+* **[Sequencing_ARTillumina](../blob/master/modules/Sequencing_ARTillumina.py)**
+    * Uses ART to simulate realistic Illumina NGS sequence data from the true sequences
+    * Generates one sequencing run per sampled individual
     * Requirements:
-        * None
+        * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
     * Config Parameters:
+        * `art_illumina_path`: The path to your `art_illumina` executable (or simply `"art_illumina"` if it is in your `PATH` variable
+        * `art_illumina_args`: The command-line arguments with which to run `art_illumina` (excluding `-i` and `-o`)
         * `out_dir`: The simulation's output directory
 * **[Sequencing_DWGSIM](../blob/master/modules/Sequencing_DWGSIM.py)**
     * Uses DWGSIM to simulate realistic NGS sequence data from the true sequences
@@ -16,4 +19,10 @@ The **Sequencing** module simulates sequencing imperfections (sequence subsampli
         * `dwgsim_path`: The path to your DWGSIM executable (or simply `"dwgsim"` if it is in your `PATH` variable
         * `dwgsim_options`: The command-line options with which to run DWGSIM (just the options, not `<in.ref.fa>` or `<out.prefix>`)
             * To use default settings, simply use the empty string (i.e., `""`)
+        * `out_dir`: The simulation's output directory
+* **[Sequencing_Perfect](../blob/master/modules/Sequencing_Perfect.py)**
+    * Returns full error-free sequences for all viruses
+    * Requirements:
+        * None
+    * Config Parameters:
         * `out_dir`: The simulation's output directory
