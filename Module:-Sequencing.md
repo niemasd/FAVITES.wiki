@@ -58,7 +58,7 @@ The **Sequencing** module simulates sequencing imperfections (sequence subsampli
         * `art_SOLiD_options`: The command-line arguments with which to run `art_SOLiD` (excluding `<INPUT_SEQ_FILE>`, `<OUTPUT_FILE_PREFIX>`, `<LEN_READ>`, and `<FOLD_COVERAGE>`)
             * To use default settings, simply use the empty string (i.e., `""`)
         * `art_SOLiD_len_read`: The desired length of F3/R3 reads (max 75)
-        * `art_SOLiD_read_pairs_per_amplicon`: The desired fold of read coverage
+        * `art_SOLiD_read_pairs_per_amplicon`: The desired number of read pairs per amplicon
         * `out_dir`: The simulation's output directory
 * **[Sequencing_ARTSOLiDAmpliconSingleEnd](../blob/master/modules/Sequencing_ARTSOLiDAmpliconSingleEnd.py)**
     * Uses ART to simulate realistic SOLiD reads (amplicon single-end, F3)
