@@ -23,6 +23,7 @@ To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Each
     * [NumPy](http://www.numpy.org/): ```pip3 install numpy```
     * [Pyvolve](http://sjspielman.org/pyvolve/): ```pip3 install pyvolve```
 * **Software:**
+    * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
     * [DWGSIM](https://github.com/nh13/DWGSIM)
     * [HMMER](http://hmmer.org/)
 
