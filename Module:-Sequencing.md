@@ -1,6 +1,20 @@
 The **Sequencing** module simulates sequencing imperfections (sequence subsampling per individual, sequencing error, post-processing, consensus, ambiguity, etc.). See the [source code](../blob/master/modules/Sequencing.py) to see what is defined by the abstract class.
 
 ## List of Implementations
+* **[Sequencing_ART454Amplicon](../blob/master/modules/Sequencing_ART454Amplicon.py)**
+    * Uses ART to simulate realistic Roche 454 reads (amplicon sequencing)
+    * Generates one sequencing run per sampled individual
+    * Requirements:
+        * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
+    * Config Parameters:
+        * `art_454_path`: The path to your `art_454` executable (or simply `"art_454"` if it is in your `PATH` variable
+        * `art_454_args`: The command-line arguments with which to run `art_454` (excluding `<-A|-B>`, `<INPUT_SEQ_FILE>`, `<OUTPUT_FILE_PREFIX>`, and `<#_READS/#_READ_PAIRS_PER_AMPLICON>`)
+            * To use default settings, simply use the empty string (i.e., `""`)
+        * `art_454_amplicon_mode`: The desired mode of amplicon sequencing
+            * Specify `"single"` for single-end amplicon sequencing
+            * Specify `"paired"` for paired-end amplicon sequencing
+        * `art_454_reads_pairs_per_amplicon`: Number of reads (single-end) or read pairs (paired-end) per amplicon
+        * `out_dir`: The simulation's output directory
 * **[Sequencing_ART454PairedEnd](../blob/master/modules/Sequencing_ART454PairedEnd.py)**
     * Uses ART to simulate realistic Roche 454 reads (paired-end)
     * Generates one sequencing run per sampled individual
