@@ -49,7 +49,7 @@ The **Sequencing** module simulates sequencing imperfections (sequence subsampli
         * `art_illumina_options`: The command-line arguments with which to run `art_illumina` (excluding `-i` and `-o`)
         * `out_dir`: The simulation's output directory
 * **[Sequencing_ARTSOLiDMatePair](../blob/master/modules/Sequencing_ARTSOLiDMatePair.py)**
-    * Uses ART to simulate realistic SOLiD reads (mate-pair)
+    * Uses ART to simulate realistic SOLiD reads (mate-pair, F3-R3)
     * Generates one sequencing run per sampled individual
     * Requirements:
         * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
