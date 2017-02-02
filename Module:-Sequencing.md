@@ -8,7 +8,7 @@ The **Sequencing** module simulates sequencing imperfections (sequence subsampli
         * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
     * Config Parameters:
         * `art_454_path`: The path to your `art_454` executable (or simply `"art_454"` if it is in your `PATH` variable
-        * `art_454_args`: The command-line arguments with which to run `art_illumina` (excluding `<INPUT_SEQ_FILE>`, `<OUTPUT_FILE_PREFIX>`, and `<FOLD_COVERAGE>`)
+        * `art_454_args`: The command-line arguments with which to run `art_454` (excluding `<INPUT_SEQ_FILE>`, `<OUTPUT_FILE_PREFIX>`, and `<FOLD_COVERAGE>`)
             * To use default settings, simply use the empty string (i.e., `""`)
         * `art_454_fold_coverage`: The desired fold of read coverage
         * `out_dir`: The simulation's output directory
