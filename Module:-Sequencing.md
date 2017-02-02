@@ -1,6 +1,19 @@
 The **Sequencing** module simulates sequencing imperfections (sequence subsampling per individual, sequencing error, post-processing, consensus, ambiguity, etc.). See the [source code](../blob/master/modules/Sequencing.py) to see what is defined by the abstract class.
 
 ## List of Implementations
+* **[Sequencing_ART454PairedEnd](../blob/master/modules/Sequencing_ART454PairedEnd.py)**
+    * Uses ART to simulate realistic Roche 454 reads (paired-end)
+    * Generates one sequencing run per sampled individual
+    * Requirements:
+        * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
+    * Config Parameters:
+        * `art_454_path`: The path to your `art_454` executable (or simply `"art_454"` if it is in your `PATH` variable
+        * `art_454_args`: The command-line arguments with which to run `art_454` (excluding `<INPUT_SEQ_FILE>`, `<OUTPUT_FILE_PREFIX>`, `<FOLD_COVERAGE>`, `<MEAN_FRAG_LEN>`, and `<STD_DEV>`)
+            * To use default settings, simply use the empty string (i.e., `""`)
+        * `art_454_fold_coverage`: The desired fold of read coverage
+        * `art_454_mean_frag_len`: The average DNA fragment size for paired-end read simulation
+        * `art_454_std_dev`: The standard deviation of the DNA fragment size for paired-end read simulation
+        * `out_dir`: The simulation's output directory
 * **[Sequencing_ART454SingleEnd](../blob/master/modules/Sequencing_ART454SingleEnd.py)**
     * Uses ART to simulate realistic Roche 454 reads (single-end)
     * Generates one sequencing run per sampled individual
