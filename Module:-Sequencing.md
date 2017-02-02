@@ -1,6 +1,17 @@
 The **Sequencing** module simulates sequencing imperfections (sequence subsampling per individual, sequencing error, post-processing, consensus, ambiguity, etc.). See the [source code](../blob/master/modules/Sequencing.py) to see what is defined by the abstract class.
 
 ## List of Implementations
+* **[Sequencing_ART454SingleEnd](../blob/master/modules/Sequencing_ART454SingleEnd.py)**
+    * Uses ART to simulate realistic Roche 454 reads (single-end)
+    * Generates one sequencing run per sampled individual
+    * Requirements:
+        * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
+    * Config Parameters:
+        * `art_454_path`: The path to your `art_454` executable (or simply `"art_454"` if it is in your `PATH` variable
+        * `art_454_args`: The command-line arguments with which to run `art_illumina` (excluding `<INPUT_SEQ_FILE>`, `<OUTPUT_FILE_PREFIX>`, and `<FOLD_COVERAGE>`)
+            * To use default settings, simply use the empty string (i.e., `""`)
+        * `art_454_fold_coverage`: The desired fold of read coverage
+        * `out_dir`: The simulation's output directory
 * **[Sequencing_ARTillumina](../blob/master/modules/Sequencing_ARTillumina.py)**
     * Uses ART to simulate realistic Illumina NGS sequence data from the true sequences
     * Generates one sequencing run per sampled individual
