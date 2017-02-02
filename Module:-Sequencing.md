@@ -60,6 +60,19 @@ The **Sequencing** module simulates sequencing imperfections (sequence subsampli
         * `art_SOLiD_len_read`: The desired length of F3/R3 reads (max 75)
         * `art_SOLiD_read_pairs_per_amplicon`: The desired number of read pairs per amplicon
         * `out_dir`: The simulation's output directory
+* **[Sequencing_ARTSOLiDAmpliconPairedEnd](../blob/master/modules/Sequencing_ARTSOLiDAmpliconPairedEnd.py)**
+    * Uses ART to simulate realistic SOLiD reads (amplicon paired-end, F3-F5)
+    * Generates one sequencing run per sampled individual
+    * Requirements:
+        * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
+    * Config Parameters:
+        * `art_SOLiD_path`: The path to your `art_SOLiD` executable (or simply `"art_SOLiD"` if it is in your `PATH` variable
+        * `art_SOLiD_options`: The command-line arguments with which to run `art_SOLiD` (excluding `<INPUT_SEQ_FILE>`, `<OUTPUT_FILE_PREFIX>`, `<LEN_READ>`, and `<FOLD_COVERAGE>`)
+            * To use default settings, simply use the empty string (i.e., `""`)
+        * `art_SOLiD_len_read_F3`: The desired length of F3 reads (max 75)
+        * `art_SOLiD_len_read_F5`: The desired length of F5 reads (max 75)
+        * `art_SOLiD_read_pairs_per_amplicon`: The desired number of read pairs per amplicon
+        * `out_dir`: The simulation's output directory
 * **[Sequencing_ARTSOLiDAmpliconSingleEnd](../blob/master/modules/Sequencing_ARTSOLiDAmpliconSingleEnd.py)**
     * Uses ART to simulate realistic SOLiD reads (amplicon single-end, F3)
     * Generates one sequencing run per sampled individual
