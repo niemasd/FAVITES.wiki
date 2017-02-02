@@ -48,7 +48,7 @@ The **Sequencing** module simulates sequencing imperfections (sequence subsampli
         * `art_illumina_path`: The path to your `art_illumina` executable (or simply `"art_illumina"` if it is in your `PATH` variable
         * `art_illumina_options`: The command-line arguments with which to run `art_illumina` (excluding `-i` and `-o`)
         * `out_dir`: The simulation's output directory
-* **[Sequencing_SOLiDSingleEnd](../blob/master/modules/Sequencing_SOLiDSingleEnd.py)**
+* **[Sequencing_ARTSOLiDSingleEnd](../blob/master/modules/Sequencing_ARTSOLiDSingleEnd.py)**
     * Uses ART to simulate realistic SOLiD reads (single-end)
     * Generates one sequencing run per sampled individual
     * Requirements:
