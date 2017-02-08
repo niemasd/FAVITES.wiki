@@ -7,6 +7,7 @@ As mentioned in the [FAVITES description](./), the simulation process was broken
 * [ContactNetworkNode](./Module:-ContactNetworkNode)
 * [Driver](./Module:-Driver)
 * [EndCriteria](./Module:-EndCriteria)
+* [Logging](./Module:-Logging)
 * [NodeEvolution](./Module:-NodeEvolution)
 * [NodeSample](./Module:-NodeSample)
 * [PostValidation](./Module:-PostValidation)
