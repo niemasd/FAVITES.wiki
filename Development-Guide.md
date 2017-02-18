@@ -22,8 +22,8 @@ class EndCriteria_Time(EndCriteria):
     # fill in the class
 ```
 
-## ModuleList.json
-To simplify the process of loading the available module implementations, we have created a JSON database, [ModuleList.json](../blob/master/modules/ModuleList.json), which contains the usage information for each module implementation. Specifically, for each module, it contains all implementations, and for each implementation, it contains a list of required user arguments to be contained in the user's configuration file. Below is the general structure of the database:
+## FAVITES_ModuleList.json
+To simplify the process of loading the available module implementations, we have created a JSON database, [FAVITES_ModuleList.json](../blob/master/modules/FAVITES_ModuleList.json), which contains the usage information for each module implementation. Specifically, for each module, it contains all implementations, and for each implementation, it contains a list of required user arguments to be contained in the user's configuration file. Below is the general structure of the database:
 
 ```json
 {
