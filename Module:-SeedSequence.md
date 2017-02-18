@@ -28,6 +28,16 @@ The **SeedSequence** module generates initial infection sequence(s) and infectio
         * None
     * Config Parameters:
         * `seed_sequence_length`: The desired length of the seed sequences
+* **[SeedSequence_RandomWeighted](../blob/master/modules/SeedSequence_RandomWeighted.py)**
+    * Seed sequences are randomly generated from the DNA alphabet with user-specified nucleotide frequencies
+    * Users specify Pr(A), Pr(C), and Pr(G), and Pr(T) = 1 - Pr(A) - Pr(C) - Pr(G)
+    * Requirements:
+        * None
+    * Config Parameters:
+        * `seed_sequence_length`: The desired length of the seed sequences
+        * `seed_prob_A`: Probability of A
+        * `seed_prob_C`: Probability of C
+        * `seed_prob_G`: Probability of G
 * **[SeedSequence_User](../blob/master/modules/SeedSequence_User.py)**
     * Seed sequences specified by the user
     * Requirements:
