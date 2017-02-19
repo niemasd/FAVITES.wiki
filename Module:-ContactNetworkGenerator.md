@@ -1,6 +1,17 @@
 The **ContactNetworkGenerator** module creates an edge list representing the input contact network (either by reading it from file or generating it). See the [source code](../blob/master/modules/ContactNetworkGenerator.py) to see what is defined by the abstract class.
 
 ## List of Implementations
+* **[ContactNetworkGenerator_ErdosRenyi](../blob/master/modules/ContactNetworkGenerator_ErdosRenyi.py)**
+    * Implements the ContactNetworkGenerator using the [Erdős–Rényi (ER) model](https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93R%C3%A9nyi_model)
+        * Under the ER model, each of the possible n(n-1)/2 undirected or n(n-1) directed edges is chosen with a probability *p*
+    * The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
+    * Requirements:
+        * [NetworkX](https://networkx.github.io/)
+    * Config Parameters:
+        * `num_cn_nodes`: Desired number of nodes in the contact network
+        * `er_prob`: The ER model probability *p*
+        * `d_or_u`: "d" if you want directed edges, or "u" if you want undirected edges
+        * `out_dir`: The simulation's output directory
 * **[ContactNetworkGenerator_File](../blob/master/modules/ContactNetworkGenerator_File.py)**
     * Implements the ContactNetworkGenerator module such that the contact network edge list is read from file
     * Requirements:
