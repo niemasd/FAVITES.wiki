@@ -23,6 +23,15 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
         * `barbell_m1`: The *m1* parameter of the Barbell Graph
         * `barbell_m2`: The *m2* parameter of the Barbell Graph
         * `out_dir`: The simulation's output directory
+* **[ContactNetworkGenerator_Complete](../blob/master/modules/ContactNetworkGenerator_Complete.py)**
+    * Implements the ContactNetworkGenerator using the [Complete Graph](https://en.wikipedia.org/wiki/Complete_graph)
+        * The resulting graphs are undirected
+    * The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
+    * Requirements:
+        * [NetworkX](https://networkx.github.io/)
+    * Config Parameters:
+        * `num_cn_nodes`: Desired number of nodes in the contact network
+        * `out_dir`: The simulation's output directory
 * **[ContactNetworkGenerator_ErdosRenyi](../blob/master/modules/ContactNetworkGenerator_ErdosRenyi.py)**
     * Implements the ContactNetworkGenerator using the [Erdős–Rényi (ER) model](https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93R%C3%A9nyi_model)
         * Under the ER model, each of the possible n(n-1)/2 undirected or n(n-1) directed edges is chosen with a probability *p*
