@@ -43,6 +43,17 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
         * `cave_num_cliques`: Number of cliques
         * `cave_clique_size`: Number of nodes in each clique
         * `out_dir`: The simulation's output directory
+* **[ContactNetworkGenerator_CavemanRelaxed](../blob/master/modules/ContactNetworkGenerator_CavemanRelaxed.py)**
+    * Implements the ContactNetworkGenerator using the [Relaxed Caveman Graph](https://networkx.github.io/documentation/development/reference/generated/networkx.generators.community.relaxed_caveman_graph.html)
+        * The resulting graphs are undirected
+    * The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
+    * Requirements:
+        * [NetworkX](https://networkx.github.io/)
+    * Config Parameters:
+        * `cave_num_cliques`: Number of cliques
+        * `cave_clique_size`: Number of nodes in each clique
+        * `cave_prob`: Probability of rewiring each edge
+        * `out_dir`: The simulation's output directory
 * **[ContactNetworkGenerator_Complete](../blob/master/modules/ContactNetworkGenerator_Complete.py)**
     * Implements the ContactNetworkGenerator using the [Complete Graph](https://en.wikipedia.org/wiki/Complete_graph)
         * The resulting graphs are undirected
