@@ -14,7 +14,7 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
         * `out_dir`: The simulation's output directory
 * **[ContactNetworkGenerator_Barbell](../blob/master/modules/ContactNetworkGenerator_Barbell.py)**
     * Implements the ContactNetworkGenerator using the [Barbell Graph](https://en.wikipedia.org/wiki/Barbell_graph)
-        * Two identical complete graphs *K*_{*m1*} form the left and right bells and are connected by a path *P*_{*m2*}.
+        * Two identical complete graphs *K*{*m1*} form the left and right bells and are connected by a path *P*{*m2*}.
         * The resulting graphs are undirected
     * The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
     * Requirements:
