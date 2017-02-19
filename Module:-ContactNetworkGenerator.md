@@ -23,6 +23,16 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
         * `barbell_m1`: The *m1* parameter of the Barbell Graph
         * `barbell_m2`: The *m2* parameter of the Barbell Graph
         * `out_dir`: The simulation's output directory
+* **[ContactNetworkGenerator_Caveman](../blob/master/modules/ContactNetworkGenerator_Caveman.py)**
+    * Implements the ContactNetworkGenerator using the [Caveman Graph](http://mathworld.wolfram.com/CavemanGraph.html)
+        * The resulting graphs are undirected
+    * The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
+    * Requirements:
+        * [NetworkX](https://networkx.github.io/)
+    * Config Parameters:
+        * `cave_num_cliques`: Number of cliques
+        * `cave_clique_size`: Number of nodes in each clique
+        * `out_dir`: The simulation's output directory
 * **[ContactNetworkGenerator_Complete](../blob/master/modules/ContactNetworkGenerator_Complete.py)**
     * Implements the ContactNetworkGenerator using the [Complete Graph](https://en.wikipedia.org/wiki/Complete_graph)
         * The resulting graphs are undirected
