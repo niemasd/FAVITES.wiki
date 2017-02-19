@@ -2,7 +2,7 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
 
 ## List of Implementations
 * **[ContactNetworkGenerator_BarabasiAlbert](../blob/master/modules/ContactNetworkGenerator_BarabasiAlbert.py)**
-    * Implements the ContactNetworkGenerator using the [Barabási-Albert model (BA) model](https://en.wikipedia.org/wiki/Barab%C3%A1si%E2%80%93Albert_model)
+    * Implements the ContactNetworkGenerator using the [Barabási-Albert (BA) model](https://en.wikipedia.org/wiki/Barab%C3%A1si%E2%80%93Albert_model)
         * Under the BA model, a graph of *n* nodes is grown by attaching new nodes each with *m* edges that are preferentially attached to existing nodes with high degree
         * The resulting graphs are undirected
     * The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
@@ -38,4 +38,21 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
         * `num_cn_nodes`: Desired number of nodes in the contact network
         * `num_cn_edges`: Desired number of edges in the contact network
         * `d_or_u`: "d" if you want directed edges, or "u" if you want undirected edges
+        * `out_dir`: The simulation's output directory
+* **[ContactNetworkGenerator_WattsStrogatz](../blob/master/modules/ContactNetworkGenerator_WattsStrogatz.py)**
+    * Implements the ContactNetworkGenerator using the [Watts-Strogatz (WS) model](https://en.wikipedia.org/wiki/Watts_and_Strogatz_model)
+        * The algorithm behind the WS model is as follows:
+            1. Create a ring over *n* nodes
+            2. Each node in the ring is connected with its *k* nearest neighbors (*k*-1 neighbors if *k* is odd)
+            3. Shortcuts are created by replacing some edges as follows:
+                * For each edge (*u*,*v*) in the underlying "*n*-ring with *k* nearest neighbors":
+                    * With probability *p*, replace it with a new edge (*u*,*w*) with a uniformly random choice of existing node *w*
+        * The resulting graphs are undirected
+    * The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
+    * Requirements:
+        * [NetworkX](https://networkx.github.io/)
+    * Config Parameters:
+        * `num_cn_nodes`: Desired number of nodes in the contact network (*n*)
+        * `ws_k`: Each node is connected to *k* nearest neighbors in ring topology
+        * `ws_prob`: The probability of rewiring each edge (*p*)
         * `out_dir`: The simulation's output directory
