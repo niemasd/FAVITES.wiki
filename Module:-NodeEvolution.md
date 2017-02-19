@@ -2,7 +2,7 @@ The **NodeEvolution** module evolves the phylogenetic trees of the viruses withi
 
 ## List of Implementations
 * **[NodeEvolution_BirthDeath](../blob/master/modules/NodeEvolution_BirthDeath.py)**
-    * Evolves viral phylogenetic trees based on the Birth-Death model using DendroPy's [birth_death_tree](https://pythonhosted.org/DendroPy/library/birthdeath.html#dendropy.model.birthdeath.birth_death_tree) function
+    * Evolves viral phylogenetic trees based on a [Birth-Death process](https://en.wikipedia.org/wiki/Birth%E2%80%93death_process) using DendroPy's [birth_death_tree](https://pythonhosted.org/DendroPy/library/birthdeath.html#dendropy.model.birthdeath.birth_death_tree) function
     * Requirements:
         * [DendroPy](http://www.dendropy.org/)
     * Config Parameters:
