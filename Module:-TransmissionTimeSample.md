@@ -13,3 +13,11 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * None
     * Config Parameters:
         * `fixed_transmission_time_delta`: Fixed time delta between consecutive transmission events
+* **[TransmissionTimeSample_TransmissionFile](../blob/master/modules/TransmissionTimeSample_TransmissionFile.py)**
+    * Transmission network is read from file
+    * Requirements:
+        * Must use `EndCriteria_TransmissionFile` module
+        * Must use `SeedSelection_TransmissionFile` module
+        * Must use `TransmissionNodeSample_TransmissionFile` module
+    * Config Parameters:
+        * `transmission_network_file`: The desired transmission network (see the [File Formats](./File-Formats) page for format information)
