@@ -10,7 +10,9 @@ The **SeedSelection** module chooses which nodes in the [ContactNetwork](./Modul
 * **[SeedSelection_TransmissionFile](../blob/master/modules/SeedSelection_TransmissionFile.py)**
     * Transmission network is read from file
     * Requirements:
-        * None
+        * Must use `EndCriteria_TransmissionFile` module
+        * Must use `TransmissionNodeSample_TransmissionFile` module
+        * Must use `TransmissionTimeSample_TransmissionFile` module
     * Config Parameters:
         * `transmission_network_file`: The desired transmission network (see the [File Formats](./File-Formats) page for format information)
         * `seed_file`: The desired seed nodes (see the [File Formats](./File-Formats) page for format information)
