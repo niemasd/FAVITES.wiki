@@ -7,3 +7,11 @@ The **TransmissionNodeSample** module chooses two nodes to be involved in a give
         * None
     * Config Parameters:
         * None
+* **[TransmissionNodeSample_TransmissionFile](../blob/master/modules/TransmissionNodeSample_TransmissionFile.py)**
+    * Transmission network is read from file
+    * Requirements:
+        * Must use `EndCriteria_TransmissionFile ` module
+        * Must use `SeedSelection_TransmissionFile` module
+        * Must use `TransmissionTimeSample_TransmissionFile` module
+    * Config Parameters:
+        * `transmission_network_file`: The desired transmission network (see the [File Formats](./File-Formats) page for format information)
