@@ -15,6 +15,7 @@ The **EndCriteria** module determines whether or not the simulation process shou
         * Must use `NodeSample_Perfect` module
         * Must use `SequenceEvolution_NoMutation` module
         * Must use `Sequencing_Perfect` module
+        * Must use `TransmissionTime_Instant` module
     * Config Parameters:
         * None
 * **[EndCriteria_Time](../blob/master/modules/EndCriteria_Time.py)**
