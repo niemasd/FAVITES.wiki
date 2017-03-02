@@ -68,3 +68,9 @@ Below is an example of this file format. Note that `<TAB>` is referring to a sin
     Eric<TAB>Curt<TAB>3
     Curt<TAB>Bill<TAB>4
     Curt<TAB>Bill<TAB>5
+
+## Seed File Format
+Some modules may require that you pass in the desired seed nodes by file (the `seed_file` parameter). This file should just contain the seed node names, delimited by newlines. Below is an example of this file format.
+
+    Eric
+    Bill
