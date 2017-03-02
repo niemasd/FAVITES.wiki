@@ -8,6 +8,12 @@ The **EndCriteria** module determines whether or not the simulation process shou
     * Config Parameters:
         * `end_time`: The time at which to end the transmission simulation
         * `end_transmissions`: The number of transmissions after which to end the transmission simulation
+* **[EndCriteria_Instant](../blob/master/modules/EndCriteria_Instant.py)**
+    * Simulations end before any transmissions occur (useful if you want to only simulate a contact network)
+    * Requirements:
+        * Must use `SequenceEvolution_NoMutation` module
+    * Config Parameters:
+        * None
 * **[EndCriteria_Time](../blob/master/modules/EndCriteria_Time.py)**
     * The user can specify an end time, and the simulation will end when the time is reached
     * Requirements:
