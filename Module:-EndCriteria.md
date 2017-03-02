@@ -11,7 +11,10 @@ The **EndCriteria** module determines whether or not the simulation process shou
 * **[EndCriteria_Instant](../blob/master/modules/EndCriteria_Instant.py)**
     * Simulations end before any transmissions occur (useful if you want to only simulate a contact network)
     * Requirements:
+        * Must use `NodeEvolution_None` module
+        * Must use `NodeSample_Perfect` module
         * Must use `SequenceEvolution_NoMutation` module
+        * Must use `Sequencing_Perfect` module
     * Config Parameters:
         * None
 * **[EndCriteria_Time](../blob/master/modules/EndCriteria_Time.py)**
