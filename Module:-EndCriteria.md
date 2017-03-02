@@ -14,6 +14,14 @@ The **EndCriteria** module determines whether or not the simulation process shou
         * None
     * Config Parameters:
         * `end_time`: The time at which to end the transmission simulation
+* **[EndCriteria_TransmissionFile](../blob/master/modules/EndCriteria_TransmissionFile.py)**
+    * Transmission network is read from file
+    * Requirements:
+        * Must use `SeedSelection_TransmissionFile` module
+        * Must use `TransmissionNodeSample_TransmissionFile` module
+        * Must use `TransmissionTimeSample_TransmissionFile` module
+    * Config Parameters:
+        * `transmission_network_file`: The desired transmission network (see the [File Formats](./File-Formats) page for format information)
 * **[EndCriteria_Transmissions](../blob/master/modules/EndCriteria_Transmissions.py)**
     * The user can specify an ending number of transmissions, and the simulation will end when the number of transmissions is reached
     * Requirements:
