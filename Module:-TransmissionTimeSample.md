@@ -20,4 +20,4 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * Must use `SeedSelection_TransmissionFile` module
         * Must use `TransmissionNodeSample_TransmissionFile` module
     * Config Parameters:
-        * `transmission_network_file`: The desired transmission network (see the [File Formats](./File-Formats) page for format information)
+        * `transmission_network_file`: The desired transmission network, represented in the [FAVITES Transmission Network File Format](./File-Formats#transmission-network-file-format)
