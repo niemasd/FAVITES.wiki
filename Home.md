@@ -24,7 +24,7 @@ To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Each
     * [NumPy](http://www.numpy.org/): ```pip3 install numpy```
     * [Pyvolve](http://sjspielman.org/pyvolve/): ```pip3 install pyvolve```
 * **R Packages:**
-    * [outbreaker](https://sites.google.com/site/therepiproject/r-pac/outbreaker): ```install.packages("outbreaker", dependencies=TRUE)```
+    * [EpiModel](http://www.epimodel.org/): ```install.packages("EpiModel", dependencies = TRUE)```
 * **Software:**
     * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
     * [DWGSIM](https://github.com/nh13/DWGSIM)
