@@ -23,13 +23,11 @@ To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Each
     * [NetworkX](https://networkx.github.io/): ```pip3 install networkx```
     * [NumPy](http://www.numpy.org/): ```pip3 install numpy```
     * [Pyvolve](http://sjspielman.org/pyvolve/): ```pip3 install pyvolve```
-* **R Packages:**
-    * [EpiModel](http://www.epimodel.org/): ```install.packages("EpiModel", dependencies = TRUE)```
 * **Software:**
     * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
     * [DWGSIM](https://github.com/nh13/DWGSIM)
     * [HMMER](http://hmmer.org/)
-    * [R](https://www.r-project.org/)
+    * [Sispread](http://sispread.sourceforge.net/)
 
 ## Usage
 To run FAVITES, you can use [run_favites.py](../blob/master/run_favites.py):
