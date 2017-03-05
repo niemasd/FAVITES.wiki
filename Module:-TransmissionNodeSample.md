@@ -8,6 +8,12 @@ The **TransmissionNodeSample** module chooses two nodes to be involved in a give
         * None
     * Config Parameters:
         * None
+* **[TransmissionNodeSample_SI](../blob/master/modules/TransmissionNodeSample_SI.py)**
+    * Transmission network is simulated via the [SI model](http://math.jccc.edu:8180/webMathematica/JSP/mmartin/SImodel.jsp)
+    * Requirements:
+        * Must use `TransmissionTimeSample_SI` module
+    * Config Parameters:
+        * `infection_rate`: The rate at which susceptible individuals are infected (per infected and time)
 * **[TransmissionNodeSample_TransmissionFile](../blob/master/modules/TransmissionNodeSample_TransmissionFile.py)**
     * Transmission network is read from file
     * Requirements:
