@@ -19,6 +19,12 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * None
     * Config Parameters:
         * None
+* **[TransmissionTimeSample_SI](../blob/master/modules/TransmissionTimeSample_SI.py)**
+    * Transmission network is simulated via the [SI model](http://math.jccc.edu:8180/webMathematica/JSP/mmartin/SImodel.jsp)
+    * Requirements:
+        * Must use `TransmissionNodeSample_SI` module
+    * Config Parameters:
+        * `infection_rate`: The rate at which susceptible individuals are infected (per infected and time)
 * **[TransmissionTimeSample_TransmissionFile](../blob/master/modules/TransmissionTimeSample_TransmissionFile.py)**
     * Transmission network is read from file
     * Requirements:
