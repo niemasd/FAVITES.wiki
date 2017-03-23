@@ -14,6 +14,12 @@ The **TransmissionNodeSample** module chooses two nodes to be involved in a give
         * Must use `TransmissionTimeSample_SI` module
     * Config Parameters:
         * `infection_rate`: The rate at which susceptible individuals are infected (per infected and time)
+* **[TransmissionTimeSample_SI](../blob/master/modules/TransmissionTimeSample_SI.py)**
+    * Transmission network is simulated via the [SI model](http://math.jccc.edu:8180/webMathematica/JSP/mmartin/SImodel.jsp)
+    * Requirements:
+        * Must use `TransmissionNodeSample_SI` module
+    * Config Parameters:
+        * `infection_rate`: The rate at which susceptible individuals are infected (per infected and time)
 * **[TransmissionNodeSample_SISGEMF](../blob/master/modules/TransmissionNodeSample_SISGEMF.py)**
     * Transmission network is simulated via the [SIS model](http://math.jccc.edu:8180/webMathematica/JSP/mmartin/SImodel.jsp) using [GEMF](https://arxiv.org/abs/1604.02175)
     * Requirements:
