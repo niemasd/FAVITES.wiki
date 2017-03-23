@@ -9,9 +9,9 @@ The **EndCriteria** module determines whether or not the simulation process shou
         * `end_time`: The time at which to end the transmission simulation
         * `end_transmissions`: The number of transmissions after which to end the transmission simulation
 * **[EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py)**
-    * For use with a GEMF [TransmissionNodeSample](./Module:-TransmissionNodeSample) and [TransmissionTimeSample](./Module:-TransmissionTimeSample) module
+    * For use with a GEMF [TransmissionTimeSample](./Module:-TransmissionTimeSample) module
     * Requirements:
-        * Must use a GEMF [TransmissionNodeSample](./Module:-TransmissionNodeSample) module
+        * Must use `TransmissionNodeSample_GEMF` module
         * Must use a GEMF [TransmissionTimeSample](./Module:-TransmissionTimeSample) module
     * Config Parameters:
         * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
