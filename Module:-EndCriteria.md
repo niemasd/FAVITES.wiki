@@ -15,7 +15,6 @@ The **EndCriteria** module determines whether or not the simulation process shou
         * Must use a GEMF [TransmissionTimeSample](./Module:-TransmissionTimeSample) module
     * Config Parameters:
         * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
-        * `end_transmissions`: The number of transmissions after which to end the transmission simulation
 * **[EndCriteria_Instant](../blob/master/modules/EndCriteria_Instant.py)**
     * Simulations end before any transmissions occur (useful if you want to only simulate a contact network)
     * Requirements:
