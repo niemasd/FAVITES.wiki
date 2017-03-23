@@ -7,7 +7,7 @@ The **Sequencing** module simulates sequencing imperfections (sequence subsampli
     * Requirements:
         * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
     * Config Parameters:
-        * `art_454_path`: The path to your `art_454` executable (or simply `"art_454"` if it is in your `PATH` variable
+        * `art_454_path`: The path to your `art_454` executable (or simply `"art_454"` if it is in your `PATH` variable)
         * `art_454_options`: The command-line arguments with which to run `art_454` (excluding `<-A|-B>`, `<INPUT_SEQ_FILE>`, `<OUTPUT_FILE_PREFIX>`, and `<#_READS/#_READ_PAIRS_PER_AMPLICON>`)
             * To use default settings, simply use the empty string (i.e., `""`)
         * `art_454_amplicon_mode`: The desired mode of amplicon sequencing
@@ -21,7 +21,7 @@ The **Sequencing** module simulates sequencing imperfections (sequence subsampli
     * Requirements:
         * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
     * Config Parameters:
-        * `art_454_path`: The path to your `art_454` executable (or simply `"art_454"` if it is in your `PATH` variable
+        * `art_454_path`: The path to your `art_454` executable (or simply `"art_454"` if it is in your `PATH` variable)
         * `art_454_options`: The command-line arguments with which to run `art_454` (excluding `<INPUT_SEQ_FILE>`, `<OUTPUT_FILE_PREFIX>`, `<FOLD_COVERAGE>`, `<MEAN_FRAG_LEN>`, and `<STD_DEV>`)
             * To use default settings, simply use the empty string (i.e., `""`)
         * `art_454_fold_coverage`: The desired fold of read coverage
@@ -34,7 +34,7 @@ The **Sequencing** module simulates sequencing imperfections (sequence subsampli
     * Requirements:
         * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
     * Config Parameters:
-        * `art_454_path`: The path to your `art_454` executable (or simply `"art_454"` if it is in your `PATH` variable
+        * `art_454_path`: The path to your `art_454` executable (or simply `"art_454"` if it is in your `PATH` variable)
         * `art_454_options`: The command-line arguments with which to run `art_454` (excluding `<INPUT_SEQ_FILE>`, `<OUTPUT_FILE_PREFIX>`, and `<FOLD_COVERAGE>`)
             * To use default settings, simply use the empty string (i.e., `""`)
         * `art_454_fold_coverage`: The desired fold of read coverage
@@ -45,7 +45,7 @@ The **Sequencing** module simulates sequencing imperfections (sequence subsampli
     * Requirements:
         * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
     * Config Parameters:
-        * `art_illumina_path`: The path to your `art_illumina` executable (or simply `"art_illumina"` if it is in your `PATH` variable
+        * `art_illumina_path`: The path to your `art_illumina` executable (or simply `"art_illumina"` if it is in your `PATH` variable)
         * `art_illumina_options`: The command-line arguments with which to run `art_illumina` (excluding `-i` and `-o`)
         * `out_dir`: The simulation's output directory
 * **[Sequencing_ARTSOLiDAmpliconMatePair](../blob/master/modules/Sequencing_ARTSOLiDAmpliconMatePair.py)**
@@ -54,7 +54,7 @@ The **Sequencing** module simulates sequencing imperfections (sequence subsampli
     * Requirements:
         * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
     * Config Parameters:
-        * `art_SOLiD_path`: The path to your `art_SOLiD` executable (or simply `"art_SOLiD"` if it is in your `PATH` variable
+        * `art_SOLiD_path`: The path to your `art_SOLiD` executable (or simply `"art_SOLiD"` if it is in your `PATH` variable)
         * `art_SOLiD_options`: The command-line arguments with which to run `art_SOLiD` (excluding `<INPUT_SEQ_FILE>`, `<OUTPUT_FILE_PREFIX>`, `<LEN_READ>`, and `<READ_PAIRS_PER_AMPLICON>`)
             * To use default settings, simply use the empty string (i.e., `""`)
         * `art_SOLiD_len_read`: The desired length of F3/R3 reads (max 75)
@@ -66,7 +66,7 @@ The **Sequencing** module simulates sequencing imperfections (sequence subsampli
     * Requirements:
         * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
     * Config Parameters:
-        * `art_SOLiD_path`: The path to your `art_SOLiD` executable (or simply `"art_SOLiD"` if it is in your `PATH` variable
+        * `art_SOLiD_path`: The path to your `art_SOLiD` executable (or simply `"art_SOLiD"` if it is in your `PATH` variable)
         * `art_SOLiD_options`: The command-line arguments with which to run `art_SOLiD` (excluding `<INPUT_SEQ_FILE>`, `<OUTPUT_FILE_PREFIX>`, `<LEN_READ_F3>`, `<LEN_READ_F5>`, and `<READ_PAIRS_PER_AMPLICON>`)
             * To use default settings, simply use the empty string (i.e., `""`)
         * `art_SOLiD_len_read_F3`: The desired length of F3 reads (max 75)
@@ -79,7 +79,7 @@ The **Sequencing** module simulates sequencing imperfections (sequence subsampli
     * Requirements:
         * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
     * Config Parameters:
-        * `art_SOLiD_path`: The path to your `art_SOLiD` executable (or simply `"art_SOLiD"` if it is in your `PATH` variable
+        * `art_SOLiD_path`: The path to your `art_SOLiD` executable (or simply `"art_SOLiD"` if it is in your `PATH` variable)
         * `art_SOLiD_options`: The command-line arguments with which to run `art_SOLiD` (excluding `<INPUT_SEQ_FILE>`, `<OUTPUT_FILE_PREFIX>`, `<LEN_READ>`, and `<READS_PER_AMPLICON>`)
             * To use default settings, simply use the empty string (i.e., `""`)
         * `art_SOLiD_len_read`: The desired length of F3 reads (max 75)
@@ -91,7 +91,7 @@ The **Sequencing** module simulates sequencing imperfections (sequence subsampli
     * Requirements:
         * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
     * Config Parameters:
-        * `art_SOLiD_path`: The path to your `art_SOLiD` executable (or simply `"art_SOLiD"` if it is in your `PATH` variable
+        * `art_SOLiD_path`: The path to your `art_SOLiD` executable (or simply `"art_SOLiD"` if it is in your `PATH` variable)
         * `art_SOLiD_options`: The command-line arguments with which to run `art_SOLiD` (excluding `<INPUT_SEQ_FILE>`, `<OUTPUT_FILE_PREFIX>`, `<LEN_READ>`, and `<FOLD_COVERAGE>`)
             * To use default settings, simply use the empty string (i.e., `""`)
         * `art_SOLiD_len_read`: The desired length of F3/R3 reads (max 75)
@@ -105,7 +105,7 @@ The **Sequencing** module simulates sequencing imperfections (sequence subsampli
     * Requirements:
         * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
     * Config Parameters:
-        * `art_SOLiD_path`: The path to your `art_SOLiD` executable (or simply `"art_SOLiD"` if it is in your `PATH` variable
+        * `art_SOLiD_path`: The path to your `art_SOLiD` executable (or simply `"art_SOLiD"` if it is in your `PATH` variable)
         * `art_SOLiD_options`: The command-line arguments with which to run `art_SOLiD` (excluding `<INPUT_SEQ_FILE>`, `<OUTPUT_FILE_PREFIX>`, `<LEN_READ_F3>`, `<LEN_READ_F5>`, `<FOLD_COVERAGE>`, `<MEAN_FRAG_LEN>`, and `<STD_DEV>`)
             * To use default settings, simply use the empty string (i.e., `""`)
         * `art_SOLiD_len_read_F3`: The desired length of F3 reads (max 75)
@@ -120,7 +120,7 @@ The **Sequencing** module simulates sequencing imperfections (sequence subsampli
     * Requirements:
         * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
     * Config Parameters:
-        * `art_SOLiD_path`: The path to your `art_SOLiD` executable (or simply `"art_SOLiD"` if it is in your `PATH` variable
+        * `art_SOLiD_path`: The path to your `art_SOLiD` executable (or simply `"art_SOLiD"` if it is in your `PATH` variable)
         * `art_SOLiD_options`: The command-line arguments with which to run `art_SOLiD` (excluding `<INPUT_SEQ_FILE>`, `<OUTPUT_FILE_PREFIX>`, `<LEN_READ>`, and `<FOLD_COVERAGE>`)
             * To use default settings, simply use the empty string (i.e., `""`)
         * `art_SOLiD_len_read`: The desired length of F3 reads (max 75)
@@ -132,7 +132,7 @@ The **Sequencing** module simulates sequencing imperfections (sequence subsampli
     * Requirements:
         * [DWGSIM](https://github.com/nh13/DWGSIM)
     * Config Parameters:
-        * `dwgsim_path`: The path to your DWGSIM executable (or simply `"dwgsim"` if it is in your `PATH` variable
+        * `dwgsim_path`: The path to your DWGSIM executable (or simply `"dwgsim"` if it is in your `PATH` variable)
         * `dwgsim_options`: The command-line options with which to run DWGSIM (just the options, not `<in.ref.fa>` or `<out.prefix>`)
             * To use default settings, simply use the empty string (i.e., `""`)
         * `out_dir`: The simulation's output directory
