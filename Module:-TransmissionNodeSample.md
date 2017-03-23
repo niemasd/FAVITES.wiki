@@ -14,27 +14,13 @@ The **TransmissionNodeSample** module chooses two nodes to be involved in a give
         * Must use `TransmissionTimeSample_SI` module
     * Config Parameters:
         * `infection_rate`: The rate at which susceptible individuals are infected (per infected and time)
-* **[TransmissionNodeSample_SIGEMF](../blob/master/modules/TransmissionNodeSample_SIGEMF.py)**
-    * Transmission network is simulated via the [SI model](http://math.jccc.edu:8180/webMathematica/JSP/mmartin/SImodel.jsp) using [GEMF](https://arxiv.org/abs/1604.02175)
+* **[TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py)**
+    * For use with a GEMF [TransmissionTimeSample](./Module:-TransmissionTimeSample) module
     * Requirements:
         * Must use `EndCriteria_GEMF` module
-        * Must use `TransmissionTimeSample_SIGEMF` module
+        * Must use a GEMF [TransmissionTimeSample](./Module:-TransmissionTimeSample) module
     * Config Parameters:
         * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
-        * `si_beta`: The desired infection rate (S to I)
-        * `end_time`: The time at which to end the transmission simulation
-        * `end_transmissions`: The number of transmissions after which to end the transmission simulation
-* **[TransmissionNodeSample_SISGEMF](../blob/master/modules/TransmissionNodeSample_SISGEMF.py)**
-    * Transmission network is simulated via the [SIS model](http://math.jccc.edu:8180/webMathematica/JSP/mmartin/SImodel.jsp) using [GEMF](https://arxiv.org/abs/1604.02175)
-    * Requirements:
-        * Must use `EndCriteria_GEMF` module
-        * Must use `TransmissionTimeSample_SISGEMF` module
-    * Config Parameters:
-        * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
-        * `sis_beta`: The desired infection rate (S to I)
-        * `sis_delta`: The desired curing rate (I to S)
-        * `end_time`: The time at which to end the transmission simulation
-        * `end_transmissions`: The number of transmissions after which to end the transmission simulation
 * **[TransmissionNodeSample_TransmissionFile](../blob/master/modules/TransmissionNodeSample_TransmissionFile.py)**
     * Transmission network is read from file
     * Requirements:
