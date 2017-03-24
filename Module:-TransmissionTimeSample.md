@@ -31,7 +31,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * `sais_kappa`: The desired alert rate (S to A)
         * `sir_delta`: The desired recovery rate (I to S)
         * `end_time`: The time at which to end the transmission simulation
-        * `end_transmissions`: The number of transmissions after which to end the transmission simulation
+        * `end_events`: The number of events (S to I, S to A, A to I, or I to S) after which to end the transmission simulation
 * **[TransmissionTimeSample_SEIRGEMF](../blob/master/modules/TransmissionTimeSample_SEIRGEMF.py)**
     * Transmission network is simulated via the [SEIR model](http://www.public.asu.edu/~hnesse/classes/seir.html) using [GEMF](https://arxiv.org/abs/1604.02175)
     * Requirements:
@@ -43,7 +43,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * `sir_lambda`: The desired rate of becoming infectious (E to I)
         * `sir_delta`: The desired recovery rate (I to R)
         * `end_time`: The time at which to end the transmission simulation
-        * `end_transmissions`: The number of transmissions after which to end the transmission simulation
+        * `end_events`: The number of events (S to E, E to I, or I to R) after which to end the transmission simulation
 * **[TransmissionTimeSample_SI](../blob/master/modules/TransmissionTimeSample_SI.py)**
     * Transmission network is simulated via the [SI model](http://math.jccc.edu:8180/webMathematica/JSP/mmartin/SImodel.jsp)
     * Requirements:
@@ -59,7 +59,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
         * `si_beta`: The desired infection rate (S to I)
         * `end_time`: The time at which to end the transmission simulation
-        * `end_transmissions`: The number of transmissions after which to end the transmission simulation
+        * `end_events`: The number of events (S to I) after which to end the transmission simulation
 * **[TransmissionTimeSample_SIRGEMF](../blob/master/modules/TransmissionTimeSample_SIRGEMF.py)**
     * Transmission network is simulated via the [SIR model](http://mathworld.wolfram.com/SIRModel.html) using [GEMF](https://arxiv.org/abs/1604.02175)
     * Requirements:
@@ -70,7 +70,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * `sir_beta`: The desired infection rate (S to I)
         * `sir_delta`: The desired recovery rate (I to R)
         * `end_time`: The time at which to end the transmission simulation
-        * `end_transmissions`: The number of transmissions after which to end the transmission simulation
+        * `end_events`: The number of events (S to I or I to R) after which to end the transmission simulation
 * **[TransmissionTimeSample_SISGEMF](../blob/master/modules/TransmissionTimeSample_SISGEMF.py)**
     * Transmission network is simulated via the [SIS model](http://math.jccc.edu:8180/webMathematica/JSP/mmartin/SImodel.jsp) using [GEMF](https://arxiv.org/abs/1604.02175)
     * Requirements:
@@ -81,7 +81,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * `sis_beta`: The desired infection rate (S to I)
         * `sis_delta`: The desired curing rate (I to S)
         * `end_time`: The time at which to end the transmission simulation
-        * `end_transmissions`: The number of transmissions after which to end the transmission simulation
+        * `end_events`: The number of events (S to I or I to S) after which to end the transmission simulation
 * **[TransmissionTimeSample_TransmissionFile](../blob/master/modules/TransmissionTimeSample_TransmissionFile.py)**
     * Transmission network is read from file
     * Requirements:
