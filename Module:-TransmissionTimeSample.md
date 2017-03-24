@@ -22,8 +22,8 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
 * **[TransmissionTimeSample_SAISGEMF](../blob/master/modules/TransmissionTimeSample_SAISGEMF.py)**
     * Transmission network is simulated via the [SAIS model](https://arxiv.org/pdf/1107.2464.pdf) using [GEMF](https://arxiv.org/abs/1604.02175)
     * Requirements:
-        * Must use `EndCriteria_GEMF` module
-        * Must use `TransmissionNodeSample_GEMF` module
+        * Must use [EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py) module
+        * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
     * Config Parameters:
         * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
         * `sais_beta`: The desired susceptible infection rate (S to I)
@@ -35,8 +35,8 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
 * **[TransmissionTimeSample_SEIRGEMF](../blob/master/modules/TransmissionTimeSample_SEIRGEMF.py)**
     * Transmission network is simulated via the [SEIR model](http://www.public.asu.edu/~hnesse/classes/seir.html) using [GEMF](https://arxiv.org/abs/1604.02175)
     * Requirements:
-        * Must use `EndCriteria_GEMF` module
-        * Must use `TransmissionNodeSample_GEMF` module
+        * Must use [EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py) module
+        * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
     * Config Parameters:
         * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
         * `sir_beta`: The desired infection rate (S to E)
@@ -53,8 +53,8 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
 * **[TransmissionTimeSample_SIGEMF](../blob/master/modules/TransmissionTimeSample_SIGEMF.py)**
     * Transmission network is simulated via the [SI model](http://math.jccc.edu:8180/webMathematica/JSP/mmartin/SImodel.jsp) using [GEMF](https://arxiv.org/abs/1604.02175)
     * Requirements:
-        * Must use `EndCriteria_GEMF` module
-        * Must use `TransmissionNodeSample_GEMF` module
+        * Must use [EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py) module
+        * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
     * Config Parameters:
         * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
         * `si_beta`: The desired infection rate (S to I)
@@ -63,8 +63,8 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
 * **[TransmissionTimeSample_SIRGEMF](../blob/master/modules/TransmissionTimeSample_SIRGEMF.py)**
     * Transmission network is simulated via the [SIR model](http://mathworld.wolfram.com/SIRModel.html) using [GEMF](https://arxiv.org/abs/1604.02175)
     * Requirements:
-        * Must use `EndCriteria_GEMF` module
-        * Must use `TransmissionNodeSample_GEMF` module
+        * Must use [EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py) module
+        * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
     * Config Parameters:
         * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
         * `sir_beta`: The desired infection rate (S to I)
@@ -74,8 +74,8 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
 * **[TransmissionTimeSample_SISGEMF](../blob/master/modules/TransmissionTimeSample_SISGEMF.py)**
     * Transmission network is simulated via the [SIS model](http://math.jccc.edu:8180/webMathematica/JSP/mmartin/SImodel.jsp) using [GEMF](https://arxiv.org/abs/1604.02175)
     * Requirements:
-        * Must use `EndCriteria_GEMF` module
-        * Must use `TransmissionNodeSample_GEMF` module
+        * Must use [EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py) module
+        * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
     * Config Parameters:
         * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
         * `sis_beta`: The desired infection rate (S to I)
