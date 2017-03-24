@@ -26,7 +26,7 @@ To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Each
 * **Software:**
     * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
     * [DWGSIM](https://github.com/nh13/DWGSIM)
-    * [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
+    * [GEMF](http://www.ece.k-state.edu/netse/software/index.html) (C version)
     * [HMMER](http://hmmer.org/)
 
 ## Usage
