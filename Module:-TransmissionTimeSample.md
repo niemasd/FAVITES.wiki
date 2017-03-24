@@ -26,7 +26,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
     * Config Parameters:
         * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
-        * `sais_beta`: The desired susceptible infection rate (S to I)
+        * `sais_beta`: The desired susceptible infection rate (S→I)
         * `sais_beta_a`: The desired aware infection rate (A to I)
         * `sais_kappa`: The desired alert rate (S to A)
         * `sir_delta`: The desired recovery rate (I to S)
