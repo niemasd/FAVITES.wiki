@@ -2,8 +2,14 @@ The **TransmissionNodeSample** module chooses two nodes to be involved in a give
 
 ## List of Implementations
 * **[TransmissionNodeSample_RandomMultiInfection](../blob/master/modules/TransmissionNodeSample_RandomMultiInfection.py)**
-    * For each transmission, the source node is selected from the set of all infected nodes in the Contact Network with equal probability, and the destination node is selected from the set of all nodes in the Contact Network (excluding the source node) with equal probability
+    * For each transmission, the source node is selected from the set of all infected nodes in the Contact Network with equal probability, and the destination node is selected from the set of all of the source's neighbors with equal probability
         * In other words, multi-infections are allowed
+    * Requirements:
+        * None
+    * Config Parameters:
+        * None
+* **[TransmissionNodeSample_RandomSingleInfection](../blob/master/modules/TransmissionNodeSample_RandomSingleInfection.py)**
+    * For each transmission, the source node is selected from the set of all infected nodes in the Contact Network with equal probability, and the destination node is selected from the set of all of the source's uninfected neighbors with equal probability
     * Requirements:
         * None
     * Config Parameters:
