@@ -1,4 +1,11 @@
-The **Sequencing** module simulates sequencing imperfections (sequence subsampling per individual, sequencing error, post-processing, consensus, ambiguity, etc.). See the [source code](../blob/master/modules/Sequencing.py) to see what is defined by the abstract class.
+The **Sequencing** module simulates sequencing imperfections:
+
+* sequence subsampling per individual,
+* sequencing error
+* post-processing
+* consensus (ambiguity, etc.). 
+
+See the [source code](../blob/master/modules/Sequencing.py) to see what is defined by the abstract class.
 
 ## List of Implementations
 * **[Sequencing_ART454Amplicon](../blob/master/modules/Sequencing_ART454Amplicon.py)**
