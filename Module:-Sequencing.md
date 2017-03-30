@@ -1,9 +1,9 @@
-The **Sequencing** module simulates sequencing imperfections:
+The **Sequencing** module simulates sequencing imperfections, such as the following:
 
-* sequence subsampling per individual,
-* sequencing error
-* post-processing
-* consensus (ambiguity, etc.). 
+* Sequence subsampling per individual
+* Sequencing error
+* Post-processing
+* Consensus (ambiguity, etc.)
 
 See the [source code](../blob/master/modules/Sequencing.py) to see what is defined by the abstract class.
 
