@@ -149,7 +149,7 @@ See the [source code](../blob/master/modules/Sequencing.py) to see what is defin
     * Requirements:
         * [Grinder](https://sourceforge.net/projects/biogrinder/)
     * Config Parameters:
-        * `grinder_path`: The path to your DWGSIM executable (or simply `"grinder"` if it is in your `PATH` variable)
+        * `grinder_path`: The path to your Grinder executable (or simply `"grinder"` if it is in your `PATH` variable)
         * `out_dir`: The simulation's output directory
 * **[Sequencing_Perfect](../blob/master/modules/Sequencing_Perfect.py)**
     * Returns full error-free sequences for all viruses
