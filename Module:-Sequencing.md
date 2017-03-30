@@ -143,7 +143,7 @@ See the [source code](../blob/master/modules/Sequencing.py) to see what is defin
         * `dwgsim_options`: The command-line options with which to run DWGSIM (just the options, not `<in.ref.fa>` or `<out.prefix>`)
             * To use default settings, simply use the empty string (i.e., `""`)
         * `out_dir`: The simulation's output directory
-* **[Sequencing_Grinder](../blob/master/modules/Sequencing_DWGSIM.py)**
+* **[Sequencing_Grinder](../blob/master/modules/Sequencing_Grinder.py)**
     * Uses Grinder to simulate realistic Sanger sequence data from the true sequences
     * Generates one sequencing run per sampled individual
     * Requirements:
