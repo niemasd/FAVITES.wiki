@@ -13,3 +13,9 @@ The **NodeSample** module subsamples the nodes in the Contact Network (to simula
         * None
     * Config Parameters:
         * None
+* **[NodeSample_TransmissionWeighted](../blob/master/modules/NodeSample_TransmissionWeighted.py)**
+    * The probability that a given ContactNetwork node is sampled is weighted by the number of transmission events in which the node was involved (either as the infector or the infectee)
+    * Requirements:
+        * None
+    * Config Parameters:
+        * `node_sample_fraction`: The fraction of total infected nodes you wish to sample
