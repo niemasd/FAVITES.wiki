@@ -86,9 +86,12 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
         * [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
         * Must use [ContactNetwork_PANGEA](../blob/master/modules/ContactNetwork_PANGEA.py) module
         * Must use [ContactNetworkEdge_PANGEA](../blob/master/modules/ContactNetworkEdge_PANGEA.py) module
+        * Must use [ContactNetworkGenerator_PANGEA](../blob/master/modules/ContactNetworkGenerator_PANGEA.py) module
         * Must use [ContactNetworkNode_PANGEA](../blob/master/modules/ContactNetworkNode_PANGEA.py) module
+        * Must use [EndCriteria_Instant](../blob/master/modules/EndCriteria_Instant.py) module
         * Must use [NodeEvolution_PANGEA](../blob/master/modules/NodeEvolution_PANGEA.py) module
         * Must use [NodeSample_PANGEA](../blob/master/modules/NodeSample_PANGEA.py) module
+        * Must use [PostValidation_Dummy](../blob/master/modules/PostValidation_Dummy.py) module
         * Must use [SeedSelection_PANGEA](../blob/master/modules/SeedSelection_PANGEA.py) module
         * Must use [SeedSequence_PANGEA](../blob/master/modules/SeedSequence_PANGEA.py) module
         * Must use [SequenceEvolution_PANGEA](../blob/master/modules/SequenceEvolution_PANGEA.py) module
