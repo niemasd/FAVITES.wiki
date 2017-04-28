@@ -19,17 +19,21 @@ git clone https://github.com/niemasd/FAVITES.git
 
 ## Requirements
 To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Each module implementation may have its own additional dependencies (see corresponding module pages for more information). If you are missing some dependencies, FAVITES can still run if you do not choose modules with missing dependencies. To guarantee that your setup works with *all* module implementations, here is a comprehensive list of dependencies across all current module implementations:
-* **Python 3 Modules:**
-    * [DendroPy](http://www.dendropy.org/): ```pip3 install dendropy```
-    * [NetworkX](https://networkx.github.io/): ```pip3 install networkx```
-    * [NumPy](http://www.numpy.org/): ```pip3 install numpy```
-    * [Pyvolve](http://sjspielman.org/pyvolve/): ```pip3 install pyvolve```
+
 * **Software:**
     * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
     * [DWGSIM](https://github.com/nh13/DWGSIM)
     * [GEMF](http://www.ece.k-state.edu/netse/software/index.html) (C version)
     * [Grinder](https://sourceforge.net/projects/biogrinder/)
     * [HMMER](http://hmmer.org/)
+    * [R](https://www.r-project.org/)
+* **Python 3 Modules:**
+    * [DendroPy](http://www.dendropy.org/): ```pip3 install dendropy```
+    * [NetworkX](https://networkx.github.io/): ```pip3 install networkx```
+    * [NumPy](http://www.numpy.org/): ```pip3 install numpy```
+    * [Pyvolve](http://sjspielman.org/pyvolve/): ```pip3 install pyvolve```
+* **R Modules:**
+    * [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
 
 ## Usage
 To run FAVITES, you can use [run_favites.py](../blob/master/run_favites.py):
