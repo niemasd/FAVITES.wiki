@@ -80,7 +80,7 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
         * None
     * Config Parameters:
         * `contact_network_file`: Full path to the file storing the contact network, represented in the [FAVITES Contact Network File Format](./File-Formats#contact-network-file-format).
-* **[ContactNetworkGenerator_PANGEA](../blob/master/modules/ContactNetworkGenerator_PANGEA)**
+* **[ContactNetworkGenerator_PANGEA](../blob/master/modules/ContactNetworkGenerator_PANGEA.py)**
     * Wrapper for [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
     * Requirements:
         * [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
