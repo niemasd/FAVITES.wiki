@@ -149,10 +149,13 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
     * Config Parameters:
         * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
+        * `svitr_s_to_v`: The desired vaccination rate (S→V)
         * `svitr_beta`: The desired infection rate (S→I)
-        * `svitr_delta`: The desired recovery rate (I→R)
+        * `svitr_i_to_t`: The desired treatment rate (I→T)
+        * `svitr_delta`: The desired untreated recovery rate (I→R)
+        * `svitr_t_to_r`: The desired treated recovery rate (T→R)
         * `end_time`: The time at which to end the transmission simulation
-        * `end_events`: The number of events (S→I or I→R) after which to end the transmission simulation
+        * `end_events`: The number of events (S→V, S→I, I→T, I→R, or T→R) after which to end the transmission simulation
 * **[TransmissionTimeSample_TransmissionFile](../blob/master/modules/TransmissionTimeSample_TransmissionFile.py)**
     * Transmission network is read from file
     * Requirements:
