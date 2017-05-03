@@ -61,6 +61,8 @@ The file format of the transmission networks that are outputted by FAVITES are i
 2. The label of the node to which this edge goes
 3. The time at which this transmission event occurred
 
+Self-edges (i.e., same node in columns 1 and 2) denote removal of infection, either via recovery or death.
+
 Below is an example of this file format. Note that `<TAB>` is referring to a single tab character (i.e., `'\t'`).
 
     Eric<TAB>Bill<TAB>1
@@ -68,6 +70,7 @@ Below is an example of this file format. Note that `<TAB>` is referring to a sin
     Eric<TAB>Curt<TAB>3
     Curt<TAB>Bill<TAB>4
     Curt<TAB>Bill<TAB>5
+    Curt<TAB>Curt<TAB>6
 
 ## Seed File Format
 Some modules may require that you pass in the desired seed nodes by file (the `seed_file` parameter). This file should just contain the seed node names, delimited by newlines. Below is an example of this file format.
