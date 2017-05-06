@@ -149,7 +149,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * `gon_mia_to_ms`: The desired rate at which asymptomatically infected males become cured (MIA→MS)
         * `gon_fia_to_fs`: The desired rate at which asymptomatically infected females become cured (FIA→FS)
         * `end_time`: The time at which to end the transmission simulation
-        * `end_events`: The number of events (MA→MS, MS→MA, MS→MIA, MS→MIS, MIA→MA, MIA→MS, MIS→MA, MIS→MS, FA→FS, FS→FA, FS→FIA, FS→FIS, FIA→FA, FIA→FS, FIS→FA, FIS→FS) after which to end the transmission simulation
+        * `end_events`: The number of events (MA→MS, MS→MA, MS→MIA, MS→MIS, MIA→MA, MIA→MS, MIS→MA, MIS→MS, FA→FS, FS→FA, FS→FIA, FS→FIS, FIA→FA, FIA→FS, FIS→FA, or FIS→FS) after which to end the transmission simulation
 * **[TransmissionTimeSample_SIRGEMF](../blob/master/modules/TransmissionTimeSample_SIRGEMF.py)**
     * Transmission network is simulated via the [SIR model](http://mathworld.wolfram.com/SIRModel.html) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
     * Requirements:
