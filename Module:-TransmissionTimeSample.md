@@ -13,6 +13,39 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * None
     * Config Parameters:
         * `fixed_transmission_time_delta`: Fixed time delta between consecutive transmission events
+* **[TransmissionTimeSample_GonorrheaHethcoteYorkeGEMF](../blob/master/modules/TransmissionTimeSample_GonorrheaHethcoteYorkeGEMF.py)**
+    * Transmission network is simulated the transmission model developed by Hethcote and Yorke as it is described in [this paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1692556/) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
+        * The states are Male and Female Abstinent (MA and FA), Male and Female Susceptible (MS and FS), Male and Female Symptomatic Infected (MIS and FIS), and Male and Female Asymptomatic Infected (MIA and FIA)
+        * Susceptible individuals can be infected symptomatically (MS→MIS and FS→FIS) or asymptomatically (MS→MIA and FS→FIA)
+        * Infected individuals can be cured (MIA→MS, MIS→MS, FIA→FS, and FIS→FS)
+        * Any non-abstinent individual can become abstinent (MS→MA, MIS→MA, MIA→MA, FS→FA, FIS→FA, and FIA→FA)
+            * We assume the MA and FA states are uninfected (i.e., individuals who are infected and transition to abstinence are cured as well)
+        * Abstinent individuals can become sexually active and thus susceptible (MA→MS and FA→FS)
+    * Requirements:
+        * Must use [EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py) module
+        * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
+        * Nodes in the contact network must have an attribute of either `MALE` or `FEMALE`
+            * See the [Contact Network File Format](./File-Formats#contact-network-file-format) documentation
+    * Config Parameters:
+        * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
+        * `gon_ma_to_ms`: The desired rate at which abstinent males become sexually active (MA→MS)
+        * `gon_fa_to_fs`: The desired rate at which abstinent females become sexually active (FA→FS)
+        * `gon_ms_to_ma`: The desired rate at which susceptible males become abstinent (MS→MA)
+        * `gon_fs_to_fa`: The desired rate at which susceptible females become abstinent (FS→FA)
+        * `gon_ms_to_mis`: The desired rate at which susceptible males become symptomatically infected (MS→MIS)
+        * `gon_fs_to_fis`: The desired rate at which susceptible females become symptomatically infected (FS→FIS)
+        * `gon_ms_to_mia`: The desired rate at which susceptible males become asymptomatically infected (MS→MIA)
+        * `gon_fs_to_fia`: The desired rate at which susceptible females become asymptomatically infected (FS→FIA)
+        * `gon_mis_to_ma`: The desired rate at which symptomatically infected males become abstinent (MIS→MA)
+        * `gon_fis_to_fa`: The desired rate at which symptomatically infected females become abstinent (FIS→FA)
+        * `gon_mis_to_ms`: The desired rate at which symptomatically infected males become cured (MIS→MS)
+        * `gon_fis_to_fs`: The desired rate at which symptomatically infected females become cured (FIS→FS)
+        * `gon_mia_to_ma`: The desired rate at which asymptomatically infected males become abstinent (MIA→MA)
+        * `gon_fia_to_fa`: The desired rate at which asymptomatically infected females become abstinent (FIA→FA)
+        * `gon_mia_to_ms`: The desired rate at which asymptomatically infected males become cured (MIA→MS)
+        * `gon_fia_to_fs`: The desired rate at which asymptomatically infected females become cured (FIA→FS)
+        * `end_time`: The time at which to end the transmission simulation
+        * `end_events`: The number of events (MA→MS, MS→MA, MS→MIA, MS→MIS, MIA→MA, MIA→MS, MIS→MA, MIS→MS, FA→FS, FS→FA, FS→FIA, FS→FIS, FIA→FA, FIA→FS, FIS→FA, or FIS→FS) after which to end the transmission simulation
 * **[TransmissionTimeSample_Instant](../blob/master/modules/TransmissionTimeSample_Instant.py)**
     * Each transmission occurs at the current global time
     * Requirements:
@@ -117,39 +150,6 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * `si_beta`: The desired infection rate (S→I)
         * `end_time`: The time at which to end the transmission simulation
         * `end_events`: The number of events (S→I) after which to end the transmission simulation
-* **[TransmissionTimeSample_GonorrheaHethcoteYorkeGEMF](../blob/master/modules/TransmissionTimeSample_GonorrheaHethcoteYorkeGEMF.py)**
-    * Transmission network is simulated the transmission model developed by Hethcote and Yorke as it is described in [this paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1692556/) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
-        * The states are Male and Female Abstinent (MA and FA), Male and Female Susceptible (MS and FS), Male and Female Symptomatic Infected (MIS and FIS), and Male and Female Asymptomatic Infected (MIA and FIA)
-        * Susceptible individuals can be infected symptomatically (MS→MIS and FS→FIS) or asymptomatically (MS→MIA and FS→FIA)
-        * Infected individuals can be cured (MIA→MS, MIS→MS, FIA→FS, and FIS→FS)
-        * Any non-abstinent individual can become abstinent (MS→MA, MIS→MA, MIA→MA, FS→FA, FIS→FA, and FIA→FA)
-            * We assume the MA and FA states are uninfected (i.e., individuals who are infected and transition to abstinence are cured as well)
-        * Abstinent individuals can become sexually active and thus susceptible (MA→MS and FA→FS)
-    * Requirements:
-        * Must use [EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py) module
-        * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
-        * Nodes in the contact network must have an attribute of either `MALE` or `FEMALE`
-            * See the [Contact Network File Format](./File-Formats#contact-network-file-format) documentation
-    * Config Parameters:
-        * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
-        * `gon_ma_to_ms`: The desired rate at which abstinent males become sexually active (MA→MS)
-        * `gon_fa_to_fs`: The desired rate at which abstinent females become sexually active (FA→FS)
-        * `gon_ms_to_ma`: The desired rate at which susceptible males become abstinent (MS→MA)
-        * `gon_fs_to_fa`: The desired rate at which susceptible females become abstinent (FS→FA)
-        * `gon_ms_to_mis`: The desired rate at which susceptible males become symptomatically infected (MS→MIS)
-        * `gon_fs_to_fis`: The desired rate at which susceptible females become symptomatically infected (FS→FIS)
-        * `gon_ms_to_mia`: The desired rate at which susceptible males become asymptomatically infected (MS→MIA)
-        * `gon_fs_to_fia`: The desired rate at which susceptible females become asymptomatically infected (FS→FIA)
-        * `gon_mis_to_ma`: The desired rate at which symptomatically infected males become abstinent (MIS→MA)
-        * `gon_fis_to_fa`: The desired rate at which symptomatically infected females become abstinent (FIS→FA)
-        * `gon_mis_to_ms`: The desired rate at which symptomatically infected males become cured (MIS→MS)
-        * `gon_fis_to_fs`: The desired rate at which symptomatically infected females become cured (FIS→FS)
-        * `gon_mia_to_ma`: The desired rate at which asymptomatically infected males become abstinent (MIA→MA)
-        * `gon_fia_to_fa`: The desired rate at which asymptomatically infected females become abstinent (FIA→FA)
-        * `gon_mia_to_ms`: The desired rate at which asymptomatically infected males become cured (MIA→MS)
-        * `gon_fia_to_fs`: The desired rate at which asymptomatically infected females become cured (FIA→FS)
-        * `end_time`: The time at which to end the transmission simulation
-        * `end_events`: The number of events (MA→MS, MS→MA, MS→MIA, MS→MIS, MIA→MA, MIA→MS, MIS→MA, MIS→MS, FA→FS, FS→FA, FS→FIA, FS→FIS, FIA→FA, FIA→FS, FIS→FA, or FIS→FS) after which to end the transmission simulation
 * **[TransmissionTimeSample_SIRGEMF](../blob/master/modules/TransmissionTimeSample_SIRGEMF.py)**
     * Transmission network is simulated via the [SIR model](http://mathworld.wolfram.com/SIRModel.html) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
     * Requirements:
