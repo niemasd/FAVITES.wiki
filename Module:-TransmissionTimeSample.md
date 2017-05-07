@@ -190,7 +190,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * `end_events`: The number of events (S→I) after which to end the transmission simulation
 * **[TransmissionTimeSample_SIRGEMF](../blob/master/modules/TransmissionTimeSample_SIRGEMF.py)**
     * Transmission network is simulated via the [SIR model](http://mathworld.wolfram.com/SIRModel.html) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
-        * ![SIR](./images/sir.png)
+        * <img src="./images/sir.png" height="100">
     * Requirements:
         * Must use [EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py) module
         * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
