@@ -48,7 +48,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * `end_events`: The number of events (any state change) after which to end the transmission simulation
 * **[TransmissionTimeSample_HIVARTGranichGEMF](../blob/master/modules/TransmissionTimeSample_HIVARTGranichGEMF.py)**
     * Transmission network is simulated the HIV-ART transmission model as it is described in [this paper](http://www.thelancet.com/journals/lancet/article/PIIS0140-6736(08)61697-9/fulltext) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
-        * The states are Non-Susceptible (NS), Susceptible (S), four stages of Infected (I1, I2, I3, and I4), four stages of ART Treated (A1, A2, A3, and A4), and Deceased (D)
+        * The states are Non-Susceptible (NS), Susceptible (S), four stages of Infected (I1, I2, I3, and I4), four stages of ART (A1, A2, A3, and A4), and Deceased (D)
         * Non-susceptible individuals can become susceptible (NS→S) or die (NS→D)
         * Susceptible individuals can become infected (S→I1) or die (S→D)
         * Individuals in stage 1 of infection can go to stage 2 (I1→I2), begin ART (I1→A1), or die (I1→D)
