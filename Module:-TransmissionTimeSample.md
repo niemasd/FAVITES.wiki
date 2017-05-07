@@ -17,6 +17,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
     * Transmission network is simulated the transmission model developed by Hethcote and Yorke as it is described in [this paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1692556/) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
         * The states are Male and Female Abstinent (MA and FA), Male and Female Susceptible (MS and FS), Male and Female Symptomatic Infected (MIS and FIS), and Male and Female Asymptomatic Infected (MIA and FIA)
         * <img src="./images/gonorrhea_hethcote.png" height="100">
+
             * We assume the MA and FA states are uninfected (i.e., individuals who are infected and transition to abstinence are cured as well)
     * Requirements:
         * Must use [EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py) module
