@@ -145,7 +145,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * `pangea_seqtime.mode`: See PANGEA.HIV.sim help (`""` for default)
 * **[TransmissionTimeSample_SAISGEMF](../blob/master/modules/TransmissionTimeSample_SAISGEMF.py)**
     * Transmission network is simulated via the [SAIS model](https://arxiv.org/pdf/1107.2464.pdf) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
-        * ![SAIS](./images/sais.png | height=100)
+        * <img src="./images/sais.png" height="40">
     * Requirements:
         * Must use [EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py) module
         * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
