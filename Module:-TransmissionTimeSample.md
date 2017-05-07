@@ -172,14 +172,14 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * `end_events`: The number of events (S→E, E→I, or I→R) after which to end the transmission simulation
 * **[TransmissionTimeSample_SI](../blob/master/modules/TransmissionTimeSample_SI.py)**
     * Transmission network is simulated via the [SI model](http://math.jccc.edu:8180/webMathematica/JSP/mmartin/SImodel.jsp)
-        * ![SI](./images/si.png)
+        * <img src="./images/si.png" height="100">
     * Requirements:
         * Must use `TransmissionNodeSample_SI` module
     * Config Parameters:
         * `infection_rate`: The rate at which susceptible individuals are infected (per infected and time)
 * **[TransmissionTimeSample_SIGEMF](../blob/master/modules/TransmissionTimeSample_SIGEMF.py)**
     * Transmission network is simulated via the [SI model](http://math.jccc.edu:8180/webMathematica/JSP/mmartin/SImodel.jsp) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
-        * ![SI](./images/SI.png)
+        * <img src="./images/si.png" height="100">
     * Requirements:
         * Must use [EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py) module
         * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
