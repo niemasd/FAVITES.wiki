@@ -165,7 +165,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * `sais_beta`: The desired susceptible infection rate (S→I)
         * `sais_beta_a`: The desired aware infection rate (A→I)
         * `sais_kappa`: The desired alert rate (S→A)
-        * `sir_delta`: The desired recovery rate (I→S)
+        * `sais_delta`: The desired recovery rate (I→S)
         * `end_time`: The time at which to end the transmission simulation
         * `end_events`: The number of events (S→I, S→A, A→I, or I→S) after which to end the transmission simulation
 * **[TransmissionTimeSample_SEIRGEMF](../blob/master/modules/TransmissionTimeSample_SEIRGEMF.py)**
