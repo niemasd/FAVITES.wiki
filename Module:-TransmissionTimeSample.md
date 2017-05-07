@@ -16,7 +16,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
 * **[TransmissionTimeSample_GonorrheaHethcoteYorkeGEMF](../blob/master/modules/TransmissionTimeSample_GonorrheaHethcoteYorkeGEMF.py)**
     * Transmission network is simulated the transmission model developed by Hethcote and Yorke as it is described in [this paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1692556/) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
         * The states are Male and Female Abstinent (MA and FA), Male and Female Susceptible (MS and FS), Male and Female Symptomatic Infected (MIS and FIS), and Male and Female Asymptomatic Infected (MIA and FIA)
-        * <img src="./images/gonorrhea_hethcote.png" height="200">
+        * <img src="./images/gonorrhea_hethcote.png">
 
             * We assume the MA and FA states are uninfected (i.e., individuals who are infected and transition to abstinence are cured as well)
     * Requirements:
@@ -47,7 +47,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
 * **[TransmissionTimeSample_HIVARTGranichGEMF](../blob/master/modules/TransmissionTimeSample_HIVARTGranichGEMF.py)**
     * Transmission network is simulated the HIV-ART transmission model as it is described in [this paper](http://www.thelancet.com/journals/lancet/article/PIIS0140-6736(08)61697-9/fulltext) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
         * The states are Non-Susceptible (NS), Susceptible (S), four stages of Infected (I1, I2, I3, and I4), four stages of ART (A1, A2, A3, and A4), and Deceased (D)
-        * <img src="./images/hiv_art.png" height="100">
+        * <img src="./images/hiv_art.png">
     * Requirements:
         * Must use [EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py) module
         * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
