@@ -17,10 +17,8 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
     * Transmission network is simulated the transmission model developed by Hethcote and Yorke as it is described in [this paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1692556/) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
         * The states are Male and Female Abstinent (MA and FA), Male and Female Susceptible (MS and FS), Male and Female Symptomatic Infected (MIS and FIS), and Male and Female Asymptomatic Infected (MIA and FIA)
         * Susceptible individuals can be infected symptomatically (MS→MIS and FS→FIS) or asymptomatically (MS→MIA and FS→FIA)
-        * Infected individuals can be cured (MIA→MS, MIS→MS, FIA→FS, and FIS→FS)
-        * Any non-abstinent individual can become abstinent (MS→MA, MIS→MA, MIA→MA, FS→FA, FIS→FA, and FIA→FA)
+        * ![GonorrheaHethcoteYorkeGEMF](./images/gonorrhea_hethcote.png)
             * We assume the MA and FA states are uninfected (i.e., individuals who are infected and transition to abstinence are cured as well)
-        * Abstinent individuals can become sexually active and thus susceptible (MA→MS and FA→FS)
     * Requirements:
         * Must use [EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py) module
         * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
@@ -49,16 +47,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
 * **[TransmissionTimeSample_HIVARTGranichGEMF](../blob/master/modules/TransmissionTimeSample_HIVARTGranichGEMF.py)**
     * Transmission network is simulated the HIV-ART transmission model as it is described in [this paper](http://www.thelancet.com/journals/lancet/article/PIIS0140-6736(08)61697-9/fulltext) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
         * The states are Non-Susceptible (NS), Susceptible (S), four stages of Infected (I1, I2, I3, and I4), four stages of ART (A1, A2, A3, and A4), and Deceased (D)
-        * Non-susceptible individuals can become susceptible (NS→S) or die (NS→D)
-        * Susceptible individuals can become infected (S→I1) or die (S→D)
-        * Individuals in stage 1 of infection can go to stage 2 (I1→I2), begin ART (I1→A1), or die (I1→D)
-        * Individuals in stage 1 ART can go to stage 2 (A1→A2), end ART (A1→I1) or die (A1→D)
-        * Individuals in stage 2 of infection can go to stage 3 (I2→I3), begin ART (I2→A2), or die (I2→D)
-        * Individuals in stage 2 ART can go to stage 3 (A2→A3), end ART (A2→I2) or die (A2→D)
-        * Individuals in stage 3 of infection can go to stage 4 (I3→I4), begin ART (I3→A3), or die (I3→D)
-        * Individuals in stage 3 ART can go to stage 4 (A3→A4), end ART (A3→I3) or die (A3→D)
-        * Individuals in stage 4 of infection can begin ART (I4→A4), or die (I4→D)
-        * Individuals in stage 4 ART can end ART (A4→I4) or die (A4→D)
+        * ![HIVARTGranichGEMF](./images/hiv_art.png)
     * Requirements:
         * Must use [EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py) module
         * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
@@ -157,6 +146,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * `pangea_seqtime.mode`: See PANGEA.HIV.sim help (`""` for default)
 * **[TransmissionTimeSample_SAISGEMF](../blob/master/modules/TransmissionTimeSample_SAISGEMF.py)**
     * Transmission network is simulated via the [SAIS model](https://arxiv.org/pdf/1107.2464.pdf) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
+        * ![SAIS](./images/sais.png)
     * Requirements:
         * Must use [EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py) module
         * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
@@ -170,6 +160,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * `end_events`: The number of events (S→I, S→A, A→I, or I→S) after which to end the transmission simulation
 * **[TransmissionTimeSample_SEIRGEMF](../blob/master/modules/TransmissionTimeSample_SEIRGEMF.py)**
     * Transmission network is simulated via the [SEIR model](http://www.public.asu.edu/~hnesse/classes/seir.html) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
+        * ![SEIR](./images/seir.png)
     * Requirements:
         * Must use [EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py) module
         * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
@@ -182,12 +173,14 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * `end_events`: The number of events (S→E, E→I, or I→R) after which to end the transmission simulation
 * **[TransmissionTimeSample_SI](../blob/master/modules/TransmissionTimeSample_SI.py)**
     * Transmission network is simulated via the [SI model](http://math.jccc.edu:8180/webMathematica/JSP/mmartin/SImodel.jsp)
+        * ![SI](./images/si.png)
     * Requirements:
         * Must use `TransmissionNodeSample_SI` module
     * Config Parameters:
         * `infection_rate`: The rate at which susceptible individuals are infected (per infected and time)
 * **[TransmissionTimeSample_SIGEMF](../blob/master/modules/TransmissionTimeSample_SIGEMF.py)**
     * Transmission network is simulated via the [SI model](http://math.jccc.edu:8180/webMathematica/JSP/mmartin/SImodel.jsp) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
+        * ![SI](./images/SI.png)
     * Requirements:
         * Must use [EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py) module
         * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
@@ -198,6 +191,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * `end_events`: The number of events (S→I) after which to end the transmission simulation
 * **[TransmissionTimeSample_SIRGEMF](../blob/master/modules/TransmissionTimeSample_SIRGEMF.py)**
     * Transmission network is simulated via the [SIR model](http://mathworld.wolfram.com/SIRModel.html) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
+        * ![SIR](./images/sir.png)
     * Requirements:
         * Must use [EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py) module
         * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
@@ -209,6 +203,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * `end_events`: The number of events (S→I or I→R) after which to end the transmission simulation
 * **[TransmissionTimeSample_SISGEMF](../blob/master/modules/TransmissionTimeSample_SISGEMF.py)**
     * Transmission network is simulated via the [SIS model](http://math.jccc.edu:8180/webMathematica/JSP/mmartin/SImodel.jsp) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
+        * ![SIS](./images/sis.png)
     * Requirements:
         * Must use [EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py) module
         * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
@@ -220,9 +215,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * `end_events`: The number of events (S→I or I→S) after which to end the transmission simulation
 * **[TransmissionTimeSample_SVITRGEMF](../blob/master/modules/TransmissionTimeSample_SVITRGEMF.py)**
     * Transmission network is simulated via an extension of the [SIR model](http://mathworld.wolfram.com/SIRModel.html) dubbed "SVITR" (Susceptible, Vaccinated, Infected, Treated, Recovered) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
-        * Susceptible individuals can be vaccinated (S→V) or infected (S→I)
-        * Infected individuals can be treated (I→T) or can recover (I→R)
-        * Treated individuals can recover (T→R)
+        * ![SVITR](./images/svitr.png)
     * Requirements:
         * Must use [EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py) module
         * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
