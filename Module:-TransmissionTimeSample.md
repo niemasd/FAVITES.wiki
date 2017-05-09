@@ -26,22 +26,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
             * See the [Contact Network File Format](./File-Formats#contact-network-file-format) documentation
     * Config Parameters:
         * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
-        * `gon_ma_to_ms`: The desired rate at which abstinent males become sexually active (MA→MS)
-        * `gon_fa_to_fs`: The desired rate at which abstinent females become sexually active (FA→FS)
-        * `gon_ms_to_ma`: The desired rate at which susceptible males become abstinent (MS→MA)
-        * `gon_fs_to_fa`: The desired rate at which susceptible females become abstinent (FS→FA)
-        * `gon_ms_to_mis`: The desired rate at which susceptible males become symptomatically infected (MS→MIS)
-        * `gon_fs_to_fis`: The desired rate at which susceptible females become symptomatically infected (FS→FIS)
-        * `gon_ms_to_mia`: The desired rate at which susceptible males become asymptomatically infected (MS→MIA)
-        * `gon_fs_to_fia`: The desired rate at which susceptible females become asymptomatically infected (FS→FIA)
-        * `gon_mis_to_ma`: The desired rate at which symptomatically infected males become abstinent (MIS→MA)
-        * `gon_fis_to_fa`: The desired rate at which symptomatically infected females become abstinent (FIS→FA)
-        * `gon_mis_to_ms`: The desired rate at which symptomatically infected males become cured (MIS→MS)
-        * `gon_fis_to_fs`: The desired rate at which symptomatically infected females become cured (FIS→FS)
-        * `gon_mia_to_ma`: The desired rate at which asymptomatically infected males become abstinent (MIA→MA)
-        * `gon_fia_to_fa`: The desired rate at which asymptomatically infected females become abstinent (FIA→FA)
-        * `gon_mia_to_ms`: The desired rate at which asymptomatically infected males become cured (MIA→MS)
-        * `gon_fia_to_fs`: The desired rate at which asymptomatically infected females become cured (FIA→FS)
+        * All transition rates (see entry in [FAVITES_ModuleList.json](../blob/master/modules/FAVITES_ModuleList.json) for complete list)
         * `end_time`: The time at which to end the transmission simulation
         * `end_events`: The number of events (any state change) after which to end the transmission simulation
 * **[TransmissionTimeSample_HIVARTGranichGEMF](../blob/master/modules/TransmissionTimeSample_HIVARTGranichGEMF.py)**
