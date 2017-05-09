@@ -26,9 +26,9 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
             * See the [Contact Network File Format](./File-Formats#contact-network-file-format) documentation
     * Config Parameters:
         * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
-        * All transition rates (see entry in [FAVITES_ModuleList.json](../blob/master/modules/FAVITES_ModuleList.json) for complete list)
         * `end_time`: The time at which to end the transmission simulation
         * `end_events`: The number of events (any state change) after which to end the transmission simulation
+        * All transition rates (see entry in [FAVITES_ModuleList.json](../blob/master/modules/FAVITES_ModuleList.json) for complete list)
 * **[TransmissionTimeSample_HIVARTGranichGEMF](../blob/master/modules/TransmissionTimeSample_HIVARTGranichGEMF.py)**
     * Transmission network is simulated the HIV-ART transmission model as it is described in [this paper](http://www.thelancet.com/journals/lancet/article/PIIS0140-6736(08)61697-9/fulltext) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
         * The states are Non-Susceptible (NS), Susceptible (S), four stages of Infected (I1, I2, I3, and I4), four stages of ART (A1, A2, A3, and A4), and Deceased (D)
@@ -38,34 +38,9 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
     * Config Parameters:
         * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
-        * `hiv_ns_to_s`: The desired rate at which non-susceptible individuals become susceptible (NS→S)
-        * `hiv_ns_to_d`: The desired rate at which non-susceptible individuals die (NS→D)
-        * `hiv_s_to_i1`: The desired rate at which susceptible individuals enter the first stage of infection (S→I1)
-        * `hiv_s_to_d`: The desired rate at which susceptible individuals die (S→D)
-        * `hiv_i1_to_i2`: The desired rate at which individuals in the first stage of infection enter the second stage (I1→I2)
-        * `hiv_i1_to_a1`: The desired rate at which individuals in the first stage of infection begin ART (I1→A1)
-        * `hiv_i1_to_d`: The desired rate at which individuals in the first stage of infection die (I1→D)
-        * `hiv_i2_to_i3`: The desired rate at which individuals in the second stage of infection enter the third stage (I2→I3)
-        * `hiv_i2_to_a2`: The desired rate at which individuals in the second stage of infection begin ART (I2→A2)
-        * `hiv_i2_to_d`: The desired rate at which individuals in the second stage of infection die (I2→D)
-        * `hiv_i3_to_i4`: The desired rate at which individuals in the third stage of infection enter the fourth stage (I3→I4)
-        * `hiv_i3_to_a3`: The desired rate at which individuals in the third stage of infection begin ART (I3→A3)
-        * `hiv_i3_to_d`: The desired rate at which individuals in the third stage of infection die (I3→D)
-        * `hiv_i4_to_a4`: The desired rate at which individuals in the fourth stage of infection begin ART (I4→A4)
-        * `hiv_i4_to_d`: The desired rate at which individuals in the fourth stage of infection die (I4→D)
-        * `hiv_a1_to_i1`: The desired rate at which individuals in the first stage of ART stop ART (A1→I1)
-        * `hiv_a1_to_a2`: The desired rate at which individuals in the first stage of ART enter the second stage (A1→A2)
-        * `hiv_a1_to_d`: The desired rate at which individuals in the first stage of ART die (A1→D)
-        * `hiv_a2_to_i2`: The desired rate at which individuals in the second stage of ART stop ART (A2→I2)
-        * `hiv_a2_to_a3`: The desired rate at which individuals in the second stage of ART enter the third stage (A2→A3)
-        * `hiv_a2_to_d`: The desired rate at which individuals in the second stage of ART die (A2→D)
-        * `hiv_a3_to_i3`: The desired rate at which individuals in the third stage of ART stop ART (A3→I3)
-        * `hiv_a3_to_a4`: The desired rate at which individuals in the third stage of ART enter the fourth stage (A3→A4)
-        * `hiv_a3_to_d`: The desired rate at which individuals in the third stage of ART die (A3→D)
-        * `hiv_a4_to_i4`: The desired rate at which individuals in the fourth stage of ART stop ART (A4→I4)
-        * `hiv_a4_to_d`: The desired rate at which individuals in the fourth stage of ART die (A4→D)
         * `end_time`: The time at which to end the transmission simulation
         * `end_events`: The number of events (any state change) after which to end the transmission simulation
+        * All transition rates (see entry in [FAVITES_ModuleList.json](../blob/master/modules/FAVITES_ModuleList.json) for complete list)
 * **[TransmissionTimeSample_Instant](../blob/master/modules/TransmissionTimeSample_Instant.py)**
     * Each transmission occurs at the current global time
     * Requirements:
