@@ -7,7 +7,7 @@ The **NodeSample** module subsamples the nodes in the Contact Network (to simula
         * None
     * Config Parameters:
         * `node_sample_prob`: The probability of success, *p*, for the Bernoulli trials
-* **[TransmissionTimeSample_PANGEA](../blob/master/modules/TransmissionTimeSample_PANGEA.py)**
+* **[NodeSample_PANGEA](../blob/master/modules/NodeSample_PANGEA.py)**
     * Wrapper for [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
     * Requirements:
         * [R](https://www.r-project.org/)
