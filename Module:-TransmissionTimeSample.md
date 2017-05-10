@@ -49,7 +49,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
             * Male and Female Infected with Treatment Pending with CD4≥500 (MJ1 and FJ1), 350≤CD4<500 (MJ2 and FJ2), 200≤CD4<350 (MJ3 and FJ3), and CD4<200 (MJ4 and FJ4)
             * Male and Female Infected with Treatment but Not Virally Suppressed with CD4≥500 (MT1 and FT1), 350≤CD4<500 (MT2 and FT2), 200≤CD4<350 (MT3 and FT3), and CD4<200 (MT4 and FT4)
             * Male and Female Infected with Treatment and Virally Suppressed with CD4≥500 (MA1 and FA1), 350≤CD4<500 (MA2 and FA2), 200≤CD4<350 (MA3 and FA3), and CD4<200 (MA4 and FA4)
-        * Deceased (D), to which all other states have an edge
+            * Deceased (D), to which all other states have an edge
         * <img src="./images/hiv_popart.png">
     * Requirements:
         * Must use [EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py) module
