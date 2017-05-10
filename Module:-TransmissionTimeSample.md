@@ -41,6 +41,23 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * `end_time`: The time at which to end the transmission simulation
         * `end_events`: The number of events (any state change) after which to end the transmission simulation
         * All transition rates (see entry in [FAVITES_ModuleList.json](../blob/master/modules/FAVITES_ModuleList.json) for complete list)
+* **[TransmissionTimeSample_HIVPopARTGEMF](../blob/master/modules/TransmissionTimeSample_HIVPopARTGEMF.py)**
+    * Transmission network is simulated the HIV HPTN 071 (PopART) transmission model as it is described in [this paper](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084511) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
+        * The following states exist in the model:
+            * Male Susceptible Uncircumcised (MSU), Pending Circumcision (MSPC), Circumcised and Healing (MSCH), Circumcised (MSC), and Female Susceptible (FS)
+            * Male and Female Acute Infection (MIA and FIA), Infected with CD4≥500 (MI1 and FI1), 350≤CD4<500 (MI2 and FI2), 200≤CD4<350 (MI3 and FI3), and CD4<200 (MI4 and FI4)
+            * Male and Female Infected with Treatment Pending with CD4≥500 (MJ1 and FJ1), 350≤CD4<500 (MJ2 and FJ2), 200≤CD4<350 (MJ3 and FJ3), and CD4<200 (MJ4 and FJ4)
+            * Male and Female Infected with Treatment but Not Virally Suppressed with CD4≥500 (MT1 and FT1), 350≤CD4<500 (MT2 and FT2), 200≤CD4<350 (MT3 and FT3), and CD4<200 (MT4 and FT4)
+            * Male and Female Infected with Treatment and Virally Suppressed with CD4≥500 (MA1 and FA1), 350≤CD4<500 (MA2 and FA2), 200≤CD4<350 (MA3 and FA3), and CD4<200 (MA4 and FA4)
+        * FIX THIS!!! <img src="./images/hiv_art.png">
+    * Requirements:
+        * Must use [EndCriteria_GEMF](../blob/master/modules/EndCriteria_GEMF.py) module
+        * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
+    * Config Parameters:
+        * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
+        * `end_time`: The time at which to end the transmission simulation
+        * `end_events`: The number of events (any state change) after which to end the transmission simulation
+        * All transition rates (see entry in [FAVITES_ModuleList.json](../blob/master/modules/FAVITES_ModuleList.json) for complete list)
 * **[TransmissionTimeSample_Instant](../blob/master/modules/TransmissionTimeSample_Instant.py)**
     * Each transmission occurs at the current global time
     * Requirements:
