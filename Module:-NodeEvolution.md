@@ -26,7 +26,7 @@ The **NodeEvolution** module evolves the phylogenetic trees of the viruses withi
         * None
     * Config Parameters:
         * None
-* **[TransmissionTimeSample_PANGEA](../blob/master/modules/TransmissionTimeSample_PANGEA.py)**
+* **[NodeEvolution_PANGEA](../blob/master/modules/NodeEvolution_PANGEA.py)**
     * Wrapper for [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
     * Requirements:
         * [R](https://www.r-project.org/)
