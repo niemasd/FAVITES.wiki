@@ -1,6 +1,16 @@
 The **SequenceEvolution** module evolves the sequences of the viruses within a specified node until a specified time. See the [source code](../blob/master/modules/SequenceEvolution.py) to see what is defined by the abstract class.
 
 ## List of Implementations
+* **[SequenceEvolution_EmpiricalCodonModelPyvolve](../blob/master/modules/SequenceEvolution_EmpiricalCodonModelPyvolve.py)**
+    * Uses [Pyvolve](http://sjspielman.org/pyvolve/) to simulate sequence evolution on the generated phylogenetic trees under an Empirical Codon Model (ECM)
+    * Requirements:
+        * [Pyvolve](http://sjspielman.org/pyvolve/)
+    * Config Parameters:
+        * `ecm_type`: Desired ECM type to use (`"restricted"` or `"unrestricted"`)
+        * `ecm_alpha`: Desired ECM alpha parameter (or `""` for default)
+        * `ecm_beta`: Desired ECM beta parameter (or `""` for default)
+        * `ecm_omega`: Desired ECM omega parameter (or `""` for default)
+        * `ecm_codon_frequencies_dictionary`: Desired codon frequencies (excluding STOP codons), or an empty dictionary (i.e., `{}`) to use default model parameters
 * **[SequenceEvolution_NoMutation](../blob/master/modules/SequenceEvolution_NoMutation.py)**
     * No mutations occur (i.e., each child perfectly inherits its parent's sequence)
     * Requirements:
