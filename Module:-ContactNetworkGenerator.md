@@ -80,7 +80,7 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
         * None
     * Config Parameters:
         * `contact_network_file`: Full path to the file storing the contact network, represented in the [FAVITES Contact Network File Format](./File-Formats#contact-network-file-format).
-* **[ContactNetworkGenerator_PANGEA](../blob/master/modules/ContactNetworkGenerator_PANGEA.py)**
+* **[TransmissionTimeSample_PANGEA](../blob/master/modules/TransmissionTimeSample_PANGEA.py)**
     * Wrapper for [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
     * Requirements:
         * [R](https://www.r-project.org/)
@@ -101,42 +101,8 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
         * Must use [TransmissionTimeSample_PANGEA](../blob/master/modules/TransmissionTimeSample_PANGEA.py) module
     * Config Parameters
         * `Rscript_path`: The path to your `Rscript` executable (or simply `Rscript` if it is in your `PATH` variable)
-        * `pangea_yr.start`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_yr.end`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_seed`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_s.INC.recent`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_s.INC.recent.len`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_s.PREV.min`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_s.PREV.max`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_s.PREV.base`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_s.INTERVENTION.start`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_s.INTERVENTION.mul`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_s.ARCHIVAL.n`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_s.MODEL`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_s.PREV.max.n`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_s.INTERVENTION.prop`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_epi.model`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_epi.acute`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_epi.intervention`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_epi.dt`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_epi.import`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_root.edge.fixed`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_v.N0tau`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_v.r`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_v.T50`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_wher.mu`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_wher.sigma`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_bwerm.mu`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_bwerm.sigma`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_er.gamma`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_er.gtr`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_sp.prop.of.sexactive`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_report.prop.recent`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_dbg.GTRparam`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_dbg.rER`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_index.starttime.mode`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_startseq.mode`: See PANGEA.HIV.sim help (`""` for default)
-        * `pangea_seqtime.mode`: See PANGEA.HIV.sim help (`""` for default)
+        * All `pangea_` parameters, which correspond to PANGEA.HIV.sim parameters (see entry in [FAVITES_ModuleList.json](../blob/master/modules/FAVITES_ModuleList.json) for complete list, and see PANGEA.HIV.sim help for details)
+            * Use `""` for default
 * **[ContactNetworkGenerator_RandomNumsNodeEdge](../blob/master/modules/ContactNetworkGenerator_RandomNumsNodeEdge.py)**
     * Implements the ContactNetworkGenerator by creating a user-specified number of nodes and then randomly placing a user-specified number of edges on the graph (via the uniform distribution)
     * The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
