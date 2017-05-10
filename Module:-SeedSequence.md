@@ -85,6 +85,12 @@ The **SeedSequence** module generates initial infection sequence(s) and infectio
         * None
     * Config Parameters:
         * `seed_sequence_length`: The desired length of the seed sequences
+* **[SeedSequence_RandomCodon](../blob/master/modules/SeedSequence_RandomCodon.py)**
+    * Seed sequences are randomly generated from the 61 non-STOP codons with equal probability for each codon
+    * Requirements:
+        * None
+    * Config Parameters:
+        * `seed_sequence_codon_length `: The desired number of codons in the seed sequences (i.e., seeds will have 3 times this length)
 * **[SeedSequence_RandomWeighted](../blob/master/modules/SeedSequence_RandomWeighted.py)**
     * Seed sequences are randomly generated from the DNA alphabet with user-specified nucleotide frequencies
     * Users specify Pr(A), Pr(C), and Pr(G), and Pr(T) = 1 - Pr(A) - Pr(C) - Pr(G)
