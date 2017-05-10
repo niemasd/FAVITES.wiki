@@ -9,7 +9,7 @@ The **ContactNetwork** module stores (and manipulates) the inputted contact netw
         * [NetworkX](https://networkx.github.io/)
     * Config Parameters:
         * None
-* **[TransmissionTimeSample_PANGEA](../blob/master/modules/TransmissionTimeSample_PANGEA.py)**
+* **[ContactNetwork_PANGEA](../blob/master/modules/ContactNetwork_PANGEA.py)**
     * Wrapper for [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
     * Requirements:
         * [R](https://www.r-project.org/)
