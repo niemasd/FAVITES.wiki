@@ -3,6 +3,7 @@ The **SequenceEvolution** module evolves the sequences of the viruses within a s
 ## List of Implementations
 * **[SequenceEvolution_EmpiricalCodonModelPyvolve](../blob/master/modules/SequenceEvolution_EmpiricalCodonModelPyvolve.py)**
     * Uses [Pyvolve](http://sjspielman.org/pyvolve/) to simulate sequence evolution on the generated phylogenetic trees under an Empirical Codon Model (ECM)
+    * See Section 6.5 of the [Pyvolve user manual](https://github.com/sjspielman/pyvolve/tree/master/user_manual/pyvolve_manual.pdf) for more information
     * Requirements:
         * [Pyvolve](http://sjspielman.org/pyvolve/)
     * Config Parameters:
