@@ -12,6 +12,19 @@ The **SequenceEvolution** module evolves the sequences of the viruses within a s
         * `ecm_beta`: Desired ECM beta parameter (or `""` for default)
         * `ecm_omega`: Desired ECM omega parameter (or `""` for default)
         * `ecm_codon_frequencies_dictionary`: Desired codon frequencies (excluding STOP codons), or an empty dictionary (i.e., `{}`) to use default model parameters
+* **[SequenceEvolution_MechanisticCodonModelPyvolve](../blob/master/modules/SequenceEvolution_MechanisticCodonModelPyvolve.py)**
+    * Uses [Pyvolve](http://sjspielman.org/pyvolve/) to simulate sequence evolution on the generated phylogenetic trees under an Mechanistic Codon Model (MCM)
+    * See Section 6.3 of the [Pyvolve user manual](https://github.com/sjspielman/pyvolve/raw/master/user_manual/pyvolve_manual.pdf) for more information
+    * Requirements:
+        * [Pyvolve](http://sjspielman.org/pyvolve/)
+    * Config Parameters:
+        * `mcm_type`: Desired MCM type to use (`"GY"` or `"MG"`)
+        * `mcm_alpha`: Desired MCM alpha parameter (or `""` for default)
+        * `mcm_beta`: Desired MCM beta parameter (or `""` for default)
+        * `mcm_omega`: Desired MCM omega parameter (or `""` for default)
+            * Must specify a non-default value for either `mcm_beta` or `mcm_omega` (or both)
+        * `mcm_codon_frequencies_dictionary`: Desired codon frequencies (excluding STOP codons), or an empty dictionary (i.e., `{}`) to use default model parameters
+        * `mcm_mutation_rates_dictionary`: Desired mutation rates, or an empty dictionary (i.e., `{}`) to use default model parameters
 * **[SequenceEvolution_NoMutation](../blob/master/modules/SequenceEvolution_NoMutation.py)**
     * No mutations occur (i.e., each child perfectly inherits its parent's sequence)
     * Requirements:
