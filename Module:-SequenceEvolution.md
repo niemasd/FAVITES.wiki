@@ -68,6 +68,7 @@ The **SequenceEvolution** module evolves the sequences of the viruses within a s
             * Use `""` for default
 * **[SequenceEvolution_Pyvolve](../blob/master/modules/SequenceEvolution_Pyvolve.py)**
     * Uses [Pyvolve](http://sjspielman.org/pyvolve/) to simulate sequence evolution on the generated phylogenetic trees
+        * We recommend using one of the other Pyvolve SequenceEvolution module implementations instead of this one. This one exists for advanced users to have full reign over Pyvolve model parameters
     * See the header comment in the [source code](../blob/master/modules/SequenceEvolution_Pyvolve.py) as well as the [Pyvolve user manual](https://github.com/sjspielman/pyvolve/raw/master/user_manual/pyvolve_manual.pdf) for usage information
     * Requirements:
         * [Pyvolve](http://sjspielman.org/pyvolve/)
