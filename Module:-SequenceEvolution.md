@@ -27,6 +27,16 @@ The **SequenceEvolution** module evolves the sequences of the viruses within a s
         * `mcm_codon_frequencies_dictionary`: Desired codon frequencies (excluding STOP codons), or an empty dictionary (i.e., `{}`) to use default model parameters
         * `mcm_mutation_rates_dictionary`: Desired mutation rates, or an empty dictionary (i.e., `{}`) to use default model 
             * Cannot specify non-default for both `mcm_kappa` and `mcm_mutation_rates_dictionary`parameters
+* **[SequenceEvolution_NucleotideModelPyvolve](../blob/master/modules/SequenceEvolution_NucleotideModelPyvolve.py)**
+    * Uses [Pyvolve](http://sjspielman.org/pyvolve/) to simulate sequence evolution on the generated phylogenetic trees under an Mechanistic Codon Model (MCM)
+    * See Section 6.1 of the [Pyvolve user manual](https://github.com/sjspielman/pyvolve/raw/master/user_manual/pyvolve_manual.pdf) for more information
+    * Requirements:
+        * [Pyvolve](http://sjspielman.org/pyvolve/)
+    * Config Parameters:
+        * `nuc_kappa`: Desired transition-to-transversion ratio (or `""` for default)
+        * `nuc_frequencies_dictionary`: Desired nucleotide frequencies, or an empty dictionary (i.e., `{}`) to use default model parameters
+        * `nuc_mutation_rates_dictionary`: Desired mutation rates, or an empty dictionary (i.e., `{}`) to use default model 
+            * Cannot specify non-default for both `nuc_kappa` and `nuc_mutation_rates_dictionary`parameters
 * **[SequenceEvolution_NoMutation](../blob/master/modules/SequenceEvolution_NoMutation.py)**
     * No mutations occur (i.e., each child perfectly inherits its parent's sequence)
     * Requirements:
