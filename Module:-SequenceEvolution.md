@@ -25,8 +25,8 @@ The **SequenceEvolution** module evolves the sequences of the viruses within a s
             * Must specify a non-default value for either `mcm_beta` or `mcm_omega` (or both)
         * `mcm_kappa`: Desired transition-to-transversion ratio (or `""` for default)
         * `mcm_codon_frequencies_dictionary`: Desired codon frequencies (excluding STOP codons), or an empty dictionary (i.e., `{}`) to use default model parameters
-            * Cannot specify non-default for both `mcm_kappa` and `mcm_codon_frequencies_dictionary`
-        * `mcm_mutation_rates_dictionary`: Desired mutation rates, or an empty dictionary (i.e., `{}`) to use default model parameters
+        * `mcm_mutation_rates_dictionary`: Desired mutation rates, or an empty dictionary (i.e., `{}`) to use default model 
+            * Cannot specify non-default for both `mcm_kappa` and `mcm_mutation_rates_dictionary`parameters
 * **[SequenceEvolution_NoMutation](../blob/master/modules/SequenceEvolution_NoMutation.py)**
     * No mutations occur (i.e., each child perfectly inherits its parent's sequence)
     * Requirements:
