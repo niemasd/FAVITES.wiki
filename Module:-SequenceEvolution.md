@@ -3,7 +3,7 @@ The **SequenceEvolution** module evolves the sequences of the viruses within a s
 ## List of Implementations
 * **[SequenceEvolution_EmpiricalCodonModelPyvolve](../blob/master/modules/SequenceEvolution_EmpiricalCodonModelPyvolve.py)**
     * Uses [Pyvolve](http://sjspielman.org/pyvolve/) to simulate sequence evolution on the generated phylogenetic trees under an Empirical Codon Model (ECM)
-    * See Section 6.5 of the [Pyvolve user manual](https://github.com/sjspielman/pyvolve/tree/master/user_manual/pyvolve_manual.pdf) for more information
+    * See Section 6.5 of the [Pyvolve user manual](https://github.com/sjspielman/pyvolve/raw/master/user_manual/pyvolve_manual.pdf) for more information
     * Requirements:
         * [Pyvolve](http://sjspielman.org/pyvolve/)
     * Config Parameters:
@@ -43,7 +43,7 @@ The **SequenceEvolution** module evolves the sequences of the viruses within a s
             * Use `""` for default
 * **[SequenceEvolution_Pyvolve](../blob/master/modules/SequenceEvolution_Pyvolve.py)**
     * Uses [Pyvolve](http://sjspielman.org/pyvolve/) to simulate sequence evolution on the generated phylogenetic trees
-    * See the header comment in the [source code](../blob/master/modules/SequenceEvolution_Pyvolve.py) as well as the [Pyvolve user manual](https://github.com/sjspielman/pyvolve/tree/master/user_manual/pyvolve_manual.pdf) for usage information
+    * See the header comment in the [source code](../blob/master/modules/SequenceEvolution_Pyvolve.py) as well as the [Pyvolve user manual](https://github.com/sjspielman/pyvolve/raw/master/user_manual/pyvolve_manual.pdf) for usage information
     * Requirements:
         * [Pyvolve](http://sjspielman.org/pyvolve/)
     * Config Parameters:
