@@ -10,6 +10,7 @@ As mentioned in the [FAVITES description](./), the simulation process was broken
 * [Logging](./Module:-Logging)
 * [NodeEvolution](./Module:-NodeEvolution)
 * [NodeSample](./Module:-NodeSample)
+* [NumBranchSample](./Module:-NumBranchSample)
 * [PostValidation](./Module:-PostValidation)
 * [SeedSelection](./Module:-SeedSelection)
 * [SeedSequence](./Module:-SeedSequence)
