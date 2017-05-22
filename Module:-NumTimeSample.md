@@ -37,3 +37,9 @@ The **NumTimeSample** module chooses the number of times a given individual in t
         * `Rscript_path`: The path to your `Rscript` executable (or simply `Rscript` if it is in your `PATH` variable)
         * All `pangea_` parameters, which correspond to PANGEA.HIV.sim parameters (see entry in [FAVITES_ModuleList.json](../blob/master/modules/FAVITES_ModuleList.json) for complete list, and see PANGEA.HIV.sim help for details)
             * Use `""` for default
+* **[NumTimeSample_Poisson](../blob/master/modules/NumTimeSample_Poisson.py)**
+    * Each infected individual in the contact network is sampled a number of times that is sampled from a Poisson distribution
+    * Requirements:
+        * None
+    * Config Parameters:
+        * `num_sample_times_per_individual`: The desired number of times to sample each infected individual
