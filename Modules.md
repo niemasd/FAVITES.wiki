@@ -16,6 +16,7 @@ As mentioned in the [FAVITES description](./), the simulation process was broken
 * [SequenceEvolution](./Module:-SequenceEvolution)
 * [Sequencing](./Module:-Sequencing)
 * [SourceSample](./Module:-SourceSample)
+* [TimeSample](./Module:-TimeSample)
 * [TransmissionNodeSample](./Module:-TransmissionNodeSample)
 * [TransmissionTimeSample](./Module:-TransmissionTimeSample)
 * [TreeNode](./Module:-TreeNode)
