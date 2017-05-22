@@ -6,8 +6,8 @@ The **SeedSequence** module generates initial infection sequence(s) and infectio
     * Requirements:
         * [HMMER](http://hmmer.org/)
     * Config Parameters:
-        * `hmmbuild_path`: The path to your `hmmbuild` executable (or simply `hmmbuild` if it is in your `PATH` variable)
-        * `hmmemit_path`: The path to your `hmmemit` executable (or simply `hmmemit` if it is in your `PATH` variable)
+        * `hmmbuild_path`: The path to your `hmmbuild` executable (or simply `"hmmbuild"` if it is in your `PATH` variable)
+        * `hmmemit_path`: The path to your `hmmemit` executable (or simply `"hmmemit"` if it is in your `PATH` variable)
         * `hmmbuild_msafile`: File containing multiple sequence alignment from which to create a profile HMM
         * `hmmbuild_options`: The command-line options with which to run `hmmbuild_options` (just the options, not `hmmfile_out` nor `msafile`)
         * `hmmemit_options`: The command-line options with which to run `hmmemit` (just the options, not `hmmfile`: you will specify `hmmfile` in the `hmmemit_hmmfile` config parameter)
@@ -17,7 +17,7 @@ The **SeedSequence** module generates initial infection sequence(s) and infectio
     * Requirements:
         * [HMMER](http://hmmer.org/)
     * Config Parameters:
-        * `hmmemit_path`: The path to your `hmmemit` executable (or simply `hmmemit` if it is in your `PATH` variable)
+        * `hmmemit_path`: The path to your `hmmemit` executable (or simply `"hmmemit"` if it is in your `PATH` variable)
         * `hmmemit_hmmfile`: File containing profile HMM(s) from which to generate seed sequences
             * If a file is specified containing multiple profile HMMs, a sequence will be generated from each and randomly selected with a uniform distribution
         * `hmmemit_options`: The command-line options with which to run `hmmemit` (just the options, not `hmmfile`: you will specify `hmmfile` in the `hmmemit_hmmfile` config parameter)
@@ -43,7 +43,7 @@ The **SeedSequence** module generates initial infection sequence(s) and infectio
         * Must use [TransmissionNodeSample_PANGEA](../blob/master/modules/TransmissionNodeSample_PANGEA.py) module
         * Must use [TransmissionTimeSample_PANGEA](../blob/master/modules/TransmissionTimeSample_PANGEA.py) module
     * Config Parameters
-        * `Rscript_path`: The path to your `Rscript` executable (or simply `Rscript` if it is in your `PATH` variable)
+        * `Rscript_path`: The path to your `Rscript` executable (or simply `"Rscript"` if it is in your `PATH` variable)
         * All `pangea_` parameters, which correspond to PANGEA.HIV.sim parameters (see entry in [FAVITES_ModuleList.json](../blob/master/modules/FAVITES_ModuleList.json) for complete list, and see PANGEA.HIV.sim help for details)
             * Use `""` for default
 * **[SeedSequence_Random](../blob/master/modules/SeedSequence_Random.py)**
@@ -80,6 +80,6 @@ The **SeedSequence** module generates initial infection sequence(s) and infectio
     * Requirements:
         * [HMMER](http://hmmer.org/)
     * Config Parameters:
-        * `hmmemit_path`: The path to your `hmmemit` executable (or simply `hmmemit` if it is in your `PATH` variable)
+        * `hmmemit_path`: The path to your `hmmemit` executable (or simply `"hmmemit"` if it is in your `PATH` variable)
         * `viral_sequence_type`: The desired type of viral sequence to generate
             * See the `URL` variable at the beginning of the [SeedSequence_Virus source code](../blob/master/modules/SeedSequence_Virus.py) for valid options
