@@ -40,6 +40,6 @@ The **NumTimeSample** module chooses the number of times a given individual in t
 * **[NumTimeSample_Poisson](../blob/master/modules/NumTimeSample_Poisson.py)**
     * Each infected individual in the contact network is sampled a number of times that is sampled from a Poisson distribution
     * Requirements:
-        * None
+        * [NumPy](http://www.numpy.org/)
     * Config Parameters:
         * `num_time_sample_lambda `: The rate of the Poisson distribution from which to sample times to sample each infected individual
