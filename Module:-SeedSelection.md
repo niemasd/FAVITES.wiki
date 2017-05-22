@@ -18,6 +18,7 @@ The **SeedSelection** module chooses which nodes in the [ContactNetwork](./Modul
         * Must use [NodeEvolution_PANGEA](../blob/master/modules/NodeEvolution_PANGEA.py) module
         * Must use [NodeSample_PANGEA](../blob/master/modules/NodeSample_PANGEA.py) module
         * Must use [NumBranchSample_All](../blob/master/modules/NumBranchSample_All.py) module
+        * Must use [NumTimeSample_PANGEA](../blob/master/modules/NumTimeSample_PANGEA.py) module
         * Must use [PostValidation_Dummy](../blob/master/modules/PostValidation_Dummy.py) module
         * Must use [SeedSelection_PANGEA](../blob/master/modules/SeedSelection_PANGEA.py) module
         * Must use [SeedSequence_PANGEA](../blob/master/modules/SeedSequence_PANGEA.py) module
