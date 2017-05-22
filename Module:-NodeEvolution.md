@@ -26,15 +26,11 @@ The **NodeEvolution** module evolves the phylogenetic trees of the viruses withi
         * None
     * Config Parameters:
         * None
-* **[NodeEvolution_PANGEA](../blob/master/modules/NodeEvolution_PANGEA.py)**
-    * Wrapper for [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
     * Requirements:
         * [R](https://www.r-project.org/)
         * [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
         * Must use [ContactNetwork_PANGEA](../blob/master/modules/ContactNetwork_PANGEA.py) module
-        * Must use [ContactNetworkEdge_PANGEA](../blob/master/modules/ContactNetworkEdge_PANGEA.py) module
         * Must use [ContactNetworkGenerator_PANGEA](../blob/master/modules/ContactNetworkGenerator_PANGEA.py) module
-        * Must use [ContactNetworkNode_PANGEA](../blob/master/modules/ContactNetworkNode_PANGEA.py) module
         * Must use [EndCriteria_Instant](../blob/master/modules/EndCriteria_Instant.py) module
         * Must use [NodeEvolution_PANGEA](../blob/master/modules/NodeEvolution_PANGEA.py) module
         * Must use [NodeSample_PANGEA](../blob/master/modules/NodeSample_PANGEA.py) module
@@ -43,6 +39,7 @@ The **NodeEvolution** module evolves the phylogenetic trees of the viruses withi
         * Must use [SeedSequence_PANGEA](../blob/master/modules/SeedSequence_PANGEA.py) module
         * Must use [SequenceEvolution_PANGEA](../blob/master/modules/SequenceEvolution_PANGEA.py) module
         * Must use [SourceSample_PANGEA](../blob/master/modules/SourceSample_PANGEA.py) module
+        * Must use [TimeSample_PANGEA](../blob/master/modules/TimeSample_PANGEA.py) module
         * Must use [TransmissionNodeSample_PANGEA](../blob/master/modules/TransmissionNodeSample_PANGEA.py) module
         * Must use [TransmissionTimeSample_PANGEA](../blob/master/modules/TransmissionTimeSample_PANGEA.py) module
     * Config Parameters
