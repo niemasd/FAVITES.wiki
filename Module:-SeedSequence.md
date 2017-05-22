@@ -82,4 +82,4 @@ The **SeedSequence** module generates initial infection sequence(s) and infectio
     * Config Parameters:
         * `hmmemit_path`: The path to your `hmmemit` executable (or simply `hmmemit` if it is in your `PATH` variable)
         * `viral_sequence_type`: The desired type of viral sequence to generate
-            * See the `URL` variable at the beginning of the **[SeedSequence_Virus](../blob/master/modules/SeedSequence_Virus.py) source code** for valid options
+            * See the `URL` variable at the beginning of the [SeedSequence_Virus source code](../blob/master/modules/SeedSequence_Virus.py) for valid options
