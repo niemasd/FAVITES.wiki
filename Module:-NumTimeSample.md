@@ -42,4 +42,4 @@ The **NumTimeSample** module chooses the number of times a given individual in t
     * Requirements:
         * None
     * Config Parameters:
-        * `num_sample_times_per_individual`: The desired number of times to sample each infected individual
+        * `num_time_sample_lambda `: The rate of the Poisson distribution from which to sample times to sample each infected individual
