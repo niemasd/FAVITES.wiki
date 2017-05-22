@@ -11,6 +11,7 @@ The **TransmissionNodeSample** module chooses two nodes to be involved in a give
         * Must use [EndCriteria_Instant](../blob/master/modules/EndCriteria_Instant.py) module
         * Must use [NodeEvolution_PANGEA](../blob/master/modules/NodeEvolution_PANGEA.py) module
         * Must use [NodeSample_PANGEA](../blob/master/modules/NodeSample_PANGEA.py) module
+        * Must use [NumBranchSample_All](../blob/master/modules/NumBranchSample_All.py) module
         * Must use [PostValidation_Dummy](../blob/master/modules/PostValidation_Dummy.py) module
         * Must use [SeedSelection_PANGEA](../blob/master/modules/SeedSelection_PANGEA.py) module
         * Must use [SeedSequence_PANGEA](../blob/master/modules/SeedSequence_PANGEA.py) module
