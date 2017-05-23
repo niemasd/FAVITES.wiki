@@ -13,3 +13,9 @@ The **NumBranchSample** module chooses the number of viral phylogeny branches to
         * None
     * Config Parameters:
         * `num_viruses_per_cn_sample`: The desired number of viral branches to sample at the given time
+* **[NumBranchSample_Single](../blob/master/modules/NumBranchSample_Single.py)**
+    * A single branch is sampled at each given time
+    * Requirements:
+        * None
+    * Config Parameters:
+        * None
