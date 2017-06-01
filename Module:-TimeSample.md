@@ -4,7 +4,7 @@ The **TimeSample** module chooses times at which a given individual in the Conta
 * **[TimeSample_End](../blob/master/modules/TimeSample_End.py)**
     * All individuals who are infected at the end of the transmission simulation are sampled (i.e., sequenced) once exactly at the end
     * Requirements:
-        * None
+        * Must use [NumTimeSample_Once](../blob/master/modules/NumTimeSample_Once.py) module
     * Config Parameters:
         * None
 * **[TimeSample_PANGEA](../blob/master/modules/TimeSample_PANGEA.py)**
