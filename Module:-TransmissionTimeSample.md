@@ -148,7 +148,8 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
     * Config Parameters:
         * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
         * `end_time`: The time at which to end the transmission simulation
-        * `sis_beta`: The desired infection rate (S→I)
+        * `sis_beta_seed`: The desired infection rate (S→I) from outside the contact network (i.e., seed infection)
+        * `sis_beta_by_i`: The desired infection rate (S→I) from within the contact network
         * `sis_delta`: The desired curing rate (I→S)
 * **[TransmissionTimeSample_SVITRGEMF](../blob/master/modules/TransmissionTimeSample_SVITRGEMF.py)**
     * Transmission network is simulated via an extension of the [SIR model](http://mathworld.wolfram.com/SIRModel.html) dubbed "SVITR" (Susceptible, Vaccinated, Infected, Treated, Recovered) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
