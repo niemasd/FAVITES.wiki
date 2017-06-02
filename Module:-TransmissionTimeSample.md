@@ -97,8 +97,8 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * `end_time`: The time at which to end the transmission simulation
         * `sais_beta_seed`: The desired susceptible infection rate (S→I) from outside the contact network (i.e., seed infection)
         * `sais_beta_by_i`: The desired susceptible infection rate (S→I) from within the contact network
-        * `sais_beta_a_seed`: The desired aware infection rate (S→I) from outside the contact network (i.e., seed infection)
-        * `sais_beta_a_by_i`: The desired aware infection rate (S→I) from within the contact network
+        * `sais_beta_a_seed`: The desired aware infection rate (A→I) from outside the contact network (i.e., seed infection)
+        * `sais_beta_a_by_i`: The desired aware infection rate (A→I) from within the contact network
         * `sais_kappa`: The desired alert rate (S→A)
         * `sais_delta`: The desired recovery rate (I→S)
 * **[TransmissionTimeSample_SEIRGEMF](../blob/master/modules/TransmissionTimeSample_SEIRGEMF.py)**
