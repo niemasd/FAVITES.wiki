@@ -110,7 +110,8 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
     * Config Parameters:
         * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
         * `end_time`: The time at which to end the transmission simulation
-        * `seir_beta`: The desired infection rate (S→E)
+        * `seir_beta_seed`: The desired infection rate (S→E) from outside the contact network (i.e., seed infection)
+        * `seir_beta_by_i`: The desired infection rate (S→E) from within the contact network
         * `seir_lambda`: The desired rate of becoming infectious (E→I)
         * `seir_delta`: The desired recovery rate (I→R)
 * **[TransmissionTimeSample_SI](../blob/master/modules/TransmissionTimeSample_SI.py)**
