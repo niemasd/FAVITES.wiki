@@ -108,9 +108,9 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
     * Config Parameters:
         * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
         * `end_time`: The time at which to end the transmission simulation
-        * `sir_beta`: The desired infection rate (S→E)
-        * `sir_lambda`: The desired rate of becoming infectious (E→I)
-        * `sir_delta`: The desired recovery rate (I→R)
+        * `seir_beta`: The desired infection rate (S→E)
+        * `seir_lambda`: The desired rate of becoming infectious (E→I)
+        * `seir_delta`: The desired recovery rate (I→R)
 * **[TransmissionTimeSample_SI](../blob/master/modules/TransmissionTimeSample_SI.py)**
     * Transmission network is simulated via the [SI model](http://math.jccc.edu:8180/webMathematica/JSP/mmartin/SImodel.jsp)
         * <img src="./images/si.png" height="100">
@@ -138,7 +138,8 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
     * Config Parameters:
         * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
         * `end_time`: The time at which to end the transmission simulation
-        * `sir_beta`: The desired infection rate (S→I)
+        * `sir_beta_seed`: The desired infection rate (S→I) from outside the contact network (i.e., seed infection)
+        * `sir_beta_by_i`: The desired infection rate (S→I) from within the contact network
         * `sir_delta`: The desired recovery rate (I→R)
 * **[TransmissionTimeSample_SISGEMF](../blob/master/modules/TransmissionTimeSample_SISGEMF.py)**
     * Transmission network is simulated via the [SIS model](http://math.jccc.edu:8180/webMathematica/JSP/mmartin/SImodel.jsp) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
