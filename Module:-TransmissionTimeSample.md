@@ -126,7 +126,8 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * Must use [TransmissionNodeSample_GEMF](../blob/master/modules/TransmissionNodeSample_GEMF.py) module
     * Config Parameters:
         * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
-        * `si_beta`: The desired infection rate (S→I)
+        * `si_beta_seed`: The desired infection rate (S→I) from outside the contact network (i.e., seed infection)
+        * `si_beta_by_i`: The desired infection rate (S→I) from within the contact network
         * `end_time`: The time at which to end the transmission simulation
 * **[TransmissionTimeSample_SIRGEMF](../blob/master/modules/TransmissionTimeSample_SIRGEMF.py)**
     * Transmission network is simulated via the [SIR model](http://mathworld.wolfram.com/SIRModel.html) using [GEMF](http://www.ece.k-state.edu/netse/software/index.html)
