@@ -7,6 +7,13 @@ The **TimeSample** module chooses times at which a given individual in the Conta
         * Must use [NumTimeSample_Once](../blob/master/modules/NumTimeSample_Once.py) module
     * Config Parameters:
         * None
+* **[TimeSample_GranichFirstART](../blob/master/modules/TimeSample_GranichFirstART.py)**
+    * All individuals who ever receive ART in the Granich HIV model are sampled the first time they receive ART
+    * Requirements:
+        * Must use [NumTimeSample_Once](../blob/master/modules/NumTimeSample_Once.py) module
+        * Must use [TransmissionTimeSample_HIVARTGranichGEMF](../blob/master/modules/TransmissionTimeSample_HIVARTGranichGEMF.py) module
+    * Config Parameters:
+        * None
 * **[TimeSample_PANGEA](../blob/master/modules/TimeSample_PANGEA.py)**
     * Wrapper for [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
     * Requirements:
