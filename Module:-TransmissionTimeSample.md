@@ -166,6 +166,7 @@ The **TransmissionTimeSample** module chooses the time at which a given transmis
         * `gemf_path`: The path to your `GEMF` executable (or simply `"GEMF"` if it is in your `PATH` variable)
         * `end_time`: The time at which to end the transmission simulation
         * `svitr_s_to_v`: The desired vaccination rate (S→V)
+        * `svitr_beta_seed`: The desired infection rate (S→I) caused by nodes outside the contact network
         * `svitr_beta_by_i`: The desired infection rate (S→I) caused by nodes in state I
         * `svitr_beta_by_t`: The desired infection rate (S→I) caused by nodes in state T
         * `svitr_i_to_t`: The desired treatment rate (I→T)
