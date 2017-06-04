@@ -11,6 +11,7 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
     * Config Parameters:
         * `num_cn_nodes`: Desired number of nodes in the contact network (*n*)
         * `num_edges_from_new`: The number of edges that are attached from new nodes to existing nodes (*m*)
+            * This number is roughly twice the average node degree
         * `out_dir`: The simulation's output directory
 * **[ContactNetworkGenerator_Barbell](../blob/master/modules/ContactNetworkGenerator_Barbell.py)**
     * Implements the ContactNetworkGenerator using the [Barbell Graph](https://en.wikipedia.org/wiki/Barbell_graph)
