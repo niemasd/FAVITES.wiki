@@ -61,7 +61,7 @@ The file format of the transmission networks that are outputted by FAVITES are i
 2. The label of the node to which this edge goes
 3. The time at which this transmission event occurred
 
-Self-edges (i.e., same node in columns 1 and 2) denote removal of infection, either via recovery or death.
+Self-edges (i.e., same node in columns 1 and 2) denote removal of infection, either via recovery or death. Edges with `None` in column 1 denote seed infections (i.e., infections from outside the population).
 
 Below is an example of this file format. Note that `<TAB>` is referring to a single tab character (i.e., `'\t'`).
 
