@@ -26,6 +26,7 @@ To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Each
     * [GEMF](http://www.ece.k-state.edu/netse/software/index.html) (C version)
     * [Grinder](https://sourceforge.net/projects/biogrinder/)
     * [HMMER](http://hmmer.org/)
+    * [Phylommand](https://github.com/mr-y/phylommand)
     * [R](https://www.r-project.org/)
 * **Python 3 Modules:**
     * [DendroPy](http://www.dendropy.org/): ```pip3 install dendropy```
