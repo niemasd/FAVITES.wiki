@@ -22,3 +22,4 @@ As mentioned in the [FAVITES description](./), the simulation process was broken
 * [TransmissionNodeSample](./Module:-TransmissionNodeSample)
 * [TransmissionTimeSample](./Module:-TransmissionTimeSample)
 * [TreeNode](./Module:-TreeNode)
+* [TimeUnit](./Module:-TimeUnit)
