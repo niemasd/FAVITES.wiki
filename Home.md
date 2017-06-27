@@ -27,6 +27,7 @@ To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Each
     * [Grinder](https://sourceforge.net/projects/biogrinder/)
     * [HMMER](http://hmmer.org/)
     * [R](https://www.r-project.org/)
+    * [Seq-Gen](https://github.com/rambaut/Seq-Gen)
 * **Python 3 Modules:**
     * [DendroPy](http://www.dendropy.org/): ```pip3 install dendropy```
     * [NetworkX](https://networkx.github.io/): ```pip3 install networkx```
