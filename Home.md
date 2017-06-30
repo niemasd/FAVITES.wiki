@@ -49,7 +49,7 @@ If you cloned the repository and set up the dependencies yourself, you can use [
 ./run_favites.py -c CONFIG
 ```
 
-If you pulled the Docker image, you can run FAVITES as follows:
+If you pulled the [Docker image](https://hub.docker.com/r/niemasd/favites/), you can run FAVITES as follows:
 
 ```bash
 docker run favites -c CONFIG
