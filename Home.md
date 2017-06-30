@@ -52,7 +52,7 @@ If you cloned the repository and set up the dependencies yourself, you can use [
 If you pulled the [Docker image](https://hub.docker.com/r/niemasd/favites/), you can run FAVITES as follows:
 
 ```bash
-docker run favites -c CONFIG
+docker run niemasd/favites -c CONFIG
 ```
 
 Note that, to use FAVITES, you must have a configuration file in the format we require. We have included an example configuration file as well as examples of other FAVITES files in the [example](../blob/master/example) folder. For more information on both file formats, refer to the [File Formats](./File-Formats) section of the Wiki.
