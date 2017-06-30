@@ -43,10 +43,16 @@ To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Each
     * [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
 
 ## Usage
-To run FAVITES, you can use [run_favites.py](../blob/master/run_favites.py):
+If you cloned the repository and set up the dependencies yourself, you can use [run_favites.py](../blob/master/run_favites.py):
 
 ```bash
 ./run_favites.py -c CONFIG
+```
+
+If you pulled the Docker image, you can run FAVITES as follows:
+
+```bash
+docker run favites -c CONFIG
 ```
 
 Note that, to use FAVITES, you must have a configuration file in the format we require. We have included an example configuration file as well as examples of other FAVITES files in the [example](../blob/master/example) folder. For more information on both file formats, refer to the [File Formats](./File-Formats) section of the Wiki.
