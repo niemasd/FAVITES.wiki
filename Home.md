@@ -45,7 +45,7 @@ To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Each
 ## Usage
 To run FAVITES, you can use [run_favites.py](../blob/master/run_favites.py):
 
-```
+```bash
 ./run_favites.py -c CONFIG
 ```
 
