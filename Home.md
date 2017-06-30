@@ -17,10 +17,11 @@ Assuming you have already set up all of the required dependencies, simply clone 
 git clone https://github.com/niemasd/FAVITES.git
 ```
 
-For your convenience, we have also packaged FAVITES and all of its dependencies into a [Docker image](https://hub.docker.com/r/niemasd/favites/), which will automatically rebuild as updates are pushed to the [FAVITES repository](../../FAVITES.git). In Docker, you can pull the FAVITES image as follows:
+For your convenience, we have also packaged FAVITES and all of its dependencies into a [Docker image](https://hub.docker.com/r/niemasd/favites/), which will automatically rebuild as updates are pushed to the [FAVITES repository](../../FAVITES.git). Further, we created a standalone [script](https://raw.githubusercontent.com/niemasd/FAVITES/master/run_favites_docker.py) that runs the Docker image without any user configuration needed aside from actually setting up Docker itself. Simply download it anywhere (ideally in your `PATH`):
 
 ```bash
-docker pull niemasd/favites
+curl https://raw.githubusercontent.com/niemasd/FAVITES/master/run_favites_docker.py > /usr/local/bin/run_favites_docker.py
+chmod a+x /usr/local/bin/run_favites_docker.py
 ```
 
 ## Requirements
@@ -49,10 +50,10 @@ If you cloned the repository and set up the dependencies yourself, you can use [
 ./run_favites.py -c CONFIG
 ```
 
-For the Docker image, because of difficulties with mounting, we have written a convenient [script](https://raw.githubusercontent.com/niemasd/FAVITES/master/run_favites_docker.py) to run the Docker image for you:
+For the Docker image, if you have already downloaded the [script](https://raw.githubusercontent.com/niemasd/FAVITES/master/run_favites_docker.py) to somewhere in your `PATH`, simply run as follows:
 
 ```bash
-./run_favites_docker.py -c CONFIG
+run_favites_docker.py -c CONFIG
 ```
 
 Note that, to use FAVITES, you must have a configuration file in the format we require. We have included an example configuration file as well as examples of other FAVITES files in the [example](../blob/master/example) folder. For more information on both file formats, refer to the [File Formats](./File-Formats) section of the Wiki.
