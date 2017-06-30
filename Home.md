@@ -11,10 +11,16 @@
 * [Development Guide](./Development-Guide)
 
 ## Installing
-Simply clone the [FAVITES repository](../../FAVITES.git) to the desired location on your machine.
+Assuming you have already set up all of the required dependencies, simply clone the [FAVITES repository](../../FAVITES.git) to the desired location on your machine.
 
-```
+```bash
 git clone https://github.com/niemasd/FAVITES.git
+```
+
+For your convenience, we have also packaged FAVITES and all of its dependencies into a [Docker image](https://hub.docker.com/r/niemasd/favites/), which will automatically rebuild as updates are pushed to the [FAVITES repository](../../FAVITES.git). In Docker, you can pull the FAVITES image as follows:
+
+```bash
+docker pull niemasd/favites
 ```
 
 ## Requirements
