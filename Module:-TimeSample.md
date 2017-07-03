@@ -17,7 +17,8 @@ The **TimeSample** module chooses times at which a given individual in the Conta
 * **[TimeSample_None](../blob/master/modules/TimeSample_None.py)**
     * No individuals are ever sampled
     * Requirements:
-        * None
+        * Must use [NodeAvailability_None](../blob/master/modules/NodeAvailability_None.py) module
+        * Must use [NumTimeSample_None](../blob/master/modules/NumTimeSample_None.py) module
     * Config Parameters:
         * None
 * **[TimeSample_PANGEA](../blob/master/modules/TimeSample_PANGEA.py)**
