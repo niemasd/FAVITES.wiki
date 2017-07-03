@@ -7,6 +7,12 @@ The **NodeAvailability** module subsamples the nodes in the Contact Network (to 
         * None
     * Config Parameters:
         * `node_sample_prob`: The probability of success, *p*, for the Bernoulli trials
+* **[NodeAvailability_None](../blob/master/modules/NodeAvailability_None.py)**
+    * No infected individuals in the Contact Network are available
+    * Requirements:
+        * None
+    * Config Parameters:
+        * None
 * **[NodeAvailability_PANGEA](../blob/master/modules/NodeAvailability_PANGEA.py)**
     * Wrapper for [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
     * Requirements:
