@@ -14,6 +14,12 @@ The **TimeSample** module chooses times at which a given individual in the Conta
         * Must use [TransmissionTimeSample_HIVARTGranichGEMF](../blob/master/modules/TransmissionTimeSample_HIVARTGranichGEMF.py) module
     * Config Parameters:
         * None
+* **[TimeSample_None](../blob/master/modules/TimeSample_None.py)**
+    * No individuals are ever sampled
+    * Requirements:
+        * None
+    * Config Parameters:
+        * None
 * **[TimeSample_PANGEA](../blob/master/modules/TimeSample_PANGEA.py)**
     * Wrapper for [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
     * Requirements:
