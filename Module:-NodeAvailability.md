@@ -10,7 +10,8 @@ The **NodeAvailability** module subsamples the nodes in the Contact Network (to 
 * **[NodeAvailability_None](../blob/master/modules/NodeAvailability_None.py)**
     * No infected individuals in the Contact Network are available
     * Requirements:
-        * None
+        * Must use [NumTimeSample_None](../blob/master/modules/NumTimeSample_None.py) module
+        * Must use [TimeSample_None](../blob/master/modules/TimeSample_None.py) module
     * Config Parameters:
         * None
 * **[NodeAvailability_PANGEA](../blob/master/modules/NodeAvailability_PANGEA.py)**
