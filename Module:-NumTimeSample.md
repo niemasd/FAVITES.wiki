@@ -10,7 +10,8 @@ The **NumTimeSample** module chooses the number of times a given individual in t
 * **[NumTimeSample_None](../blob/master/modules/NumTimeSample_None.py)**
     * No infected individuals are ever sampled
     * Requirements:
-        * None
+        * Must use [NodeAvailability_None](../blob/master/modules/NodeAvailability_None.py) module
+        * Must use [TimeSample_None](../blob/master/modules/TimeSample_None.py) module
     * Config Parameters:
         * None
 * **[NumTimeSample_Once](../blob/master/modules/NumTimeSample_Once.py)**
