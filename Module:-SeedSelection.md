@@ -1,6 +1,18 @@
 The **SeedSelection** module chooses which nodes in the [ContactNetwork](./Module:-ContactNetwork) object to be initially infected. See the [source code](../blob/master/modules/SeedSelection.py) to see what is defined by the abstract class.
 
 ## List of Implementations
+* **[SeedSelection_ClustersBernoulli](../blob/master/modules/SeedSelection_ClustersBernoulli.py)**
+    * There will be *k* seed clusters with *m* total seed individuals that are chosen as follows:
+        * *k* initial seeds are chosen in an edge-weighted manner
+        * For each of the *k* initial seeds, a random walk is performed starting at the initial seed
+            * At each non-seed node in the walk, the node is chosen as a seed with probability *p*
+            * The random walk ends when *m*/*k* nodes are chosen to be seeds in this cluster
+    * Requirements:
+        * None
+    * Config Parameters:
+        * `seed_k`: The desired number of seed clusters
+        * `seed_m`: The desired total number of seed nodes
+        * `seed_p`: The Bernoulli probability of selecting a given non-seed node during a walk
 * **[SeedSelection_EdgeWeighted](../blob/master/modules/SeedSelection_EdgeWeighted.py)**
     * The probability at which a node is chosen is weighted by its degree
     * Requirements:
