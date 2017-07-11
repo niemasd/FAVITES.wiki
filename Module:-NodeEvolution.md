@@ -50,6 +50,21 @@ The **NodeEvolution** module evolves the phylogenetic trees of the viruses withi
         * `Rscript_path`: The path to your `Rscript` executable (or simply `"Rscript"` if it is in your `PATH` variable)
         * All `pangea_` parameters, which correspond to PANGEA.HIV.sim parameters (see entry in [FAVITES_ModuleList.json](../blob/master/modules/FAVITES_ModuleList.json) for complete list, and see PANGEA.HIV.sim help for details)
             * Use `""` for default
+* **[NodeEvolution_VirusTreeSimulator](../blob/master/modules/NodeEvolution_VirusTreeSimulator.py)**
+    * Evolves viral phylogenetic trees under a coalescent model with various effective population growth models:
+        * Constant effective population growth (i.e., viral populations remain constant over time)
+        * Exponential effective population growth (i.e., viral populations experience exponential growth after infection)
+        * Logistic effective population growth (i.e., viral populations experience logistic growth after infection)
+    * Requirements:
+        * [Java](https://www.java.com/en/)
+    * Config Parameters:
+        * `java_path `: The path to your `java` executable (or simply `"java"` if it is in your `PATH` variable)
+        * `vts_model`: The desired viral population growth model to use
+            * Options are `constant`, `exponential`, and `logistic`
+        * `vts_n0`: The desired effective population size at time zero (used in all models)
+            * It makes sense to use a value of 1 for viruses if you assume a single viral family was transmitted
+        * `vts_growthRate`: The desired effective population size growth rate (used in exponential and logistic models)
+        * `vts_t50`: The time point, relative to the time of infection in backwards time, at which the population is equal to half its final asymptotic value, in the logistic model
 * **[NodeEvolution_Yule](../blob/master/modules/NodeEvolution_Yule.py)**
     * Evolves viral phylogenetic trees based on the [Yule](https://en.wikipedia.org/wiki/Yule%E2%80%93Simon_distribution) model
     * Requirements:
