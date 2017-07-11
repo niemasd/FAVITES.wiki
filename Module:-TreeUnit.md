@@ -8,6 +8,12 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
         * None
     * Config Parameters:
         * `tree_mutation_rate`: The desired scaling factor (mutation rate per time)
+* **[TreeUnit_Exponential](../blob/master/modules/TreeUnit_Exponential.py)**
+    * The rate of mutations per time is sampled from a user-parameterized Exponential distribution
+    * Requirements:
+        * [NumPy](http://www.numpy.org/)
+    * Config Parameters:
+        * `tree_rate_scale`: The desired Exponential distribution scale parameter β = 1/λ
 * **[TreeUnit_Gamma](../blob/master/modules/TreeUnit_Gamma.py)**
     * The rate of mutations per time is sampled from a user-parameterized Gamma distribution
     * Requirements:
