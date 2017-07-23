@@ -25,7 +25,7 @@ chmod a+x /usr/local/bin/run_favites_docker.py
 ```
 
 ## Requirements
-To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Each module implementation may have its own additional dependencies (see corresponding module pages for more information). If you are missing some dependencies, FAVITES can still run if you do not choose modules with missing dependencies. To guarantee that your setup works with *all* module implementations, here is a comprehensive list of dependencies across all current module implementations:
+To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Because of the many dependencies, we recommend that you use our Docker image (via [run_favites_docker.py](https://raw.githubusercontent.com/niemasd/FAVITES/master/run_favites_docker.py)), but if you are unable to use Docker, you will need to install each selected module's own dependencies before usage (see corresponding module pages for more information). If you are missing some dependencies, FAVITES can still run if you do not choose modules with missing dependencies. To guarantee that your setup works with *all* module implementations, here is a comprehensive list of dependencies across all current module implementations:
 
 * **Software:**
     * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
