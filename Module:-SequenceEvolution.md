@@ -84,3 +84,5 @@ The **SequenceEvolution** module evolves the sequences of the viruses within a s
         * [Seq-Gen](https://github.com/rambaut/Seq-Gen)
     * Config Parameters:
         * `seqgen_path`: The path to your `seq-gen` executable (or simply `"seq-gen"` if it is in your `PATH` variable)
+        * `seqgen_args`: The command line arguments to `seq-gen`
+            * Do not specify `-d`, `-k`, `-l`, `-m`, `-n`, `-o`, `-p`, or `-s`
