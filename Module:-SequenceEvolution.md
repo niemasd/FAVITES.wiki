@@ -78,3 +78,9 @@ The **SequenceEvolution** module evolves the sequences of the viruses within a s
         * `pyvolve_custom_model_parameters_dictionary`: Custom-parameters dictionary for the selected model, as described in the [Pyvolve manual](https://github.com/sjspielman/pyvolve/raw/master/user_manual/pyvolve_manual.pdf), or an empty dictionary (i.e., `{}`) to use default model parameters
         * `pyvolve_state_frequencies_class`: Desired Pyvolve `StateFrequencies` class to use (see [Pyvolve manual](https://github.com/sjspielman/pyvolve/raw/master/user_manual/pyvolve_manual.pdf) for valid options)
         * `pyvolve_state_frequencies_parameters_dictionary`: Dictionary storing selected `StateFrequency` class's desired parameters, in which the key of a key-value pair is a string representing the parameter's name, and the value is the parameter value (see [Pyvolve manual](https://github.com/sjspielman/pyvolve/raw/master/user_manual/pyvolve_manual.pdf) for information)
+* **[SequenceEvolution_SeqGen](../blob/master/modules/SequenceEvolution_SeqGen.py)**
+    * Uses [Seq-Gen](https://github.com/rambaut/Seq-Gen) to simulate sequence evolution on the generated phylogenetic trees
+    * Requirements:
+        * [Seq-Gen](https://github.com/rambaut/Seq-Gen)
+    * Config Parameters:
+        * `seqgen_path`: The path to your `seq-gen` executable (or simply `"seq-gen"` if it is in your `PATH` variable)
