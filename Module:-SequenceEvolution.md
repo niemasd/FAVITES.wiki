@@ -18,7 +18,18 @@ The **SequenceEvolution** module evolves the sequences of the viruses within a s
         * [Seq-Gen](https://github.com/rambaut/Seq-Gen)
     * Config Parameters:
         * `seqgen_path`: The path to your `seq-gen` executable (or simply `"seq-gen"` if it is in your `PATH` variable)
-        * 
+        * `seqgen_a_to_c`: The desired transition rate from A to C (and C to A)
+        * `seqgen_a_to_g`: The desired transition rate from A to G (and G to A)
+        * `seqgen_a_to_t`: The desired transition rate from A to T (and T to A)
+        * `seqgen_c_to_g`: The desired transition rate from C to G (and G to C)
+        * `seqgen_c_to_t`: The desired transition rate from C to T (and T to C)
+        * `seqgen_g_to_t`: The desired transition rate from G to T (and T to G)
+        * `seqgen_freq_a`: The desired frequency of A
+        * `seqgen_freq_c`: The desired frequency of C
+        * `seqgen_freq_g`: The desired frequency of G
+        * `seqgen_freq_t`: The desired frequency of T
+        * `seqgen_gamma_shape`: The desired shape parameter of the gamma model of rate heterogeneity
+        * `seqgen_num_gamma_rate_categories`: The desired number of rate categories approximating the gamma model of rate heterogeneity (or simply `""` to use the default of continuous)
 * **[SequenceEvolution_MechanisticCodonModelPyvolve](../blob/master/modules/SequenceEvolution_MechanisticCodonModelPyvolve.py)**
     * Uses [Pyvolve](http://sjspielman.org/pyvolve/) to simulate sequence evolution on the generated phylogenetic trees under an Mechanistic Codon Model (MCM)
     * See Section 6.3 of the [Pyvolve user manual](https://github.com/sjspielman/pyvolve/raw/master/user_manual/pyvolve_manual.pdf) for more information
