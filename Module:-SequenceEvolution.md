@@ -12,6 +12,13 @@ The **SequenceEvolution** module evolves the sequences of the viruses within a s
         * `ecm_beta`: Desired ECM beta parameter (or `""` for default)
         * `ecm_omega`: Desired ECM omega parameter (or `""` for default)
         * `ecm_codon_frequencies_dictionary`: Desired codon frequencies (excluding STOP codons), or an empty dictionary (i.e., `{}`) to use default model parameters
+* **[SequenceEvolution_GTRGammaSeqGen](../blob/master/modules/SequenceEvolution_GTRGammaSeqGen.py)**
+    * Uses [Seq-Gen](https://github.com/rambaut/Seq-Gen) to simulate sequence evolution on the generated phylogenetic trees using the [GTR+Γ model](http://www.phylo.org/sub_sections/raxcomm_guigen.php)
+    * Requirements:
+        * [Seq-Gen](https://github.com/rambaut/Seq-Gen)
+    * Config Parameters:
+        * `seqgen_path`: The path to your `seq-gen` executable (or simply `"seq-gen"` if it is in your `PATH` variable)
+        * 
 * **[SequenceEvolution_MechanisticCodonModelPyvolve](../blob/master/modules/SequenceEvolution_MechanisticCodonModelPyvolve.py)**
     * Uses [Pyvolve](http://sjspielman.org/pyvolve/) to simulate sequence evolution on the generated phylogenetic trees under an Mechanistic Codon Model (MCM)
     * See Section 6.3 of the [Pyvolve user manual](https://github.com/sjspielman/pyvolve/raw/master/user_manual/pyvolve_manual.pdf) for more information
