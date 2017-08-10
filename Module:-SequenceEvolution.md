@@ -12,6 +12,25 @@ The **SequenceEvolution** module evolves the sequences of the viruses within a s
         * `ecm_beta`: Desired ECM beta parameter (or `""` for default)
         * `ecm_omega`: Desired ECM omega parameter (or `""` for default)
         * `ecm_codon_frequencies_dictionary`: Desired codon frequencies (excluding STOP codons), or an empty dictionary (i.e., `{}`) to use default model parameters
+* **[SequenceEvolution_GTRCodonSeqGen](../blob/master/modules/SequenceEvolution_GTRCodonSeqGen.py)**
+    * Uses [Seq-Gen](https://github.com/rambaut/Seq-Gen) to simulate sequence evolution on the generated phylogenetic trees using a GTR Codon model
+    * Requirements:
+        * [Seq-Gen](https://github.com/rambaut/Seq-Gen)
+    * Config Parameters:
+        * `seqgen_path`: The path to your `seq-gen` executable (or simply `"seq-gen"` if it is in your `PATH` variable)
+        * `seqgen_a_to_c`: The desired transition rate from A to C (and C to A)
+        * `seqgen_a_to_g`: The desired transition rate from A to G (and G to A)
+        * `seqgen_a_to_t`: The desired transition rate from A to T (and T to A)
+        * `seqgen_c_to_g`: The desired transition rate from C to G (and G to C)
+        * `seqgen_c_to_t`: The desired transition rate from C to T (and T to C)
+        * `seqgen_g_to_t`: The desired transition rate from G to T (and T to G)
+        * `seqgen_freq_a`: The desired frequency of A
+        * `seqgen_freq_c`: The desired frequency of C
+        * `seqgen_freq_g`: The desired frequency of G
+        * `seqgen_freq_t`: The desired frequency of T
+        * `seqgen_codon_site1_rate`: The desired rate of heterogeneity for site 1 of a codon
+        * `seqgen_codon_site2_rate`: The desired rate of heterogeneity for site 2 of a codon
+        * `seqgen_codon_site3_rate`: The desired rate of heterogeneity for site 3 of a codon
 * **[SequenceEvolution_GTRGammaSeqGen](../blob/master/modules/SequenceEvolution_GTRGammaSeqGen.py)**
     * Uses [Seq-Gen](https://github.com/rambaut/Seq-Gen) to simulate sequence evolution on the generated phylogenetic trees using the [GTR+Γ model](http://www.phylo.org/sub_sections/raxcomm_guigen.php)
     * Requirements:
