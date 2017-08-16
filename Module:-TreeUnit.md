@@ -26,8 +26,8 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
     * Requirements:
         * [NumPy](http://www.numpy.org/)
     * Config Parameters:
-        * `tree_mutation_mean`: The mean of the desired Log-Normal distribution
-        * `tree_mutation_stdev`: The standard deviation of the desired Log-Normal distribution
+        * `tree_mutation_mean`: The mean of the underlying Normal distribution of the desired Log-Normal distribution
+        * `tree_mutation_stdev`: The standard deviation of the underlying Normal distribution of the desired Log-Normal distribution
 * **[TreeUnit_Same](../blob/master/modules/TreeUnit_Same.py)**
     * No changes are made to the input tree
     * Requirements:
