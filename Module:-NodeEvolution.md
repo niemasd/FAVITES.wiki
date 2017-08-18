@@ -57,6 +57,7 @@ The **NodeEvolution** module evolves the phylogenetic trees of the viruses withi
         * Logistic effective population growth (i.e., viral populations experience logistic growth after infection)
     * Requirements:
         * [Java](https://www.java.com/en/)
+        * [Newick Utilities](http://cegg.unige.ch/newick_utils)
     * Config Parameters:
         * `java_path `: The path to your `java` executable (or simply `"java"` if it is in your `PATH` variable)
         * `vts_model`: The desired viral population growth model to use
