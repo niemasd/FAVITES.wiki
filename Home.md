@@ -34,6 +34,7 @@ To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Beca
     * [Grinder](https://sourceforge.net/projects/biogrinder/)
     * [HMMER](http://hmmer.org/)
     * [Java](https://www.java.com/en/)
+    * [Newick Utilities](http://cegg.unige.ch/newick_utils)
     * [R](https://www.r-project.org/)
     * [Seq-Gen](https://github.com/rambaut/Seq-Gen)
 * **Python 3 Modules:**
