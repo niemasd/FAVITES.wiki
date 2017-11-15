@@ -11,7 +11,7 @@ Below is a description of the FAVITES workflow as it is implemented in the [Driv
     2. The **[Driver](./Module:-Driver)** module then repeatedly creates transmission events until the ending criteria in the **[EndCriteria](./Module:-EndCriteria)** module are reached:
         * The **[Driver](./Module:-Driver)** module calls the **[TransmissionTimeSample](./Module:-TransmissionTimeSample)** module to choose the time of the transmission event
         * The **[Driver](./Module:-Driver)** module calls the **[TransmissionNodeSample](./Module:-TransmissionNodeSample)** module to choose two nodes to be involved in a transmission event
-        * The **[Driver](./Module:-Driver)** module calls the **[NodeEvolution](./Module:-NodeEvolution)** and the **[SequenceEvolution](./Module:-SequenceEvolution)** modules on the source node to ensure the source node is evolved until the transmission time
+        * The **[Driver](./Module:-Driver)** module calls the **[NodeEvolution](./Module:-NodeEvolution)** and the **[SequenceEvolution](./Module:-SequenceEvolution)** modules on the two nodes to ensure both are evolved until the transmission time
         * The **[Driver](./Module:-Driver)** module calls the **[SourceSample](./Module:-SourceSample)** module on the source node, passing in the time of transmission, and the
           **[SourceSample](./Module:-SourceSample)** module will choose which edge(s) of the source node's viral phylogenetic tree(s) (and thus which viral sequence(s)) to transmit
     3. Once the transmission iterations have completed, the **[Driver](./Module:-Driver)** module iteratively performs viral sampling (i.e., sequencing) events on each individual of the Contact Network
