@@ -51,7 +51,7 @@ If you cloned the repository and set up the dependencies yourself, you can use [
 ```bash
 run_favites.py [-h] -c CONFIG [-v]
   -h, --help                   show help message and exit
-  -c CONFIG, --config CONFIG   Configuration file (default: None)
+  -c CONFIG, --config CONFIG   Configuration file
   -v, --verbose                Print verbose messages to stderr (default: False)
 ```
 
@@ -60,7 +60,7 @@ For the Docker image, if you have already downloaded the [script](https://raw.gi
 ```bash
 run_favites_docker.py [-h] -c CONFIG [-v]
   -h, --help                   show help message and exit
-  -c CONFIG, --config CONFIG   Configuration file (default: None)
+  -c CONFIG, --config CONFIG   Configuration file
   -v, --verbose                Print verbose messages to stderr (default: False)
 ```
 
