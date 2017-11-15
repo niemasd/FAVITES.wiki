@@ -39,7 +39,8 @@ To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Beca
     * [Seq-Gen](https://github.com/rambaut/Seq-Gen)
 * **Python 3 Modules:**
     * [DendroPy](http://www.dendropy.org/): ```pip3 install dendropy```
-    * [NetworkX](https://networkx.github.io/): ```pip3 install networkx```
+    * [NetworkX](https://networkx.github.io/): ```pip3 install "networkx<2.0"```
+        * NetworkX 2.x has some API breaking changes, so you must use NetworkX 1.x
     * [NumPy](http://www.numpy.org/): ```pip3 install numpy```
     * [Pyvolve](http://sjspielman.org/pyvolve/): ```pip3 install pyvolve```
 * **R Modules:**
