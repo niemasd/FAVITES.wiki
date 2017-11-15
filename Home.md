@@ -64,7 +64,7 @@ run_favites_docker.py [-h] -c CONFIG [-v]
   -v, --verbose                Print verbose messages to stderr (default: False)
 ```
 
-Note that, to use FAVITES, you must have a configuration file in the format we require. We have included an example configuration file as well as examples of other FAVITES files in the [example](../blob/master/example) folder. For more information on both file formats, refer to the [File Formats](./File-Formats) section of the Wiki.
+Note that, to use FAVITES, you must have a configuration file (`CONFIG` in the usage message) in the format we require. We have included an example configuration file as well as examples of other FAVITES files in the [example](../blob/master/example) folder. For more information on both file formats, refer to the [File Formats](./File-Formats) section of the Wiki.
 
 ## Network Visualization
 FAVITES outputs the transmission network in two formats: the [FAVITES format](./File-Formats#transmission-network-file-format) and the [GEXF format](https://gephi.org/gexf/format/). To visualize the transmission network, we recommend opening the GEXF transmission network in [Gephi](https://gephi.org/), a popular cross-platform open-source tool. The GEXF transmission network FAVITES outputs is a [dynamic network](https://github.com/gephi/gephi/wiki/Import-Dynamic-Data), meaning you can use Gephi to visualize the growth of the transmission network over time.
