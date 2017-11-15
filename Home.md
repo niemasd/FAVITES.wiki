@@ -49,13 +49,19 @@ To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Beca
 If you cloned the repository and set up the dependencies yourself, you can use [run_favites.py](../blob/master/run_favites.py):
 
 ```bash
-./run_favites.py -c CONFIG
+run_favites.py [-h] -c CONFIG [-v]
+  -h, --help                   show help message and exit
+  -c CONFIG, --config CONFIG   Configuration file (default: None)
+  -v, --verbose                Print verbose messages to stderr (default: False)
 ```
 
 For the Docker image, if you have already downloaded the [script](https://raw.githubusercontent.com/niemasd/FAVITES/master/run_favites_docker.py) to somewhere in your `PATH`, simply run as follows:
 
 ```bash
-run_favites_docker.py -c CONFIG
+run_favites_docker.py [-h] -c CONFIG [-v]
+  -h, --help                   show help message and exit
+  -c CONFIG, --config CONFIG   Configuration file (default: None)
+  -v, --verbose                Print verbose messages to stderr (default: False)
 ```
 
 Note that, to use FAVITES, you must have a configuration file in the format we require. We have included an example configuration file as well as examples of other FAVITES files in the [example](../blob/master/example) folder. For more information on both file formats, refer to the [File Formats](./File-Formats) section of the Wiki.
