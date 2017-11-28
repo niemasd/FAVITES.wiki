@@ -50,4 +50,4 @@ The **TimeSample** module chooses times at which a given individual in the Conta
     * Requirements:
         * None
     * Config Parameters:
-        * `num_sample_times`: The desired number of times to sample (i.e., sequence) each individual
+        * None
