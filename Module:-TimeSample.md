@@ -45,8 +45,19 @@ The **TimeSample** module chooses times at which a given individual in the Conta
         * `Rscript_path`: The path to your `Rscript` executable (or simply `"Rscript"` if it is in your `PATH` variable)
         * All `pangea_` parameters, which correspond to PANGEA.HIV.sim parameters (see entry in [FAVITES_ModuleList.json](../blob/master/modules/FAVITES_ModuleList.json) for complete list, and see PANGEA.HIV.sim help for details)
             * Use `""` for default
+* **[TimeSample_TruncatedNormal](../blob/master/modules/TimeSample_TruncatedNormal.py)**
+    * Each sampling time of a given individual is chosen from a Truncated Normal distribution of the individual's infection time window
+        * If the individual has multiple infection time windows (i.e., from recovery and reinfection), a single time window is chosen randomly with equal probability
+        * The Truncated Normal distribution is in the window [0,1], and the user can move the mode of the underlying Normal distribution via the `ts_truncnorm_loc` parameter, and the user can scale the underlying Normal distribution via the `ts_truncnorm_scale` parameter (larger scale = longer tails)
+    * Requirements:
+        * [SciPy](https://www.scipy.org/)
+    * Config Parameters:
+        * `ts_truncnorm_loc`: The desired mode of the underlying Normal distribution
+            * Note that the window is enforced at [0,1], so centering the underlying Normal distribution in the center of the window will require setting `ts_truncnorm_loc` to 0.5; centering the underlying Normal distribution at the far right of the window will require setting `ts_truncnorm_loc` to 1; etc.
+        * `ts_truncnorm_scale`: The desired scaling factor of the underlying Normal distribution
+            * Larger values of `ts_truncnorm_scale` result in longer tails (equivalent of zooming out the distribution)
 * **[TimeSample_Uniform](../blob/master/modules/TimeSample_Uniform.py)**
-    * A given individual is sampled (i.e., sequenced) a user-specified number of times, and each time is chosen from a uniform distribution of the individual's infection time(s)
+    * Each sampling time of a given individual is chosen from a uniform distribution of the individual's infection time window(s)
     * Requirements:
         * None
     * Config Parameters:
