@@ -43,6 +43,7 @@ To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Beca
     * [NetworkX](https://networkx.github.io/): ```pip3 install networkx```
     * [NumPy](http://www.numpy.org/): ```pip3 install numpy```
     * [Pyvolve](http://sjspielman.org/pyvolve/): ```pip3 install pyvolve```
+    * [SciPy](https://www.scipy.org/): ```pip3 install scipy```
 * **R Modules:**
     * [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
 
