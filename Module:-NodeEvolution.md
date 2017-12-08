@@ -56,6 +56,7 @@ The **NodeEvolution** module evolves the phylogenetic trees of the viruses withi
         * Exponential effective population growth (i.e., viral populations experience exponential growth after infection)
         * Logistic effective population growth (i.e., viral populations experience logistic growth after infection)
     * Requirements:
+        * [DendroPy](http://www.dendropy.org/)
         * [Java](https://www.java.com/en/)
         * [Newick Utilities](http://cegg.unige.ch/newick_utils)
     * Config Parameters:
