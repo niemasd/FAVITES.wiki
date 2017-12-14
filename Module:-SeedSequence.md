@@ -73,7 +73,8 @@ The **SeedSequence** module generates initial infection sequence(s) and infectio
     * Requirements:
         * None
     * Config Parameters:
-        * `seed_seqs`: A list containing the seed sequences (the number of seed individuals will be exactly the length of `seed_seqs`)
+        * `num_seeds`: The desired number of seed nodes
+        * `seed_seqs`: A list containing the seed sequences (`seed_seqs` must contain exactly `num_seeds` sequences)
 * **[SeedSequence_Virus](../blob/master/modules/SeedSequence_Virus.py)**
     * Seed sequences are randomly generated from a profile HMM prebuilt for a user-specified virus using the `hmmemit` tool in the [HMMER](http://hmmer.org/) toolkit
     * Requirements:
