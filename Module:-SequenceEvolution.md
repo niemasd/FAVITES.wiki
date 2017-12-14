@@ -65,7 +65,7 @@ The **SequenceEvolution** module evolves the sequences of the viruses within a s
         * `mcm_mutation_rates_dictionary`: Desired mutation rates, or an empty dictionary (i.e., `{}`) to use default model 
             * Cannot specify non-default for both `mcm_kappa` and `mcm_mutation_rates_dictionary`parameters
 * **[SequenceEvolution_NucleotideModelPyvolve](../blob/master/modules/SequenceEvolution_NucleotideModelPyvolve.py)**
-    * Uses [Pyvolve](http://sjspielman.org/pyvolve/) to simulate sequence evolution on the generated phylogenetic trees under an Mechanistic Codon Model (MCM)
+    * Uses [Pyvolve](http://sjspielman.org/pyvolve/) to simulate sequence evolution on the generated phylogenetic trees under a Nucleotide Model
     * See Section 6.1 of the [Pyvolve user manual](https://github.com/sjspielman/pyvolve/raw/master/user_manual/pyvolve_manual.pdf) for more information
     * Requirements:
         * [Pyvolve](http://sjspielman.org/pyvolve/)
