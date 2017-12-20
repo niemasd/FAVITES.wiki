@@ -15,6 +15,7 @@ The **SequenceEvolution** module evolves the sequences of the viruses within a s
 * **[SequenceEvolution_GTRCodonSeqGen](../blob/master/modules/SequenceEvolution_GTRCodonSeqGen.py)**
     * Uses [Seq-Gen](https://github.com/rambaut/Seq-Gen) to simulate sequence evolution on the generated phylogenetic trees using a GTR Codon model
     * Requirements:
+        * [DendroPy](http://www.dendropy.org/)
         * [Seq-Gen](https://github.com/rambaut/Seq-Gen)
     * Config Parameters:
         * `seqgen_path`: The path to your `seq-gen` executable (or simply `"seq-gen"` if it is in your `PATH` variable)
@@ -34,6 +35,7 @@ The **SequenceEvolution** module evolves the sequences of the viruses within a s
 * **[SequenceEvolution_GTRGammaSeqGen](../blob/master/modules/SequenceEvolution_GTRGammaSeqGen.py)**
     * Uses [Seq-Gen](https://github.com/rambaut/Seq-Gen) to simulate sequence evolution on the generated phylogenetic trees using the [GTR+Γ model](http://www.phylo.org/sub_sections/raxcomm_guigen.php)
     * Requirements:
+        * [DendroPy](http://www.dendropy.org/)
         * [Seq-Gen](https://github.com/rambaut/Seq-Gen)
     * Config Parameters:
         * `seqgen_path`: The path to your `seq-gen` executable (or simply `"seq-gen"` if it is in your `PATH` variable)
@@ -118,6 +120,7 @@ The **SequenceEvolution** module evolves the sequences of the viruses within a s
 * **[SequenceEvolution_SeqGen](../blob/master/modules/SequenceEvolution_SeqGen.py)**
     * Uses [Seq-Gen](https://github.com/rambaut/Seq-Gen) to simulate sequence evolution on the generated phylogenetic trees
     * Requirements:
+        * [DendroPy](http://www.dendropy.org/)
         * [Seq-Gen](https://github.com/rambaut/Seq-Gen)
     * Config Parameters:
         * `seqgen_path`: The path to your `seq-gen` executable (or simply `"seq-gen"` if it is in your `PATH` variable)
