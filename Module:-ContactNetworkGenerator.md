@@ -115,6 +115,17 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
         * `num_cn_edges`: Desired number of edges in the contact network
         * `d_or_u`: "d" if you want directed edges, or "u" if you want undirected edges
         * `out_dir`: The simulation's output directory
+* **[ContactNetworkGenerator_RandomPartitionGraph](../blob/master/modules/ContactNetworkGenerator_RandomPartitionGraph.py)**
+    * Implements the ContactNetworkGenerator using the [Random Partition Graph](https://networkx.github.io/documentation/stable/reference/generated/networkx.generators.community.random_partition_graph.html)
+    * The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
+    * Requirements:
+        * [NetworkX](https://networkx.github.io/)
+    * Config Parameters:
+        * `rpg_sizes`: Sizes of groups (`list` of `int`)
+        * `rpg_p_in`: Probability of edges within groups
+        * `rpg_p_out`: Probability of edges between groups
+        * `d_or_u`: "d" if you want directed edges, or "u" if you want undirected edges
+        * `out_dir`: The simulation's output directory
 * **[ContactNetworkGenerator_WattsStrogatz](../blob/master/modules/ContactNetworkGenerator_WattsStrogatz.py)**
     * Implements the ContactNetworkGenerator using the [Watts-Strogatz (WS) model](https://en.wikipedia.org/wiki/Watts_and_Strogatz_model)
         * The algorithm behind the WS model is as follows:
