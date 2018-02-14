@@ -105,16 +105,6 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
         * `Rscript_path`: The path to your `Rscript` executable (or simply `"Rscript"` if it is in your `PATH` variable)
         * All `pangea_` parameters, which correspond to PANGEA.HIV.sim parameters (see entry in [FAVITES_ModuleList.json](../blob/master/modules/FAVITES_ModuleList.json) for complete list, and see PANGEA.HIV.sim help for details)
             * Use `""` for default
-* **[ContactNetworkGenerator_RandomNumsNodeEdge](../blob/master/modules/ContactNetworkGenerator_RandomNumsNodeEdge.py)**
-    * Implements the ContactNetworkGenerator by creating a user-specified number of nodes and then randomly placing a user-specified number of edges on the graph (via the uniform distribution)
-    * The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
-    * Requirements:
-        * None
-    * Config Parameters:
-        * `num_cn_nodes`: Desired number of nodes in the contact network
-        * `num_cn_edges`: Desired number of edges in the contact network
-        * `d_or_u`: "d" if you want directed edges, or "u" if you want undirected edges
-        * `out_dir`: The simulation's output directory
 * **[ContactNetworkGenerator_RandomPartitionGraph](../blob/master/modules/ContactNetworkGenerator_RandomPartitionGraph.py)**
     * Implements the ContactNetworkGenerator using the [Random Partition Graph](https://networkx.github.io/documentation/stable/reference/generated/networkx.generators.community.random_partition_graph.html)
     * The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
