@@ -72,6 +72,12 @@ Below is an example of this file format. Note that `<TAB>` is referring to a sin
     Curt<TAB>Bill<TAB>5
     Curt<TAB>Curt<TAB>6
 
+## Sequence and Phylogenetic Tree Identifiers
+When FAVITES outputs viral lineages in the sequence files and in the phylogenetic trees, the identifiers are in the format `viral_lineage|contact_network_node|time`, e.g. `N19|67|4.118017`.
+* `viral_lineage`: Each viral lineage in the simulation process has its own unique identifier for ease of identification
+* `contact_network_node`: The contact network individual from which `viral_lineage` was sampled
+* `time`: The time at which `viral_lineage` was sampled from `contact_network_node`
+
 ## Seed File Format
 Some modules may require that you pass in the desired seed nodes by file (the `seed_file` parameter). This file should just contain the seed node names, delimited by newlines. Below is an example of this file format.
 
