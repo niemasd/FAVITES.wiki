@@ -18,7 +18,7 @@ The **SeedSelection** module chooses which nodes in the [ContactNetwork](./Modul
     * Requirements:
         * Must use a [ContactNetworkGenerator](./Module:-ContactNetworkGenerator) module that creates communities
     * Config Parameters:
-        * `num_seeds_per_cluster`: The desired number of seed nodes in each community
+        * `num_seeds_per_community`: The desired number of seed nodes per community (a single integer)
 * **[SeedSelection_EdgeWeighted](../blob/master/modules/SeedSelection_EdgeWeighted.py)**
     * The probability at which a node is chosen is weighted by its degree
     * Requirements:
