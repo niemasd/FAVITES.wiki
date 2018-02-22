@@ -13,6 +13,13 @@ The **SeedSelection** module chooses which nodes in the [ContactNetwork](./Modul
         * `seed_k`: The desired number of seed clusters
         * `seed_m`: The desired total number of seed nodes
         * `seed_p`: The Bernoulli probability of selecting a given non-seed node during a walk
+* **[SeedSelection_CommunityRandom](../blob/master/modules/SeedSelection_CommunityRandom.py)**
+    * A user-specified number of seed nodes are selected from each community
+        * The user must specify a separate number of seeds *for each community*
+    * Requirements:
+        * Must use a [ContactNetworkGenerator](./Module:-ContactNetworkGenerator) module that creates communities
+    * Config Parameters:
+        * `num_seeds_each_community`: The desired number of seed nodes for each community (a list of integers)
 * **[SeedSelection_CommunityRandomConstant](../blob/master/modules/SeedSelection_CommunityRandomConstant.py)**
     * The same number of seed nodes are selected uniformly from each community
     * Requirements:
