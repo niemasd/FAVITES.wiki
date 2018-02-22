@@ -14,11 +14,11 @@ The **SeedSelection** module chooses which nodes in the [ContactNetwork](./Modul
         * `seed_m`: The desired total number of seed nodes
         * `seed_p`: The Bernoulli probability of selecting a given non-seed node during a walk
 * **[SeedSelection_CommunityRandomConstant](../blob/master/modules/SeedSelection_CommunityRandomConstant.py)**
-    * The same number of seed nodes are selected uniformly from each cluster
+    * The same number of seed nodes are selected uniformly from each community
     * Requirements:
         * None
     * Config Parameters:
-        * `num_seeds_per_cluster`: The desired number of seed nodes in each cluster
+        * `num_seeds_per_cluster`: The desired number of seed nodes in each community
 * **[SeedSelection_EdgeWeighted](../blob/master/modules/SeedSelection_EdgeWeighted.py)**
     * The probability at which a node is chosen is weighted by its degree
     * Requirements:
