@@ -16,7 +16,7 @@ The **SeedSelection** module chooses which nodes in the [ContactNetwork](./Modul
 * **[SeedSelection_CommunityRandomConstant](../blob/master/modules/SeedSelection_CommunityRandomConstant.py)**
     * The same number of seed nodes are selected uniformly from each community
     * Requirements:
-        * Must use a [ContactNetworkGenerator](./Modules:-ContactNetworkGenerator) that creates communities
+        * Must use a [ContactNetworkGenerator](./Modules:-ContactNetworkGenerator) module that creates communities
     * Config Parameters:
         * `num_seeds_per_cluster`: The desired number of seed nodes in each community
 * **[SeedSelection_EdgeWeighted](../blob/master/modules/SeedSelection_EdgeWeighted.py)**
