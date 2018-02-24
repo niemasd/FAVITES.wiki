@@ -82,6 +82,13 @@ The **SequenceEvolution** module evolves the sequences of the viruses within a s
         * None
     * Config Parameters:
         * None
+* **[SequenceEvolution_NoSeqs](../blob/master/modules/SequenceEvolution_NoSeqs.py)**
+    * No sequences are generated
+    * Requirements:
+        * Must use [SeedSequence_NoSeqs](../blob/master/modules/SeedSequence_NoSeqs.py) module
+        * Must use [Sequencing_NoSeqs](../blob/master/modules/Sequencing_NoSeqs.py) module
+    * Config Parameters:
+        * None
 * **[SequenceEvolution_PANGEA](../blob/master/modules/SequenceEvolution_PANGEA.py)**
     * Wrapper for [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
     * Requirements:
