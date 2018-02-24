@@ -151,6 +151,12 @@ See the [source code](../blob/master/modules/Sequencing.py) to see what is defin
     * Config Parameters:
         * `grinder_path`: The path to your Grinder executable (or simply `"grinder"` if it is in your `PATH` variable)
         * `out_dir`: The simulation's output directory
+* **[Sequencing_NoSeqs](../blob/master/modules/Sequencing_NoSeqs.py)**
+    * Do not output any sequences
+    * Requirements:
+        * None
+    * Config Parameters:
+        * None
 * **[Sequencing_Perfect](../blob/master/modules/Sequencing_Perfect.py)**
     * Returns full error-free sequences for all viruses
     * Requirements:
