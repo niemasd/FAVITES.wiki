@@ -26,6 +26,7 @@ The **SeedSequence** module generates initial infection sequence(s) and infectio
     * No sequences are generated
     * Requirements:
         * Must use [SequenceEvolution_NoSeqs](../blob/master/modules/SequenceEvolution_NoSeqs.py) module
+        * Must use [Sequencing_NoSeqs](../blob/master/modules/Sequencing_NoSeqs.py) module
     * Config Parameters:
         * None
 * **[SeedSequence_PANGEA](../blob/master/modules/SeedSequence_PANGEA.py)**
