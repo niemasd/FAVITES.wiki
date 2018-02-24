@@ -50,7 +50,7 @@ To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Beca
 ## Usage
 If you cloned the repository and set up the dependencies yourself, you can use [run_favites.py](../blob/master/run_favites.py):
 
-```bash
+```
 run_favites.py [-h] -c CONFIG [-v]
   -h, --help                   show help message and exit
   -c CONFIG, --config CONFIG   Configuration file
@@ -59,7 +59,7 @@ run_favites.py [-h] -c CONFIG [-v]
 
 For the Docker image, if you have already downloaded the [script](https://raw.githubusercontent.com/niemasd/FAVITES/master/run_favites_docker.py) to somewhere in your `PATH`, simply run as follows:
 
-```bash
+```
 run_favites_docker.py [-h] -c CONFIG [-v]
   -h, --help                   show help message and exit
   -c CONFIG, --config CONFIG   Configuration file
