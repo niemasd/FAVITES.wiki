@@ -6,19 +6,19 @@ The **Logging** module handles all logging functionality. See the [source code](
     * Requirements:
         * None
     * Config Parameters:
-        * `log_file`: The desired log file
+        * None
 * **[Logging_FileSTDERR](../blob/master/modules/Logging_FileSTDERR.py)**
     * Write log messages to file and standard error
     * Requirements:
         * None
     * Config Parameters:
-        * `log_file`: The desired log file
+        * None
 * **[Logging_FileSTDOUT](../blob/master/modules/Logging_FileSTDOUT.py)**
     * Write log messages to file and standard output
     * Requirements:
         * None
     * Config Parameters:
-        * `log_file`: The desired log file
+        * None
 * **[Logging_Null](../blob/master/modules/Logging_Null.py)**
     * Do not write log messages
     * Requirements:
