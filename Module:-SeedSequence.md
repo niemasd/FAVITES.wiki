@@ -22,6 +22,12 @@ The **SeedSequence** module generates initial infection sequence(s) and infectio
             * If a file is specified containing multiple profile HMMs, a sequence will be generated from each and randomly selected with a uniform distribution
         * `hmmemit_options`: The command-line options with which to run `hmmemit` (just the options, not `hmmfile`: you will specify `hmmfile` in the `hmmemit_hmmfile` config parameter)
             * Do not use the `-o` argument, as we use standard output to parse the `hmmemit` output
+* **[SeedSequence_NoSeqs](../blob/master/modules/SeedSequence_NoSeqs.py)**
+    * No sequences are generated
+    * Requirements:
+        * Must use [SequenceEvolution_NoSeqs](../blob/master/modules/SequenceEvolution_NoSeqs.py) module
+    * Config Parameters:
+        * None
 * **[SeedSequence_PANGEA](../blob/master/modules/SeedSequence_PANGEA.py)**
     * Wrapper for [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
     * Requirements:
