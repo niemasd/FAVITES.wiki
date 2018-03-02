@@ -55,6 +55,19 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
         * `cave_clique_size`: Number of nodes in each clique
         * `cave_prob`: Probability of rewiring each edge
         * `out_dir`: The simulation's output directory
+* **[ContactNetworkGenerator_Communities](../blob/master/modules/ContactNetworkGenerator_Communities.py)**
+    * Implements the ContactNetworkGenerator such that each community in the graph is generated from a user-specified existing ContactNetworkGenerator implementation, and random edges are placed between the communities with some probability
+        * The edges that connect individuals across communities are undirected
+    * The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
+    * Requirements:
+        * [NumPy](http://www.numpy.org/)
+        * Any requirements for any of the chosen ContactNetworkGenerator module implementations
+    * Config Parameters:
+        * `cn_generators`: A list of dictionaries such that each `i`-th dictionary corresponds to the `i`-th community
+            * One key in the `i`-th dictionary must be `"ContactNetworkGenerator"`, and its value must be one of the existing ContactNetworkGenerator implementations (including this one)
+            * The remaining keys must be the config parameters and values for the chosen ContactNetworkGenerator implementation for the `i`-th community
+            * For example, `[{"ContactNetworkGenerator":"Complete","num_cn_nodes":10},{"ContactNetworkGenerator":"Complete","num_cn_nodes":20}]` will create two communities (one with 10 individuals and the other with 20), each using **[ContactNetworkGenerator_Complete](../blob/master/modules/ContactNetworkGenerator_Complete.py)**
+        * `cn_p_across`: The probability that a given possible inter-community edge will be created
 * **[ContactNetworkGenerator_Complete](../blob/master/modules/ContactNetworkGenerator_Complete.py)**
     * Implements the ContactNetworkGenerator using the [Complete Graph](https://en.wikipedia.org/wiki/Complete_graph)
         * The resulting graphs are undirected
