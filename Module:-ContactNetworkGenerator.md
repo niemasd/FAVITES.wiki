@@ -12,7 +12,6 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
         * `num_cn_nodes`: Desired number of nodes in the contact network (*n*)
         * `num_edges_from_new`: The number of edges that are attached from new nodes to existing nodes (*m*)
             * This number is roughly half the average node degree
-        * `out_dir`: The simulation's output directory
 * **[ContactNetworkGenerator_Barbell](../blob/master/modules/ContactNetworkGenerator_Barbell.py)**
     * Implements the ContactNetworkGenerator using the [Barbell Graph](https://en.wikipedia.org/wiki/Barbell_graph)
         * Two identical complete graphs *K*{*m1*} form the left and right bells and are connected by a path *P*{*m2*}.
@@ -23,7 +22,6 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
     * Config Parameters:
         * `barbell_m1`: The *m1* parameter of the Barbell Graph
         * `barbell_m2`: The *m2* parameter of the Barbell Graph
-        * `out_dir`: The simulation's output directory
 * **[ContactNetworkGenerator_Caveman](../blob/master/modules/ContactNetworkGenerator_Caveman.py)**
     * Implements the ContactNetworkGenerator using the [Caveman Graph](http://mathworld.wolfram.com/CavemanGraph.html)
         * The resulting graphs are undirected
@@ -33,7 +31,6 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
     * Config Parameters:
         * `cave_num_cliques`: Number of cliques
         * `cave_clique_size`: Number of nodes in each clique
-        * `out_dir`: The simulation's output directory
 * **[ContactNetworkGenerator_CavemanConnected](../blob/master/modules/ContactNetworkGenerator_CavemanConnected.py)**
     * Implements the ContactNetworkGenerator using the [Connected Caveman Graph](http://mathworld.wolfram.com/CavemanGraph.html)
         * The resulting graphs are undirected
@@ -43,7 +40,6 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
     * Config Parameters:
         * `cave_num_cliques`: Number of cliques
         * `cave_clique_size`: Number of nodes in each clique
-        * `out_dir`: The simulation's output directory
 * **[ContactNetworkGenerator_CavemanRelaxed](../blob/master/modules/ContactNetworkGenerator_CavemanRelaxed.py)**
     * Implements the ContactNetworkGenerator using the [Relaxed Caveman Graph](https://networkx.github.io/documentation/networkx-1.10/reference/generated/networkx.generators.community.relaxed_caveman_graph.html)
         * The resulting graphs are undirected
@@ -54,7 +50,6 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
         * `cave_num_cliques`: Number of cliques
         * `cave_clique_size`: Number of nodes in each clique
         * `cave_prob`: Probability of rewiring each edge
-        * `out_dir`: The simulation's output directory
 * **[ContactNetworkGenerator_Communities](../blob/master/modules/ContactNetworkGenerator_Communities.py)**
     * Implements the ContactNetworkGenerator such that each community in the graph is generated from a user-specified existing ContactNetworkGenerator implementation, and random edges are placed between the communities with some probability
         * The edges that connect individuals across communities are undirected
@@ -76,7 +71,6 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
         * [NetworkX](https://networkx.github.io/)
     * Config Parameters:
         * `num_cn_nodes`: Desired number of nodes in the contact network
-        * `out_dir`: The simulation's output directory
 * **[ContactNetworkGenerator_ErdosRenyi](../blob/master/modules/ContactNetworkGenerator_ErdosRenyi.py)**
     * Implements the ContactNetworkGenerator using the [Erdős–Rényi (ER) model](https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93R%C3%A9nyi_model)
         * Under the ER model, each of the possible n(n-1)/2 undirected or n(n-1) directed edges is chosen with a probability *p*
@@ -87,7 +81,6 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
         * `num_cn_nodes`: Desired number of nodes in the contact network
         * `er_prob`: The ER model probability *p*
         * `d_or_u`: "d" if you want directed edges, or "u" if you want undirected edges
-        * `out_dir`: The simulation's output directory
 * **[ContactNetworkGenerator_File](../blob/master/modules/ContactNetworkGenerator_File.py)**
     * Implements the ContactNetworkGenerator module such that the contact network edge list is read from file
     * Requirements:
@@ -128,7 +121,6 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
         * `rpg_p_in`: Probability of edges within groups
         * `rpg_p_out`: Probability of edges between groups
         * `d_or_u`: "d" if you want directed edges, or "u" if you want undirected edges
-        * `out_dir`: The simulation's output directory
 * **[ContactNetworkGenerator_WattsStrogatz](../blob/master/modules/ContactNetworkGenerator_WattsStrogatz.py)**
     * Implements the ContactNetworkGenerator using the [Watts-Strogatz (WS) model](https://en.wikipedia.org/wiki/Watts_and_Strogatz_model)
         * The algorithm behind the WS model is as follows:
@@ -145,4 +137,3 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
         * `num_cn_nodes`: Desired number of nodes in the contact network (*n*)
         * `ws_k`: Each node is connected to *k* nearest neighbors in ring topology
         * `ws_prob`: The probability of rewiring each edge (*p*)
-        * `out_dir`: The simulation's output directory
