@@ -4,6 +4,7 @@
 * [Installing](#installing)
 * [Requirements](#requirements)
 * [Usage](#usage)
+* [Output Folder Structure](#output-folder-structure)
 * [Designing a Configuration File](#designing-a-configuration-file)
 * [Network Visualization](#network-visualization)
 * [General Workflow](./General-Workflow)
