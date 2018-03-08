@@ -58,7 +58,6 @@ The **NodeEvolution** module evolves the phylogenetic trees of the viruses withi
     * Requirements:
         * [DendroPy](http://www.dendropy.org/)
         * [Java](https://www.java.com/en/)
-        * [Newick Utilities](http://cegg.unige.ch/newick_utils)
     * Config Parameters:
         * `java_path `: The path to your `java` executable (or simply `"java"` if it is in your `PATH` variable)
         * `vts_model`: The desired viral population growth model to use
