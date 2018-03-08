@@ -33,7 +33,7 @@ To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Beca
     * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
     * [Dual-Birth Simulator](https://github.com/niemasd/Dual-Birth-Simulator)
     * [DWGSIM](https://github.com/nh13/DWGSIM)
-    * [GEMF](http://www.ece.k-state.edu/netse/software/index.html) (C version)
+    * [GEMF](https://github.com/niemasd/GEMF)
     * [Grinder](https://sourceforge.net/projects/biogrinder/)
     * [HMMER](http://hmmer.org/)
     * [Java](https://www.java.com/en/)
