@@ -15,8 +15,10 @@ The **NodeEvolution** module evolves the phylogenetic trees of the viruses withi
 * **[NodeEvolution_DualBirth](../blob/master/modules/NodeEvolution_DualBirth.py)**
     * Evolves viral phylogenetic trees based on the [Dual-Birth](https://github.com/niemasd/Dual-Birth-Model) model
     * Requirements:
-        * [NumPy](http://www.numpy.org/)
+        * [DendroPy](http://www.dendropy.org/)
+        * [Dual-Birth Simulator](https://github.com/niemasd/Dual-Birth-Simulator)
     * Config Parameters:
+        * `dualbirth_path`: The path to your `dualbirth` executable (or simply `"dualbirth"` if it is in your `PATH` variable)
         * `rate_A`: The Dual-Birth activation rate, *λ*<sub>a</sub>
         * `rate_B`: The Dual-Birth birth rate, *λ*<sub>b</sub>
 * **[NodeEvolution_None](../blob/master/modules/NodeEvolution_None.py)**
@@ -69,6 +71,8 @@ The **NodeEvolution** module evolves the phylogenetic trees of the viruses withi
 * **[NodeEvolution_Yule](../blob/master/modules/NodeEvolution_Yule.py)**
     * Evolves viral phylogenetic trees based on the [Yule](https://en.wikipedia.org/wiki/Yule%E2%80%93Simon_distribution) model
     * Requirements:
-        * [NumPy](http://www.numpy.org/)
+        * [DendroPy](http://www.dendropy.org/)
+        * [Dual-Birth Simulator](https://github.com/niemasd/Dual-Birth-Simulator)
     * Config Parameters:
+        * `dualbirth_path`: The path to your `dualbirth` executable (or simply `"dualbirth"` if it is in your `PATH` variable)
         * `yule_rate`: The Yule rate, *λ*
