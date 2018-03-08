@@ -13,7 +13,7 @@ The **NodeEvolution** module evolves the phylogenetic trees of the viruses withi
         * `bd_death_sd`: The standard deviation of the normally-distributed mutation added to the death rate as it is inherited by daughter nodes
             * If 0, death rate does not evolve on the tree
 * **[NodeEvolution_DualBirth](../blob/master/modules/NodeEvolution_DualBirth.py)**
-    * Evolves viral phylogenetic trees based on the [Dual-Birth](https://github.com/niemasd/Dual-Birth-Model) model
+    * Evolves viral phylogenetic trees based on the [Dual-Birth](https://doi.org/10.1093/sysbio/syx088) model
     * Requirements:
         * [DendroPy](http://www.dendropy.org/)
         * [Dual-Birth Simulator](https://github.com/niemasd/Dual-Birth-Simulator)
