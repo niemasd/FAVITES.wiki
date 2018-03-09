@@ -48,6 +48,7 @@ The **NodeEvolution** module evolves the phylogenetic trees of the viruses withi
         * Must use [TimeSample_PANGEA](../blob/master/modules/TimeSample_PANGEA.py) module
         * Must use [TransmissionNodeSample_PANGEA](../blob/master/modules/TransmissionNodeSample_PANGEA.py) module
         * Must use [TransmissionTimeSample_PANGEA](../blob/master/modules/TransmissionTimeSample_PANGEA.py) module
+        * Must use [TreeUnit_Same](../blob/master/modules/TreeUnit_Same.py) module
     * Config Parameters
         * `Rscript_path`: The path to your `Rscript` executable (or simply `"Rscript"` if it is in your `PATH` variable)
         * All `pangea_` parameters, which correspond to PANGEA.HIV.sim parameters (see entry in [FAVITES_ModuleList.json](../blob/master/modules/FAVITES_ModuleList.json) for complete list, and see PANGEA.HIV.sim help for details)
