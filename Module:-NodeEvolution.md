@@ -69,7 +69,7 @@ The **NodeEvolution** module evolves the phylogenetic trees of the viruses withi
             * It makes sense to use a value of 1 for viruses if you assume a single viral family was transmitted
         * `vts_growthRate`: The desired effective population size growth rate (used in exponential and logistic models)
         * `vts_t50`: The time point, relative to the time of infection in backwards time, at which the population is equal to half its final asymptotic value, in the logistic model
-        * `vts_max_attempts`: The maximum number of attempts to coalesce a single tree
+        * `vts_max_attempts`: The maximum number of attempts to coalesce a single tree (e.g. 100) before FAVITES kills `VirusTreeSimulator` (otherwise it can run infinitely)
 * **[NodeEvolution_Yule](../blob/master/modules/NodeEvolution_Yule.py)**
     * Evolves viral phylogenetic trees based on the [Yule](https://en.wikipedia.org/wiki/Yule%E2%80%93Simon_distribution) model
     * Requirements:
