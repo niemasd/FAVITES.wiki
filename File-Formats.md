@@ -65,6 +65,7 @@ Self-edges (i.e., same node in columns 1 and 2) denote removal of infection, eit
 
 Below is an example of this file format. Note that `<TAB>` is referring to a single tab character (i.e., `'\t'`).
 
+    None<TAB>Eric<TAB>0
     Eric<TAB>Bill<TAB>1
     Eric<TAB>Curt<TAB>2
     Eric<TAB>Curt<TAB>3
