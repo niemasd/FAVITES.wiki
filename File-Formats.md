@@ -1,33 +1,5 @@
 ## User Configuration File Format
-The user configuration file format is a JSON file with certain restrictions. Specifically, it must be in the following format:
-
-```
-{
-    "ContactNetwork":                "NetworkX",
-    "Driver":                        "Default",
-    "EndCriteria":                   "Transmissions",
-    "NodeEvolution":                 "Yule",
-    "NodeSample":                    "Perfect",
-    "PostValidation":                "Dummy",
-    "SeedSelection":                 "Random",
-    "SeedSequence":                  "Random",
-    "SequenceEvolution":             "NoMutation",
-    "Sequencing":                    "Perfect",
-    "SourceSample":                  "Random",
-    "TransmissionNodeSample":        "RandomMultiInfection",
-    "TransmissionTimeSample":        "Fixed",
-    "TreeNode":                      "Simple",
-    "contact_network_file":          "~/FAVITES/example/example_contact_network.txt",
-    "end_transmissions":             5,
-    "fixed_transmission_time_delta": 1,
-    "num_seeds":                     1,
-    "out_dir":                       "~/Desktop/FAVITES_output",
-    "rate":                          1,
-    "seed_sequence_length":          100
-}
-```
-
-You must specify an implementation for every module, and for any modules that have additional parameters, you must specify their respective parameters. The list of module implementations and their respective parameters can be found in [modules/FAVITES_ModuleList.json](../blob/master/modules/FAVITES_ModuleList.json). If you are missing anything in your configuration file, FAVITES will notify you what exactly is missing.
+Please refer to the [Configuration Files](./Configuration-Files) page for information about the format of FAVITES configuration files.
 
 ## Contact Network File Format
 For robustness to future development, we designed a file format similar to an edge list that must be used for the input Contact Network. The first portion of the file is a list of nodes, and the second portion is a list of edges.
