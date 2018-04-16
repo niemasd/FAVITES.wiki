@@ -1,5 +1,15 @@
-## Description
-The configuration file is what dictates the parameters of a given simulation experiment.
+## Designing a Configuration File
+The configuration file is a JSON file that parameterizes an entire FAVITES simulation run. Within the configuration file, the user must specify all module implementation and parameter choices, which can become somewhat tedious due to the complexity of the framework. To assist users, we have created the [Config Designer](../blob/master/config_designer.py), a cross-platform Python 3 GUI that simplifies the configuration file creation process. The script is standalone and pulls its information directly from the GitHub repository, meaning it can be downloaded and used locally without needing to be updated. To set it up, simply download it (ideally somewhere in your `PATH`) and make it executable (via `chmod`):
+
+```bash
+DIR='/usr/local/bin' # installation directory
+curl https://raw.githubusercontent.com/niemasd/FAVITES/master/config_designer.py > $DIR/config_designer.py
+chmod a+x $DIR/config_designer.py
+```
+
+Alternatively, you can simply download the script anywhere and run it via Python 3: `python3 config_designer.py`
+
+Note that some module implementations depend on others, meaning not all combinations of module implementation choices are valid, and also note that some parameter choices are invalid (e.g. probabilities should be between 0 and 1, etc.), but the Config Designer does not check your choices for validity: it *only* checks that you have selected an implementation for all modules. However, there are many validity checks within FAVITES itself, so you will be able to receive descriptive error messages when you try running FAVITES on the configuration file you designed.
 
 ## Configuration File Format
 The configuration file is a JSON file containing all module implementation and parameter choices. Specifically, for each FAVITES module, the configuration file must have a key (the module's name) whose value is the corresponding module implementation choice, and for each parameter required by any chosen module implementation, the configuration file must have a key (the parameter's name) whose value is the corresponding parameter choice. Below is an example:
@@ -35,7 +45,7 @@ The configuration file is a JSON file containing all module implementation and p
     "num_seeds": 1,
     "out_dir": "FAVITES_output",
     "seed_sequence_length": 20,
-    "tree_rate_mean": "-6.119-0.3**2/2",
+    "tree_rate_mean": -6.164,
     "tree_rate_stdev": 0.3,
     "vts_growthRate": 2.851904,
     "vts_max_attempts": 10,
@@ -46,11 +56,3 @@ The configuration file is a JSON file containing all module implementation and p
 ```
 
 You must specify an implementation for every module, and for any modules that have additional parameters, you must specify their respective parameters. The list of module implementations and their respective parameters can be found in [modules/FAVITES_ModuleList.json](../blob/master/modules/FAVITES_ModuleList.json). If you are missing anything in your configuration file, FAVITES will notify you what exactly is missing.
-
-## Designing a Configuration File
-As mentioned in the [File Formats](./File-Formats#user-configuration-file-format) section of the Wiki, the configuration file is a JSON file in which keys are module or module parameter names, and values are the desired value for the given module or module parameter. Because there are so many options, it might be difficult to design the entire configuration file at once. Instead, I recommend the following process:
-
-1. Start with an empty JSON file (i.e., a file only containing `{}`)
-2. Try running FAVITES, and it will complain about a specific missing key (either a module or a module parameter)
-3. Look at the [Modules](./Modules) page, determine the appropriate choice for the missing key based on your experiment design, and update the configuration file to include your choice for the specified missing key
-4. Repeat steps 2 and 3 until FAVITES no longer complains (all keys are specified)
