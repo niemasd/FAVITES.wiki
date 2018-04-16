@@ -3,7 +3,7 @@
 * **[Installation](./Installation)**
 * **[Usage](./Usage)**
 * **[Output Folder Structure](./Output-Folder-Structure)**
-* **[Designing a Config File](#designing-a-configuration-file)**
+* **[Designing a Configuration File](./Designing-a-Configuration-File)**
 * **[Network Visualization](./#network-visualization)**
 * **[General Workflow](./General-Workflow)**
 * **[File Formats](./File-Formats)**
