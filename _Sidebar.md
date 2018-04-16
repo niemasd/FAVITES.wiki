@@ -1,7 +1,6 @@
 # Contents
 * **[Home](./)**
-* **[Installing](./#installing)**
-* **[Requirements](./#requirements)**
+* **[Installation](./#Installation)**
 * **[Usage](./#usage)**
 * **[Output Folder Structure](#output-folder-structure)**
 * **[Designing a Config File](#designing-a-configuration-file)**
