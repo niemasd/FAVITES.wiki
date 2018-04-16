@@ -15,7 +15,7 @@
 Because of the large number of dependencies, our strong recommendation for installation/usage simplicity is to run FAVITES via the Docker image. For your convenience, we have created a script, [run_favites_docker.py](../blob/master/run_favites_docker.py), which handles all Docker-related issues for you (e.g. mounting files, pulling the proper image, etc.) and is cross-platform compatible (although Windows usage has not been thoroughly tested). Thus, our recommended installation procedure is as follows:
 
 1. Install [Docker](https://www.docker.com/community-edition) and [Python 3](https://www.python.org/downloads/) on your machine
-2. Download [run_favites_docker.py](../blob/master/run_favites_docker.py) (ideally somewhere in your `PATH`) and make it executable (via `chmod`)
+2. Download [run_favites_docker.py](../blob/master/run_favites_docker.py) (ideally somewhere in your `PATH`) and make it executable (via `chmod`):
     ```bash
     DIR='/usr/local/bin' # installation directory
     curl https://raw.githubusercontent.com/niemasd/FAVITES/master/run_favites_docker.py > $DIR/run_favites_docker.py
