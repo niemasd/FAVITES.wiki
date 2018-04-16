@@ -32,4 +32,4 @@ optional arguments:
   -v, --verbose         Print verbose messages to stderr (default: False)
 ```
 
-Note that, to use FAVITES, you must have a configuration file (`CONFIG` in the usage message) in the format we require. We have included an example configuration file as well as examples of other FAVITES files in the [example](../blob/master/example) folder. Refer to the [File Formats](./File-Formats#user-configuration-file-format) section of the Wiki for more information.
+Note that, to run FAVITES, you must have a configuration file (`CONFIG` in the usage message) in the format we require. We have included an example configuration file as well as examples of other FAVITES files in the [example](../blob/master/example) folder. Refer to the [File Formats](./File-Formats#user-configuration-file-format) section of the Wiki for more information.
