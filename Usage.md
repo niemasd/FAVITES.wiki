@@ -1,24 +1,35 @@
-If you installed FAVITES [using the Docker image](./Installation#using-the-favites-docker-image-recommended) (recommended), TODO ADD INFO
-
-If you cloned the repository and set up the dependencies yourself, you can use [run_favites.py](../blob/master/run_favites.py):
+If you installed FAVITES [using the Docker image](./Installation#using-the-favites-docker-image-recommended) (recommended), you can run FAVITES as follows:
 
 ```
-run_favites.py [-h] -c CONFIG [-v]
-  -h, --help                   show help message and exit
-  -c CONFIG, --config CONFIG   Configuration file
-  -v, --verbose                Print verbose messages to stderr (default: False)
-```
+usage: run_favites_docker.py [-h] -c CONFIG [-o OUT_DIR] [-v] [-u [UPDATE [UPDATE ...]]]
 
-For the Docker image, if you have already downloaded the [script](https://raw.githubusercontent.com/niemasd/FAVITES/master/run_favites_docker.py) to somewhere in your `PATH`, simply run as follows:
-
-```
-run_favites_docker.py [-h] -c CONFIG [-v] [-u [VERSION]]
-  -h, --help                        show help message and exit
-  -c CONFIG, --config CONFIG        Configuration file
-  -v, --verbose                     Print verbose messages to stderr (default: False)
-  -u [VERSION], --update [VERSION]  Update Docker image (-u to pull latest, -u VERSION to pull VERSION)
+optional arguments:
+  -h, --help            show this help message and exit
+  -c CONFIG, --config CONFIG
+                        Configuration file (default: None)
+  -o OUT_DIR, --out_dir OUT_DIR
+                        Output directory (default: None)
+  -v, --verbose         Print verbose messages to stderr (default: False)
+  -u [UPDATE [UPDATE ...]], --update [UPDATE [UPDATE ...]]
+                        Update Docker image (-u to pull newest version, -u <VERSION> to pull <VERSION>) (default: None)
 ```
 
 Running `run_favites_docker.py` with the `-u` flag will pull the latest Docker image before running, and running it with `-u VERSION` (e.g. `-u 1.0.0`) will pull the Docker image for FAVITES version `VERSION` specifically. The Docker version should be run without `sudo`.
+
+If you cloned the repository and installed the dependencies yourself, you can run FAVITES as follows:
+
+```
+usage: run_favites.py [-h] -c CONFIG [-o OUT_DIR] [-s RANDOM_NUMBER_SEED] [-v]
+
+FAVITES: FrAmework for VIral Transmission and Evolution Simulation
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -c CONFIG, --config CONFIG
+                        Configuration file (default: None)
+  -o OUT_DIR, --out_dir OUT_DIR
+                        Output directory (default: None)
+  -v, --verbose         Print verbose messages to stderr (default: False)
+```
 
 Note that, to use FAVITES, you must have a configuration file (`CONFIG` in the usage message) in the format we require. We have included an example configuration file as well as examples of other FAVITES files in the [example](../blob/master/example) folder. Refer to the [File Formats](./File-Formats#user-configuration-file-format) section of the Wiki for more information.
