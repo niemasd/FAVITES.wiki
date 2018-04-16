@@ -2,7 +2,7 @@
 * **[Home](./)**
 * **[Installation](./Installation)**
 * **[Usage](./Usage)**
-* **[Output Folder Structure](#output-folder-structure)**
+* **[Output Folder Structure](./Output-Folder-Structure)**
 * **[Designing a Config File](#designing-a-configuration-file)**
 * **[Network Visualization](./#network-visualization)**
 * **[General Workflow](./General-Workflow)**
