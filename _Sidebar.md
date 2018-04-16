@@ -3,7 +3,7 @@
 * **[Installation](./Installation)**
 * **[Usage](./Usage)**
 * **[Output Folder Structure](./Output-Folder-Structure)**
-* **[Designing a Config File](./Designing-a-Configuration-File)**
+* **[Configuration Files](./Configuration-Files)**
 * **[Post-Validation](./Post-Validation)**
 * **[Helper Scripts](./Helper-Scripts)**
 * **[General Workflow](./General-Workflow)**
