@@ -51,6 +51,3 @@ import FAVITES_GlobalContext as GC
 ```
 
 Basically, instead of having variables be passed around as function arguments, we created this "Global Context" that is accessible by all module implementations. If your module implementation requires global variables, we recommend storing them here instead of as static variables of the class.
-
-## Summary
-`TODO`
