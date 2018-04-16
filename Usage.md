@@ -1,3 +1,5 @@
+If you installed FAVITES [using the Docker image](./Installation#using-the-favites-docker-image-recommended) (recommended), TODO ADD INFO
+
 If you cloned the repository and set up the dependencies yourself, you can use [run_favites.py](../blob/master/run_favites.py):
 
 ```
