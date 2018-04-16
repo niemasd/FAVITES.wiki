@@ -2,31 +2,46 @@
 The configuration file is what dictates the parameters of a given simulation experiment.
 
 ## Configuration File Format
-The user configuration file format is a JSON file with certain restrictions. Specifically, it must be in the following format:
+The configuration file is a JSON file containing all module implementation and parameter choices. Specifically, for each FAVITES module, the configuration file must have a key (the module's name) whose value is the corresponding module implementation choice, and for each parameter required by any chosen module implementation, the configuration file must have a key (the parameter's name) whose value is the corresponding parameter choice. Below is an example:
 
-```
+```bash
 {
-    "ContactNetwork":                "NetworkX",
-    "Driver":                        "Default",
-    "EndCriteria":                   "Transmissions",
-    "NodeEvolution":                 "Yule",
-    "NodeSample":                    "Perfect",
-    "PostValidation":                "Dummy",
-    "SeedSelection":                 "Random",
-    "SeedSequence":                  "Random",
-    "SequenceEvolution":             "NoMutation",
-    "Sequencing":                    "Perfect",
-    "SourceSample":                  "Random",
-    "TransmissionNodeSample":        "RandomMultiInfection",
-    "TransmissionTimeSample":        "Fixed",
-    "TreeNode":                      "Simple",
-    "contact_network_file":          "~/FAVITES/example/example_contact_network.txt",
-    "end_transmissions":             5,
-    "fixed_transmission_time_delta": 1,
-    "num_seeds":                     1,
-    "out_dir":                       "~/Desktop/FAVITES_output",
-    "rate":                          1,
-    "seed_sequence_length":          100
+    # Module Implementations
+    "Driver": "Default",
+    "Logging": "STDOUT",
+    "TreeNode": "Simple",
+    "ContactNetwork": "NetworkX",
+    "ContactNetworkGenerator": "Complete",
+    "SeedSelection": "Random",
+    "SeedSequence": "Random",
+    "EndCriteria": "Transmissions",
+    "TransmissionTimeSample": "Fixed",
+    "TransmissionNodeSample": "RandomSingleInfection",
+    "NodeEvolution": "VirusTreeSimulator",
+    "SequenceEvolution": "NoMutation",
+    "SourceSample": "Random",
+    "NumTimeSample": "Once",
+    "TimeSample": "End",
+    "NumBranchSample": "Single",
+    "TreeUnit": "LogNormal",
+    "NodeAvailability": "Perfect",
+    "Sequencing": "Perfect",
+
+    # Parameter Choices
+    "end_transmissions": 5,
+    "fixed_transmission_time_delta": 0.5,
+    "java_path": "java",
+    "num_cn_nodes": 100,
+    "num_seeds": 1,
+    "out_dir": "FAVITES_output",
+    "seed_sequence_length": 20,
+    "tree_rate_mean": "-6.119-0.3**2/2",
+    "tree_rate_stdev": 0.3,
+    "vts_growthRate": 2.851904,
+    "vts_max_attempts": 10,
+    "vts_model": "logistic",
+    "vts_n0": 1,
+    "vts_t50": -2
 }
 ```
 
