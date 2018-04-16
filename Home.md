@@ -6,6 +6,7 @@
 * [Output Folder Structure](./Output-Folder-Structure)
 * [Designing a Configuration File](./Designing-a-Configuration-File)
 * [Post-Validation](./Post-Validation)
+* [Helper Scripts](./Helper-Scripts)
 * [Network Visualization](#network-visualization)
 * [General Workflow](./General-Workflow)
 * [File Formats](./File-Formats)
