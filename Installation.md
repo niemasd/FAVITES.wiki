@@ -32,3 +32,5 @@ If you do not wish to or are unable to use the Docker version of FAVITES (e.g. D
     * [SciPy](https://www.scipy.org/): ```pip3 install scipy```
 * **R Modules:**
     * [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
+
+The [Dockerfile](../blob/master/Dockerfile) we use to generate the FAVITES Docker images may prove to be a useful reference in setting up the dependencies, as it is essentially a series of Debian/Ubuntu commands, annotated by dependency.
