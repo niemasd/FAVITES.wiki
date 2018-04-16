@@ -1,8 +1,7 @@
 **FAVITES** (FrAmework for VIral Transmission and Evolution Simulation) is a robust modular framework for the simultaneous simulation of a transmission network and viral evolution, as well as simulation of sampling imperfections of the transmission network and of the sequencing process. The framework is robust in that the simulation process has been broken down into a series of interactions between abstract module classes, and the user can simply plug in each desired module implementation (or implement one from scratch) to customize any stage of the simulation process.
 
 ## Contents
-* [Installing](#installing)
-* [Requirements](#requirements)
+* [Installation](#installation)
 * [Usage](#usage)
 * [Output Folder Structure](#output-folder-structure)
 * [Designing a Configuration File](#designing-a-configuration-file)
@@ -12,22 +11,19 @@
 * [Modules](./Modules)
 * [Development Guide](./Development-Guide)
 
-## Installing
-Assuming you have already set up all of the required dependencies, simply clone the [FAVITES repository](../../FAVITES.git) to the desired location on your machine.
+## Installation
+Because of the numerous FAVITES dependencies, our strong recommendation for installation/usage simplicity is to run FAVITES via the Docker image. For your convenience, we have created a script, [run_favites_docker.py](../blob/master/run_favites_docker.py), which handles all Docker-related issues for you (e.g. mounting files, pulling the proper image, etc.) and is cross-platform compatible (although Windows usage has not been thoroughly tested). Thus, our recommended installation procedure is as follows:
 
-```bash
-git clone https://github.com/niemasd/FAVITES.git
-```
+1. Install [Docker](https://www.docker.com/community-edition) and [Python 3](https://www.python.org/downloads/) on your machine
+2. Download [run_favites_docker.py](../blob/master/run_favites_docker.py) (ideally somewhere in your `PATH`) and make it executable (via `chmod`)
+    ```bash
+    DIR='/usr/local/bin' # installation directory
+    curl https://raw.githubusercontent.com/niemasd/FAVITES/master/run_favites_docker.py > $DIR/run_favites_docker.py
+    chmod a+x $DIR/run_favites_docker.py
+    ```
+    * Alternatively, you can simply download the script anywhere and run it via Python 3: `python3 run_favites_docker.py`
 
-For your convenience, we have also packaged FAVITES and all of its dependencies into a [Docker image](https://hub.docker.com/r/niemasd/favites/), which will automatically rebuild as updates are pushed to the [FAVITES repository](../../FAVITES.git). Further, we created a standalone [script](https://raw.githubusercontent.com/niemasd/FAVITES/master/run_favites_docker.py) that runs the Docker image without any user configuration needed aside from actually setting up Docker itself. Simply download it anywhere (ideally in your `PATH`):
-
-```bash
-curl https://raw.githubusercontent.com/niemasd/FAVITES/master/run_favites_docker.py > /usr/local/bin/run_favites_docker.py
-chmod a+x /usr/local/bin/run_favites_docker.py
-```
-
-## Requirements
-To run FAVITES, you must use [Python 3](https://www.python.org/downloads/). Because of the many dependencies, we recommend that you use our Docker image (via [run_favites_docker.py](https://raw.githubusercontent.com/niemasd/FAVITES/master/run_favites_docker.py)), but if you are unable to use Docker, you will need to install each selected module's own dependencies before usage (see corresponding module pages for more information). If you are missing some dependencies, FAVITES can still run if you do not choose modules with missing dependencies. To guarantee that your setup works with *all* module implementations, here is a comprehensive list of dependencies across all current module implementations:
+If you do not wish to or are unable to use the Docker version of FAVITES (e.g. Docker is disallowed on your compute cluster), you can install FAVITES by cloning it anywhere. However, note that you will need to set up the (many) FAVITES dependencies on your own, which can be tedious. Note that you only need to set up the dependencies required by the module implementations you intend to use. Assuming you have already set up all of the required dependencies, simply clone the [FAVITES repository](../../FAVITES.git) to the desired location on your machine. Below is a comprehensive list of dependencies across all module implementations:
 
 * **Software:**
     * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
