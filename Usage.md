@@ -16,7 +16,7 @@ optional arguments:
 
 Running `run_favites_docker.py` with the `-u` flag will pull the latest Docker image before running, and running it with `-u VERSION` (e.g. `-u 1.0.0`) will pull the Docker image for FAVITES version `VERSION` specifically. The Docker version should be run without `sudo`.
 
-If you cloned the repository and installed the dependencies yourself, you can run FAVITES as follows:
+If you cloned the repository and installed the dependencies manually (i.e., you're not using the Docker image), you can run FAVITES as follows:
 
 ```
 usage: run_favites.py [-h] -c CONFIG [-o OUT_DIR] [-s RANDOM_NUMBER_SEED] [-v]
