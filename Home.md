@@ -3,8 +3,8 @@
 ## Contents
 * [Installation](./Installation)
 * [Usage](./Usage)
+* [Configuration Files](./Configuration-Files)
 * [Output Folder Structure](./Output-Folder-Structure)
-* [Designing a Configuration File](./Designing-a-Configuration-File)
 * [Post-Validation](./Post-Validation)
 * [Helper Scripts](./Helper-Scripts)
 * [General Workflow](./General-Workflow)
