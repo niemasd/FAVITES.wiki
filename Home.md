@@ -5,14 +5,12 @@
 * [Usage](./Usage)
 * [Output Folder Structure](./Output-Folder-Structure)
 * [Designing a Configuration File](./Designing-a-Configuration-File)
+* [Post-Validation](./Post-Validation)
 * [Network Visualization](#network-visualization)
 * [General Workflow](./General-Workflow)
 * [File Formats](./File-Formats)
 * [Modules](./Modules)
 * [Development Guide](./Development-Guide)
-
-## Helper Scripts and Post-Validation
-In addition to the main FAVITES workflow, we have included numerous tools that may be helpful for running FAVITES and interpreting the results. We have a series of [Helper Scripts](../blob/master/helper_scripts) that perform various basic miscellaneous tasks (e.g. converting between filetypes, computing interpretable statistics on files, etc.) as well as a series of [Post-Validation](../blob/master/post_validation) tools that allow you to gauge how realistic your simulated output looks (e.g. comparing simulated phylogenetic trees against a realistic tree, comparing simulated sequence data against real sequences, etc.).
 
 ## Network Visualization
 FAVITES outputs the transmission network in two formats: the [FAVITES format](./File-Formats#transmission-network-file-format) and the [GEXF format](https://gephi.org/gexf/format/). To visualize the transmission network, we recommend opening the GEXF transmission network in [Gephi](https://gephi.org/), a popular cross-platform open-source tool. The GEXF transmission network FAVITES outputs is a [dynamic network](https://github.com/gephi/gephi/wiki/Import-Dynamic-Data), meaning you can use Gephi to visualize the growth of the transmission network over time.
