@@ -1,0 +1,33 @@
+## Installation
+Because of the large number of dependencies, our strong recommendation for installation/usage simplicity is to run FAVITES via the Docker image. For your convenience, we have created a script, [run_favites_docker.py](../blob/master/run_favites_docker.py), which handles all Docker-related issues for you (e.g. mounting files, pulling the proper image, etc.) and is cross-platform compatible (although Windows usage has not been thoroughly tested). Thus, our recommended installation procedure is as follows:
+
+1. Install [Docker](https://www.docker.com/community-edition) and [Python 3](https://www.python.org/downloads/) on your machine
+2. Download [run_favites_docker.py](../blob/master/run_favites_docker.py) (ideally somewhere in your `PATH`) and make it executable (via `chmod`):
+    ```bash
+    DIR='/usr/local/bin' # installation directory
+    curl https://raw.githubusercontent.com/niemasd/FAVITES/master/run_favites_docker.py > $DIR/run_favites_docker.py
+    chmod a+x $DIR/run_favites_docker.py
+    ```
+    * Alternatively, you can simply download the script anywhere and run it via Python 3: `python3 run_favites_docker.py`
+
+If you do not wish to or are unable to use the Docker version of FAVITES (e.g. Docker is disallowed on your compute cluster), you can install FAVITES by cloning it anywhere. However, note that you will need to set up the (many) FAVITES dependencies on your own, which can be tedious. Note that you only need to set up the dependencies required by the module implementations you intend to use. Assuming you have already set up all of the required dependencies, simply clone the [FAVITES repository](../../FAVITES.git) to the desired location on your machine. Below is a comprehensive list of dependencies across all module implementations:
+
+* **Software:**
+    * [ART](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/)
+    * [Dual-Birth Simulator](https://github.com/niemasd/Dual-Birth-Simulator)
+    * [DWGSIM](https://github.com/nh13/DWGSIM)
+    * [GEMF](https://github.com/niemasd/GEMF)
+    * [Grinder](https://sourceforge.net/projects/biogrinder/)
+    * [HMMER](http://hmmer.org/)
+    * [Java](https://www.java.com/en/)
+    * [Newick Utilities](http://cegg.unige.ch/newick_utils)
+    * [R](https://www.r-project.org/)
+    * [Seq-Gen](https://github.com/rambaut/Seq-Gen)
+* **Python 3 Modules:**
+    * [DendroPy](http://www.dendropy.org/): ```pip3 install dendropy```
+    * [NetworkX](https://networkx.github.io/): ```pip3 install networkx```
+    * [NumPy](http://www.numpy.org/): ```pip3 install numpy```
+    * [Pyvolve](http://sjspielman.org/pyvolve/): ```pip3 install pyvolve```
+    * [SciPy](https://www.scipy.org/): ```pip3 install scipy```
+* **R Modules:**
+    * [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
