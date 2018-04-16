@@ -2,8 +2,8 @@
 * **[Home](./)**
 * **[Installation](./Installation)**
 * **[Usage](./Usage)**
-* **[Output Folder Structure](./Output-Folder-Structure)**
 * **[Configuration Files](./Configuration-Files)**
+* **[Output Folder Structure](./Output-Folder-Structure)**
 * **[Post-Validation](./Post-Validation)**
 * **[Helper Scripts](./Helper-Scripts)**
 * **[General Workflow](./General-Workflow)**
