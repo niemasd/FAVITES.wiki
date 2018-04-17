@@ -1,1 +1,1 @@
-TODO: POST VALIDATION STUFF HERE
+The utility of simulation significantly depends on how well the underlying computational models capture reality. Thus, an important feature of any simulation tool is the ability to assess the realism of the simulated results. To assist users in validating the realism of their model and parameter choices, we have created a series of "post-validation" tools with which users can compare FAVITES output against real data.
