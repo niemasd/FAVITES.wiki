@@ -10,4 +10,5 @@
 * [Helper Scripts](./Helper-Scripts)
 * [General Workflow](./General-Workflow)
 * [File Formats](./File-Formats)
+* [Common Issues](./Common-Issues)
 * [Development Guide](./Development-Guide)
