@@ -35,3 +35,5 @@ optional arguments:
 ```
 
 Note that, to run FAVITES, you must have a configuration file (`CONFIG` in the usage message) in the format we require. We have included an example configuration file as well as examples of other FAVITES files in the [example](../blob/master/example) folder. Refer to the [File Formats](./File-Formats#user-configuration-file-format) section of the Wiki for more information.
+
+Also, for some reason, you must execute the `run_favites.py` script (and not run it as an argument to the `python3` executable). In other words, `PATH_TO_FAVITES/run_favites.py` should work, but `python3 PATH_TO_FAVITES/run_favites.py` will likely not.
