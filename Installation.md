@@ -8,7 +8,21 @@ Because of the large number of dependencies, our strong recommendation for insta
     curl https://raw.githubusercontent.com/niemasd/FAVITES/master/run_favites_docker.py > $DIR/run_favites_docker.py
     chmod a+x $DIR/run_favites_docker.py
     ```
-    * Alternatively, you can simply download the script anywhere and run it via Python 3: `python3 run_favites_docker.py`
+
+## Using Singularity (for HPC)
+For security reasons, many high performance computing resources (e.g. TSCC, SDSC, Comet, etc.) disallow Docker usage. Instead, many of these platforms support Singularity, which is very similar to Docker. Thus, if you are using a compute resource that supports Singularity, you can use the [run_favites_singularity.py](../blob/master/run_favites_singularity.py) script, which handles all Singularity-related issues for you (e.g. mounting files, pulling the proper image, etc.). Thus, if you cannot use Docker and want to instead use Singularity instead, the recommended installation procedure is as follows:
+
+1. Download [run_favites_singularity.py](../blob/master/run_favites_singularity.py) (ideally somewhere in your `PATH`) and make it executable (via `chmod`):
+    ```bash
+    DIR='/usr/local/bin' # installation directory
+    curl https://raw.githubusercontent.com/niemasd/FAVITES/master/run_favites_docker.py > $DIR/run_favites_docker.py
+    chmod a+x $DIR/run_favites_docker.py
+    ```
+2. Load Singularity and Python 3 on your compute cluster (if applicable). This must be done each time you log in (or you can add it to your `.bashrc` for convenience). For example, on TSCC and Comet:
+    ```bash
+    module load singularity # load Singularity
+    module load python      # load Python (and Python 3)
+    ```
 
 ## Manually Installing FAVITES and Dependencies (Advanced)
 If you do not wish to or are unable to use the Docker version of FAVITES (e.g. Docker is disallowed on your compute cluster), you can install FAVITES by cloning it anywhere. However, note that you will need to set up the (many) FAVITES dependencies on your own, which can be tedious. Note that you only need to set up the dependencies required by the module implementations you intend to use. Assuming you have already set up all of the required dependencies, simply clone the [FAVITES repository](../../FAVITES.git) to the desired location on your machine. Below is a comprehensive list of dependencies across all module implementations:
