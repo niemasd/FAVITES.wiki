@@ -9,7 +9,7 @@ Because of the large number of dependencies, our strong recommendation for insta
     chmod a+x $DIR/run_favites_docker.py
     ```
 
-## Using Singularity (for HPC)
+## Using Singularity (Recommended for HPC)
 For security reasons, many high performance computing resources (e.g. TSCC, SDSC, Comet, etc.) disallow Docker usage. Instead, many of these platforms support Singularity, which is very similar to Docker. Thus, if you are using a compute resource that supports Singularity, you can use the [run_favites_singularity.py](../blob/master/run_favites_singularity.py) script, which handles all Singularity-related issues for you (e.g. mounting files, pulling the proper image, etc.). Thus, if you cannot use Docker and want to instead use Singularity instead, the recommended installation procedure is as follows:
 
 1. Download [run_favites_singularity.py](../blob/master/run_favites_singularity.py) (ideally somewhere in your `PATH`) and make it executable (via `chmod`):
