@@ -18,7 +18,7 @@ optional arguments:
 Running `run_favites_docker.py` with the `-u` flag will pull the latest Docker image before running, and running it with `-u VERSION` (e.g. `-u 1.0.0`) will pull the Docker image for FAVITES version `VERSION` specifically. The Docker version should be run without `sudo`.
 
 ## Running via Singularity
-If you installed FAVITES [using Singularity](./Installation#using-singularity-recommended-for-hpc) (recommended), you can run FAVITES using `run_favites_singulariy.py`. **Note that you must specify a version number, and note that `run_favites_singularity.py` is only compatible with FAVITES version 1.1.7 onward.**
+If you installed FAVITES [using Singularity](./Installation#using-singularity-recommended-for-hpc) (recommended), you can run FAVITES using `run_favites_singulariy.py`. **Note that you must specify a version number using `-u`, and note that `run_favites_singularity.py` is only compatible with FAVITES version 1.1.7 onward.**
 
 ```
 usage: run_favites_singularity.py [-h] -c CONFIG [-o OUT_DIR] [-v] -u [VERSION]
