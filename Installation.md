@@ -24,6 +24,8 @@ For security reasons, many high performance computing resources (e.g. TSCC, SDSC
     module load python      # load Python (and Python 3)
     ```
 
+Note that, when you first run a specific version of FAVITES, Singularity must build the Singularity image on your machine, which may take a few minutes! However, subsequent executions of the same version of FAVITES will be fast.
+
 ## Manually Installing FAVITES and Dependencies (Advanced)
 If you do not wish to or are unable to use the Docker version of FAVITES (e.g. Docker is disallowed on your compute cluster), you can install FAVITES by cloning it anywhere. However, note that you will need to set up the (many) FAVITES dependencies on your own, which can be tedious. Note that you only need to set up the dependencies required by the module implementations you intend to use. Assuming you have already set up all of the required dependencies, simply clone the [FAVITES repository](../../FAVITES.git) to the desired location on your machine. Below is a comprehensive list of dependencies across all module implementations:
 
