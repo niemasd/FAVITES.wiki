@@ -20,21 +20,21 @@ The **SeedSequence** module generates initial infection sequence(s) and infectio
         * `community_seed_populations`: The desired (constant) population size for each community's coalescent process (a list of positive integers)
             * See the [msms manual](http://www.mabs.at/ewing/msms/Manual.pdf) for more information
         * `community_seed_migration_rates`: The desired migration rates across communities, represented as a 2-dimensional dictionary where keys are integers representing the communities (0-based), e.g.:
-        ```python
-        {
-            0: {
-                   1: 0.25, # migration rate from 0 to 1
-                   2: 0.5,  # migration rate from 0 to 2
+            ```python
+            {
+                0: {
+                       1: 0.25, # migration rate from 0 to 1
+                       2: 0.5,  # migration rate from 0 to 2
+                       ...
+                   },
+                1: {
+                       0: 0.1, # migration rate from 1 to 0
+                       2: 0.6, # migration rate from 1 to 2
+                       ...
+                   },
                    ...
-               },
-            1: {
-                   0: 0.1, # migration rate from 1 to 0
-                   2: 0.6, # migration rate from 1 to 2
-                   ...
-               },
-               ...
-        }
-        ```
+            }
+            ```
             * See the [msms manual](http://www.mabs.at/ewing/msms/Manual.pdf) for more information
         * `seqgen_a_to_c`: The desired transition rate from A to C (and C to A)
         * `seqgen_a_to_g`: The desired transition rate from A to G (and G to A)
