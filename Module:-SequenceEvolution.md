@@ -91,6 +91,7 @@ The **SequenceEvolution** module evolves the sequences of the viruses within a s
             * Cannot specify non-default for both `nuc_kappa` and `nuc_mutation_rates_dictionary`parameters
 * **[SequenceEvolution_PANGEA](../blob/master/modules/SequenceEvolution_PANGEA.py)**
     * Wrapper for [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
+    * This is not supported in the Docker/Singularity images from FAVITES 1.1.11 onward
     * Requirements:
         * [R](https://www.r-project.org/)
         * [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
