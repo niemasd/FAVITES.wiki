@@ -37,6 +37,7 @@ If you do not wish to or are unable to use the Docker version of FAVITES (e.g. D
     * [Grinder](https://sourceforge.net/projects/biogrinder/)
     * [HMMER](http://hmmer.org/)
     * [Java](https://www.java.com/en/)
+    * [msms](http://www.mabs.at/ewing/msms/index.shtml)
     * [Newick Utilities](http://cegg.unige.ch/newick_utils)
     * [R](https://www.r-project.org/)
     * [Seq-Gen](https://github.com/rambaut/Seq-Gen)
