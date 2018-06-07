@@ -1,6 +1,53 @@
 The **SeedSequence** module generates initial infection sequence(s) and infection time(s) for a given seed node. See the [source code](../blob/master/modules/SeedSequence.py) to see what is defined by the abstract class.
 
 ## List of Implementations
+* **[SeedSequence_CommunityVirusMigrationCoalescentGTRGamma](../blob/master/modules/SeedSequence_CommunityVirusMigrationCoalescentGTRGamma.py)**
+    * A migration coalescent tree is simulated where leaves are seed individuals labeled by their community, coalescence can only occur between individuals of the same community, and migration occurs across the communities at a user-specified rate
+        * The result is a single phylogenetic history for the seed sequences, but such that there is preference for coalescence between seeds in the same community (but coalescence across communities is not disallowed)
+    * Then, a single root sequence is randomly generated from a profile HMM prebuilt for a user-specified virus using the `hmmemit` tool in the [HMMER](http://hmmer.org/) toolkit and is evolved down the tree under a GTR Gamma model to generate a seed sequence for each seed node 
+    * Requirements:
+        * [DendroPy](http://www.dendropy.org/)
+        * [HMMER](http://hmmer.org/)
+        * [msms](http://www.mabs.at/ewing/msms/index.shtml)
+        * [Seq-Gen](https://github.com/rambaut/Seq-Gen)
+        * Must use a [ContactNetworkGenerator](./Module:-ContactNetworkGenerator) module that creates communities
+    * Config Parameters:
+        * `hmmemit_path`: The path to your `hmmemit` executable (or simply `"hmmemit"` if it is in your `PATH` variable)
+        * `msms_path`: The path to your `msms` executable (or simply `"msms"` if it is in your `PATH` variable)
+        * `seqgen_path`: The path to your `seq-gen` executable (or simply `"seq-gen"` if it is in your `PATH` variable)
+        * `viral_sequence_type`: The desired type of viral sequence to generate
+            * See the `URL` variable at the beginning of the [SeedSequence_Virus source code](../blob/master/modules/SeedSequence_Virus.py) for valid options
+        * `community_seed_populations`: The desired (constant) population size for each community's coalescent process (a list of positive integers)
+            * See the [msms manual](http://www.mabs.at/ewing/msms/Manual.pdf) for more information
+        * `community_seed_migration_rates`: The desired migration rates across communities, represented as a 2-dimensional dictionary where keys are integers representing the communities (0-based), e.g.:
+        ```python
+        {
+            0: {
+                   1: 0.25, # migration rate from 0 to 1
+                   2: 0.5,  # migration rate from 0 to 2
+                   ...
+               },
+            1: {
+                   0: 0.1, # migration rate from 1 to 0
+                   2: 0.6, # migration rate from 1 to 2
+                   ...
+               },
+               ...
+        }
+        ```
+            * See the [msms manual](http://www.mabs.at/ewing/msms/Manual.pdf) for more information
+        * `seqgen_a_to_c`: The desired transition rate from A to C (and C to A)
+        * `seqgen_a_to_g`: The desired transition rate from A to G (and G to A)
+        * `seqgen_a_to_t`: The desired transition rate from A to T (and T to A)
+        * `seqgen_c_to_g`: The desired transition rate from C to G (and G to C)
+        * `seqgen_c_to_t`: The desired transition rate from C to T (and T to C)
+        * `seqgen_g_to_t`: The desired transition rate from G to T (and T to G)
+        * `seqgen_freq_a`: The desired frequency of A
+        * `seqgen_freq_c`: The desired frequency of C
+        * `seqgen_freq_g`: The desired frequency of G
+        * `seqgen_freq_t`: The desired frequency of T
+        * `seqgen_gamma_shape`: The desired shape parameter of the Gamma distribution for site rate heterogeneity
+        * `seqgen_num_gamma_rate_categories`: The desired number of rate categories of the Gamma distribution for site rate heterogeneity (or `""` for the default value, which is 0)
 * **[SeedSequence_CommunityVirusPureCoalescentGTRGamma](../blob/master/modules/SeedSequence_CommunityVirusPureCoalescentGTRGamma.py)**
     * The seeds in each community are coalesced via pure neutral [Kingman Coalescence](https://en.wikipedia.org/wiki/Coalescent_theory), and then the roots of the communities' trees are coalesced again
         * The result is a single phylogenetic history for the seed sequences, but with the restriction that all seeds in a given community are in the same clade
