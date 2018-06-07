@@ -23,8 +23,8 @@ The **SeedSequence** module generates initial infection sequence(s) and infectio
             ```python
             {
                 0: {
-                       1: 0.25, # migration rate from 0 to 1
-                       2: 0.5,  # migration rate from 0 to 2
+                       1: 0.3, # migration rate from 0 to 1
+                       2: 0.5, # migration rate from 0 to 2
                        ...
                    },
                 1: {
