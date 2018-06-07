@@ -23,6 +23,7 @@ The **TimeSample** module chooses times at which a given individual in the Conta
         * None
 * **[TimeSample_PANGEA](../blob/master/modules/TimeSample_PANGEA.py)**
     * Wrapper for [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
+    * This is not supported in the Docker/Singularity images from FAVITES 1.1.11 onward
     * Requirements:
         * [R](https://www.r-project.org/)
         * [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
