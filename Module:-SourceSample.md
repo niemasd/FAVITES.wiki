@@ -3,6 +3,7 @@ The **SourceSample** module chooses which edge(s) of the source node's viral phy
 ## List of Implementations
 * **[SourceSample_PANGEA](../blob/master/modules/SourceSample_PANGEA.py)**
     * Wrapper for [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
+    * This is not supported in the Docker/Singularity images from FAVITES 1.1.11 onward
     * Requirements:
         * [R](https://www.r-project.org/)
         * [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
