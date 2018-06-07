@@ -34,6 +34,7 @@ The **SeedSelection** module chooses which nodes in the [ContactNetwork](./Modul
         * `num_seeds`: The desired number of seed nodes
 * **[SeedSelection_PANGEA](../blob/master/modules/SeedSelection_PANGEA.py)**
     * Wrapper for [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
+    * This is not supported in the Docker/Singularity images from FAVITES 1.1.11 onward
     * Requirements:
         * [R](https://www.r-project.org/)
         * [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
