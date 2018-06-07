@@ -22,6 +22,7 @@ The **NumTimeSample** module chooses the number of times a given individual in t
         * None
 * **[NumTimeSample_PANGEA](../blob/master/modules/NumTimeSample_PANGEA.py)**
     * Wrapper for [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
+    * This is not supported in the Docker/Singularity images from FAVITES 1.1.11 onward
     * Requirements:
         * [R](https://www.r-project.org/)
         * [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
