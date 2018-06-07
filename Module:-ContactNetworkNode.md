@@ -9,6 +9,7 @@ The **ContactNetworkNode** module represents an node in the [ContactNetwork](./M
         * None
 * **[ContactNetworkNode_PANGEA](../blob/master/modules/ContactNetworkNode_PANGEA.py)**
     * Wrapper for [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
+    * This is not supported in the Docker/Singularity images from FAVITES 1.1.11 onward
     * Requirements:
         * None
     * Config Parameters
