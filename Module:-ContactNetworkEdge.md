@@ -9,6 +9,7 @@ The **ContactNetworkEdge** module represents an edge in the [ContactNetwork](./M
         * None
 * **[ContactNetworkEdge_PANGEA](../blob/master/modules/ContactNetworkEdge_PANGEA.py)**
     * Wrapper for [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
+    * This is not supported in the Docker/Singularity images from FAVITES 1.1.11 onward
     * Requirements:
         * None
     * Config Parameters
