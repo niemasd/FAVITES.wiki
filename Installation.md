@@ -47,6 +47,7 @@ If you do not wish to or are unable to use the Docker version of FAVITES (e.g. D
     * [NumPy](http://www.numpy.org/): ```pip3 install numpy```
     * [Pyvolve](http://sjspielman.org/pyvolve/): ```pip3 install pyvolve```
     * [SciPy](https://www.scipy.org/): ```pip3 install scipy```
+    * [TreeSwift](https://github.com/niemasd/TreeSwift): ```pip3 install treeswift```
 * **R Modules:**
     * [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
 
