@@ -16,6 +16,7 @@ The **NodeAvailability** module subsamples the nodes in the Contact Network (to 
         * None
 * **[NodeAvailability_PANGEA](../blob/master/modules/NodeAvailability_PANGEA.py)**
     * Wrapper for [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
+    * This is not supported in the Docker/Singularity images from FAVITES 1.1.11 onward
     * Requirements:
         * [R](https://www.r-project.org/)
         * [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
