@@ -15,8 +15,8 @@ The **NodeEvolution** module evolves the phylogenetic trees of the viruses withi
 * **[NodeEvolution_DualBirth](../blob/master/modules/NodeEvolution_DualBirth.py)**
     * Evolves viral phylogenetic trees based on the [Dual-Birth](https://doi.org/10.1093/sysbio/syx088) model
     * Requirements:
-        * [DendroPy](http://www.dendropy.org/)
         * [Dual-Birth Simulator](https://github.com/niemasd/Dual-Birth-Simulator)
+        * [TreeSwift](https://github.com/niemasd/TreeSwift)
     * Config Parameters:
         * `dualbirth_path`: The path to your `dualbirth` executable (or simply `"dualbirth"` if it is in your `PATH` variable)
         * `rate_A`: The Dual-Birth activation rate, *λ*<sub>a</sub>
@@ -60,8 +60,8 @@ The **NodeEvolution** module evolves the phylogenetic trees of the viruses withi
         * Exponential effective population growth (i.e., viral populations experience exponential growth after infection)
         * Logistic effective population growth (i.e., viral populations experience logistic growth after infection)
     * Requirements:
-        * [DendroPy](http://www.dendropy.org/)
         * [Java](https://www.java.com/en/)
+        * [TreeSwift](https://github.com/niemasd/TreeSwift)
     * Config Parameters:
         * `java_path `: The path to your `java` executable (or simply `"java"` if it is in your `PATH` variable)
         * `vts_model`: The desired viral population growth model to use
@@ -74,8 +74,8 @@ The **NodeEvolution** module evolves the phylogenetic trees of the viruses withi
 * **[NodeEvolution_Yule](../blob/master/modules/NodeEvolution_Yule.py)**
     * Evolves viral phylogenetic trees based on the [Yule](https://en.wikipedia.org/wiki/Yule%E2%80%93Simon_distribution) model
     * Requirements:
-        * [DendroPy](http://www.dendropy.org/)
         * [Dual-Birth Simulator](https://github.com/niemasd/Dual-Birth-Simulator)
+        * [TreeSwift](https://github.com/niemasd/TreeSwift)
     * Config Parameters:
         * `dualbirth_path`: The path to your `dualbirth` executable (or simply `"dualbirth"` if it is in your `PATH` variable)
         * `yule_rate`: The Yule rate, *λ*
