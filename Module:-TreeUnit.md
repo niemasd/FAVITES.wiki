@@ -5,29 +5,29 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
     * The rate of mutations per time is constant across the entirety of all trees
         * Basically, multiply all branches by a single scaling factor
     * Requirements:
-        * [DendroPy](http://www.dendropy.org/): ```pip3 install dendropy```
+        * [TreeSwift](https://github.com/niemasd/TreeSwift)
     * Config Parameters:
         * `tree_mutation_rate`: The desired scaling factor (mutation rate per time)
 * **[TreeUnit_Exponential](../blob/master/modules/TreeUnit_Exponential.py)**
     * The rate of mutations per time is sampled from a user-parameterized Exponential distribution
     * Requirements:
-        * [DendroPy](http://www.dendropy.org/): ```pip3 install dendropy```
         * [NumPy](http://www.numpy.org/)
+        * [TreeSwift](https://github.com/niemasd/TreeSwift)
     * Config Parameters:
         * `tree_rate_scale`: The desired Exponential distribution scale parameter β = 1/λ
 * **[TreeUnit_Gamma](../blob/master/modules/TreeUnit_Gamma.py)**
     * The rate of mutations per time is sampled from a user-parameterized Gamma distribution
     * Requirements:
-        * [DendroPy](http://www.dendropy.org/): ```pip3 install dendropy```
         * [NumPy](http://www.numpy.org/)
+        * [TreeSwift](https://github.com/niemasd/TreeSwift)
     * Config Parameters:
         * `tree_mutation_shape`: The desired Gamma distribution shape parameter *k*
         * `tree_mutation_scale`: The desired Gamma distribution scale parameter θ
 * **[TreeUnit_LogNormal](../blob/master/modules/TreeUnit_LogNormal.py)**
     * The rate of mutations per time is sampled from a user-parameterized Log-Normal distribution
     * Requirements:
-        * [DendroPy](http://www.dendropy.org/): ```pip3 install dendropy```
         * [NumPy](http://www.numpy.org/)
+        * [TreeSwift](https://github.com/niemasd/TreeSwift)
     * Config Parameters:
         * `tree_mutation_mean`: The mean of the underlying Normal distribution of the desired Log-Normal distribution
         * `tree_mutation_stdev`: The standard deviation of the underlying Normal distribution of the desired Log-Normal distribution
