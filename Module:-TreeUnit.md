@@ -1,6 +1,13 @@
 The **TreeUnit** module converts a phylogenetic tree from units of time to units of per-site mutation rate. See the [source code](../blob/master/modules/TreeUnit.py) to see what is defined by the abstract class.
 
 ## List of Implementations
+* **[TreeUnit_ChiSquared](../blob/master/modules/TreeUnit_ChiSquared.py)**
+    * The rate of mutations per time is sampled from a user-parameterized [Chi-Squared distribution](https://en.wikipedia.org/wiki/Chi-squared_distribution)
+    * Requirements:
+        * [NumPy](http://www.numpy.org/)
+        * [TreeSwift](https://github.com/niemasd/TreeSwift)
+    * Config Parameters:
+        * `tree_rate_scale`: The desired Chi-Squared distribution degrees of freedom parameter *df* (aka *k*)
 * **[TreeUnit_ConstantRate](../blob/master/modules/TreeUnit_ConstantRate.py)**
     * The rate of mutations per time is constant across the entirety of all trees
         * Basically, multiply all branches by a single scaling factor
@@ -9,14 +16,14 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
     * Config Parameters:
         * `tree_mutation_rate`: The desired scaling factor (mutation rate per time)
 * **[TreeUnit_Exponential](../blob/master/modules/TreeUnit_Exponential.py)**
-    * The rate of mutations per time is sampled from a user-parameterized Exponential distribution
+    * The rate of mutations per time is sampled from a user-parameterized [Exponential distribution](https://en.wikipedia.org/wiki/Exponential_distribution)
     * Requirements:
         * [NumPy](http://www.numpy.org/)
         * [TreeSwift](https://github.com/niemasd/TreeSwift)
     * Config Parameters:
         * `tree_rate_scale`: The desired Exponential distribution scale parameter β = 1/λ
 * **[TreeUnit_Gamma](../blob/master/modules/TreeUnit_Gamma.py)**
-    * The rate of mutations per time is sampled from a user-parameterized Gamma distribution
+    * The rate of mutations per time is sampled from a user-parameterized [Gamma distribution](https://en.wikipedia.org/wiki/Gamma_distribution)
     * Requirements:
         * [NumPy](http://www.numpy.org/)
         * [TreeSwift](https://github.com/niemasd/TreeSwift)
@@ -24,7 +31,7 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
         * `tree_mutation_shape`: The desired Gamma distribution shape parameter *k*
         * `tree_mutation_scale`: The desired Gamma distribution scale parameter θ
 * **[TreeUnit_LogNormal](../blob/master/modules/TreeUnit_LogNormal.py)**
-    * The rate of mutations per time is sampled from a user-parameterized Log-Normal distribution
+    * The rate of mutations per time is sampled from a user-parameterized [Log-Normal distribution](https://en.wikipedia.org/wiki/Log-normal_distribution)
     * Requirements:
         * [NumPy](http://www.numpy.org/)
         * [TreeSwift](https://github.com/niemasd/TreeSwift)
