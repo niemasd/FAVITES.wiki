@@ -18,6 +18,15 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
     * Config Parameters:
         * `tree_rate_v `: The scaling constant *v*
         * `tree_rate_R0`: The mutation rate of the root branch
+* **[TreeUnit_AutocorrelatedLogNormal](../blob/master/modules/TreeUnit_AutocorrelatedLogNormal.py)**
+    * Each branch's length (in time units) is multiplied by a rate that is sampled from a [log-normal distribution](https://en.wikipedia.org/wiki/Log-normal_distribution) whose underlying mean is the rate of the parent branch and whose variance is the branch length multiplied by a user-specified constant *v*
+        * This model is described in [Thorne et al, 1998](https://academic.oup.com/mbe/article/15/12/1647/963101)
+    * Requirements:
+        * [NumPy](http://www.numpy.org/)
+        * [TreeSwift](https://github.com/niemasd/TreeSwift)
+    * Config Parameters:
+        * `tree_rate_v `: The scaling constant *v*
+        * `tree_rate_R0`: The mutation rate of the root branch
 * **[TreeUnit_ChiSquared](../blob/master/modules/TreeUnit_ChiSquared.py)**
     * The rate of mutations per time is sampled from a user-parameterized [Chi-Squared distribution](https://en.wikipedia.org/wiki/Chi-squared_distribution)
     * Requirements:
