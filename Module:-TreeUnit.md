@@ -3,6 +3,7 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
 ## List of Implementations
 * **[TreeUnit_AutocorrelatedExponential](../blob/master/modules/TreeUnit_AutocorrelatedExponential.py)**
     * Each branch's length (in time units) is multiplied by a rate that is sampled from an [exponential distribution](https://en.wikipedia.org/wiki/Exponential_distribution) whose mean is the rate of the parent branch
+        * This model is described in [Aris-Brosou & Yang, 2002](https://academic.oup.com/sysbio/article/51/5/703/1678442)
     * Requirements:
         * [NumPy](http://www.numpy.org/)
         * [TreeSwift](https://github.com/niemasd/TreeSwift)
@@ -10,6 +11,7 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
         * `tree_rate_R0`: The mutation rate of the root branch
 * **[TreeUnit_AutocorrelatedGamma](../blob/master/modules/TreeUnit_AutocorrelatedGamma.py)**
     * Each branch's length (in time units) is multiplied by a rate that is sampled from a [Gamma distribution](https://en.wikipedia.org/wiki/Gamma_distribution) whose mean is the rate of the parent branch and whose variance is the branch length multiplied by a user-specified constant *v*
+        * This model is described in [Aris-Brosou & Yang, 2002](https://academic.oup.com/sysbio/article/51/5/703/1678442)
     * Requirements:
         * [NumPy](http://www.numpy.org/)
         * [TreeSwift](https://github.com/niemasd/TreeSwift)
