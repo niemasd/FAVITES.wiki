@@ -1,6 +1,13 @@
 The **TreeUnit** module converts a phylogenetic tree from units of time to units of per-site mutation rate. See the [source code](../blob/master/modules/TreeUnit.py) to see what is defined by the abstract class.
 
 ## List of Implementations
+* **[TreeUnit_AutocorrelatedExponential](../blob/master/modules/TreeUnit_AutocorrelatedExponential.py)**
+    * Each branch's length (in time units) is multiplied by a rate that is sampled from an [exponential distribution](https://en.wikipedia.org/wiki/Exponential_distribution) whose mean is the rate of the parent branch
+    * Requirements:
+        * [NumPy](http://www.numpy.org/)
+        * [TreeSwift](https://github.com/niemasd/TreeSwift)
+    * Config Parameters:
+        * `tree_rate_R0`: The mutation rate of the root branch
 * **[TreeUnit_ChiSquared](../blob/master/modules/TreeUnit_ChiSquared.py)**
     * The rate of mutations per time is sampled from a user-parameterized [Chi-Squared distribution](https://en.wikipedia.org/wiki/Chi-squared_distribution)
     * Requirements:
