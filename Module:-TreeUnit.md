@@ -20,9 +20,8 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
         * The mutation rate at time *t* (*R<sub>t</sub>*) is described by the following differential equation, where *B<sub>t</sub>* is an infinitesimal "random" increment:
             * <a href="https://www.codecogs.com/eqnedit.php?latex=dR_t&space;=&space;b(a-R_t)dt&plus;\sigma\sqrt{R_t}dB_t" target="_blank"><img src="https://latex.codecogs.com/gif.latex?dR_t&space;=&space;b(a-R_t)dt&plus;\sigma\sqrt{R_t}dB_t" title="dR_t = b(a-R_t)dt+\sigma\sqrt{R_t}dB_t" /></a>
         * Given an initial rate *R<sub>0</sub>* = *r<sub>0</sub>*, the random variable *R<sub>t</sub>*|*r<sub>0</sub>* is a noncentral χ<sup>2</sup> random variable with the following parameters:
-            * Degrees of Freedom <a href="https://www.codecogs.com/eqnedit.php?latex=k=\frac{4ab}{\sigma^2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?k=\frac{4ab}{\sigma^2}" title="k=\frac{4ab}{\sigma^2}" /></a>
-            * Noncentrality <a href="https://www.codecogs.com/eqnedit.php?latex=\lambda=\frac{4br_{0}e^{-bt}}{\sigma^2&space;(1-e^{-bt})}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\lambda=\frac{4br_{0}e^{-bt}}{\sigma^2&space;(1-e^{-bt})}" title="\lambda=\frac{4br_{0}e^{-bt}}{\sigma^2 (1-e^{-bt})}" /></a>
-    * Requirements:
+            * <a href="https://www.codecogs.com/eqnedit.php?latex=\mathrm{Degrees\&space;of\&space;Freedom}\&space;k=\frac{4ab}{\sigma^2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\mathrm{Degrees\&space;of\&space;Freedom}\&space;k=\frac{4ab}{\sigma^2}" title="\mathrm{Degrees\ of\ Freedom}\ k=\frac{4ab}{\sigma^2}" /></a>
+            * <a href="https://www.codecogs.com/eqnedit.php?latex=\textrm{Noncentrality}\&space;\lambda=\frac{4br_{0}e^{-bt}}{\sigma^2&space;(1-e^{-bt})}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\textrm{Noncentrality}\&space;\lambda=\frac{4br_{0}e^{-bt}}{\sigma^2&space;(1-e^{-bt})}" title="\textrm{Noncentrality}\ \lambda=\frac{4br_{0}e^{-bt}}{\sigma^2 (1-e^{-bt})}" /></a>    * Requirements:
         * [NumPy](http://www.numpy.org/)
         * [TreeSwift](https://github.com/niemasd/TreeSwift)
     * Config Parameters:
