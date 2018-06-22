@@ -15,6 +15,16 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
         * [TreeSwift](https://github.com/niemasd/TreeSwift)
     * Config Parameters:
         * `tree_mutation_rate`: The desired scaling factor (mutation rate per time)
+* **[TreeUnit_CoxIngersollRoss](../blob/master/modules/TreeUnit_CoxIngersollRoss.py)**
+    * The rates of mutations per time are determined by a user-parameterized [Cox–Ingersoll–Ross process](https://www.sciencedirect.com/science/article/pii/S0025556405002051)
+    * Requirements:
+        * [NumPy](http://www.numpy.org/)
+        * [TreeSwift](https://github.com/niemasd/TreeSwift)
+    * Config Parameters:
+        * `tree_rate_a`: The *a* parameter (see [paper](https://www.sciencedirect.com/science/article/pii/S0025556405002051))
+        * `tree_rate_b`: The *b* parameter (see [paper](https://www.sciencedirect.com/science/article/pii/S0025556405002051))
+        * `tree_rate_sigma`: The *σ* parameter (see [paper](https://www.sciencedirect.com/science/article/pii/S0025556405002051))
+        * `tree_rate_R0`: The initial mutation rate at time 0 (see [paper](https://www.sciencedirect.com/science/article/pii/S0025556405002051))
 * **[TreeUnit_Exponential](../blob/master/modules/TreeUnit_Exponential.py)**
     * The rate of mutations per time is sampled from a user-parameterized [Exponential distribution](https://en.wikipedia.org/wiki/Exponential_distribution)
     * Requirements:
