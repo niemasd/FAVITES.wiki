@@ -54,7 +54,7 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
     * Config Parameters:
         * `tree_mutation_rate`: The desired scaling factor (mutation rate per time)
 * **[TreeUnit_CoxIngersollRoss](../blob/master/modules/TreeUnit_CoxIngersollRoss.py)**
-    * The rates of mutations per time are determined by a user-parameterized [Cox–Ingersoll–Ross process](https://www.sciencedirect.com/science/article/pii/S0025556405002051)
+    * The rates of mutations per time are determined by a user-parameterized [Cox–Ingersoll–Ross process](https://www.sciencedirect.com/science/article/pii/S0025556405002051), which is an autocorrelated model
         * The mutation rate at time *t* (*R<sub>t</sub>*) is described by the following differential equation, where *B<sub>t</sub>* is an infinitesimal "random" increment:
             * <a href="https://www.codecogs.com/eqnedit.php?latex=dR_t&space;=&space;b(a-R_t)dt&plus;\sigma\sqrt{R_t}dB_t" target="_blank"><img src="https://latex.codecogs.com/gif.latex?dR_t&space;=&space;b(a-R_t)dt&plus;\sigma\sqrt{R_t}dB_t" title="dR_t = b(a-R_t)dt+\sigma\sqrt{R_t}dB_t" /></a>
         * Given an initial rate *R<sub>0</sub>* = *r<sub>0</sub>*, the random variable *R<sub>t</sub>*|*r<sub>0</sub>* is a noncentral χ<sup>2</sup> random variable with the following parameters:
