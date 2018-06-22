@@ -1,6 +1,18 @@
 The **TreeUnit** module converts a phylogenetic tree from units of time to units of per-site mutation rate. See the [source code](../blob/master/modules/TreeUnit.py) to see what is defined by the abstract class.
 
 ## List of Implementations
+* **[TreeUnit_AutocorrelatedConstantIncrement](../blob/master/modules/TreeUnit_AutocorrelatedConstantIncrement.py)**
+    * Each branch's length (in time units) is multiplied by a rate. The rate of a given branch is either equal to the rate of its parent with probability 1-*p* or is incremented or decremented by δ with probability *p*/2. The root edge has rate R0. The rates are bounded above and below by `rate_max` and `rate_min`, respectively.
+        * This model is described in [Sanderson, 1997](https://academic.oup.com/mbe/article/14/12/1218/1273011)
+    * Requirements:
+        * [TreeSwift](https://github.com/niemasd/TreeSwift)
+    * Config Parameters:
+        * `tree_rate_p`: The probability of either incrementing or decrementing when inheriting the parent's rate
+        * `tree_rate_delta`: The amount to either increment or decrement the rate
+        * `tree_rate_rate_min`: The minimum allowed rate
+        * `tree_rate_rate_max`: The minimum allowed rate
+        * `tree_rate_R0`: The mutation rate of the root branch
+            * [Sanderson, 1997](https://academic.oup.com/mbe/article/14/12/1218/1273011) uses `tree_rate_R0 = 0.5*tree_rate_max`
 * **[TreeUnit_AutocorrelatedExponential](../blob/master/modules/TreeUnit_AutocorrelatedExponential.py)**
     * Each branch's length (in time units) is multiplied by a rate that is sampled from an [exponential distribution](https://en.wikipedia.org/wiki/Exponential_distribution) whose mean is the rate of the parent branch
         * This model is described in [Aris-Brosou & Yang, 2002](https://academic.oup.com/sysbio/article/51/5/703/1678442)
