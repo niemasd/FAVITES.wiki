@@ -60,6 +60,7 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
         * Given an initial rate *R<sub>0</sub>* = *r<sub>0</sub>*, the random variable *R<sub>t</sub>*|*r<sub>0</sub>* is a noncentral χ<sup>2</sup> random variable with the following parameters:
             * <a href="https://www.codecogs.com/eqnedit.php?latex=\mathrm{Degrees\&space;of\&space;Freedom}\&space;k=\frac{4ab}{\sigma^2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\mathrm{Degrees\&space;of\&space;Freedom}\&space;k=\frac{4ab}{\sigma^2}" title="\mathrm{Degrees\ of\ Freedom}\ k=\frac{4ab}{\sigma^2}" /></a>
             * <a href="https://www.codecogs.com/eqnedit.php?latex=\textrm{Noncentrality}\&space;\lambda=\frac{4br_{0}e^{-bt}}{\sigma^2&space;(1-e^{-bt})}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\textrm{Noncentrality}\&space;\lambda=\frac{4br_{0}e^{-bt}}{\sigma^2&space;(1-e^{-bt})}" title="\textrm{Noncentrality}\ \lambda=\frac{4br_{0}e^{-bt}}{\sigma^2 (1-e^{-bt})}" /></a>
+        * **WARNING: This module is currently bugged in that the rate each branch is multiplied by is the rate at the *end* of the branch, *NOT* the average rate over the *entire* branch. We are working to fix this**
     * Requirements:
         * [NumPy](http://www.numpy.org/)
         * [TreeSwift](https://github.com/niemasd/TreeSwift)
