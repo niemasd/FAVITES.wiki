@@ -21,6 +21,12 @@ The **NodeEvolution** module evolves the phylogenetic trees of the viruses withi
         * `dualbirth_path`: The path to your `dualbirth` executable (or simply `"dualbirth"` if it is in your `PATH` variable)
         * `rate_A`: The Dual-Birth activation rate, *λ*<sub>a</sub>
         * `rate_B`: The Dual-Birth birth rate, *λ*<sub>b</sub>
+* **[NodeEvolution_File](../blob/master/modules/NodeEvolution_File.py)**
+    * The phylogenetic tree(s) is/are loaded from file
+    * Requirements:
+        * None
+    * Config Parameters:
+        * `tree_file`: The Newick tree file in unit of time
 * **[NodeEvolution_None](../blob/master/modules/NodeEvolution_None.py)**
     * Speciations only occur at transmission events
     * Requirements:
