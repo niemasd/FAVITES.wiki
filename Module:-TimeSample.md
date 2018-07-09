@@ -47,6 +47,12 @@ The **TimeSample** module chooses times at which a given individual in the Conta
         * `Rscript_path`: The path to your `Rscript` executable (or simply `"Rscript"` if it is in your `PATH` variable)
         * All `pangea_` parameters, which correspond to PANGEA.HIV.sim parameters (see entry in [FAVITES_ModuleList.json](../blob/master/modules/FAVITES_ModuleList.json) for complete list, and see PANGEA.HIV.sim help for details)
             * Use `""` for default
+* **[TimeSample_TruncatedExponential](../blob/master/modules/TimeSample_TruncatedExponential.py)**
+    * Each sampling time of a given individual is chosen from a Truncated Exponential distribution of the individual's infection time window
+        * If the individual has multiple infection time windows (i.e., from recovery and reinfection), a single time window is chosen randomly with equal probability
+    * Requirements:
+        * [SciPy](https://www.scipy.org/)
+    * Config Parameters:
 * **[TimeSample_TruncatedNormal](../blob/master/modules/TimeSample_TruncatedNormal.py)**
     * Each sampling time of a given individual is chosen from a Truncated Normal distribution of the individual's infection time window
         * If the individual has multiple infection time windows (i.e., from recovery and reinfection), a single time window is chosen randomly with equal probability
