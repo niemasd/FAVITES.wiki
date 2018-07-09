@@ -9,6 +9,7 @@ The **ContactNetwork** module stores (and manipulates) the inputted contact netw
     * [NetworkX](https://networkx.github.io/)
 * Config Parameters:
     * None
+
 ### **[ContactNetwork_PANGEA](../blob/master/modules/ContactNetwork_PANGEA.py)**
 * Wrapper for [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
 * This is not supported in the Docker/Singularity images from FAVITES 1.1.11 onward
