@@ -1,108 +1,119 @@
 The **TreeUnit** module converts a phylogenetic tree from units of time to units of per-site mutation rate. See the [source code](../blob/master/modules/TreeUnit.py) to see what is defined by the abstract class.
 
 ## List of Implementations
-* **[TreeUnit_AutocorrelatedConstantIncrement](../blob/master/modules/TreeUnit_AutocorrelatedConstantIncrement.py)**
-    * Each branch's length (in time units) is multiplied by a rate. The rate of a given branch is either equal to the rate of its parent with probability 1-*p* or is incremented or decremented by δ with probability *p*/2. The root edge has rate R0. The rates are bounded above and below by `rate_max` and `rate_min`, respectively.
-        * This model is described in [Sanderson, 1997](https://academic.oup.com/mbe/article/14/12/1218/1273011)
-    * Requirements:
-        * [TreeSwift](https://github.com/niemasd/TreeSwift)
-    * Config Parameters:
-        * `tree_rate_p`: The probability of either incrementing or decrementing when inheriting the parent's rate
-        * `tree_rate_delta`: The amount to either increment or decrement the rate
-        * `tree_rate_rate_min`: The minimum allowed rate
-        * `tree_rate_rate_max`: The minimum allowed rate
-        * `tree_rate_R0`: The mutation rate of the root branch
-            * [Sanderson, 1997](https://academic.oup.com/mbe/article/14/12/1218/1273011) uses `tree_rate_R0 = 0.5*tree_rate_max`
-* **[TreeUnit_AutocorrelatedExponential](../blob/master/modules/TreeUnit_AutocorrelatedExponential.py)**
-    * Each branch's length (in time units) is multiplied by a rate that is sampled from an [exponential distribution](https://en.wikipedia.org/wiki/Exponential_distribution) whose mean is the rate of the parent branch
-        * This model is described in [Aris-Brosou & Yang, 2002](https://academic.oup.com/sysbio/article/51/5/703/1678442)
-    * Requirements:
-        * [NumPy](http://www.numpy.org/)
-        * [TreeSwift](https://github.com/niemasd/TreeSwift)
-    * Config Parameters:
-        * `tree_rate_R0`: The mutation rate of the root branch
-* **[TreeUnit_AutocorrelatedGamma](../blob/master/modules/TreeUnit_AutocorrelatedGamma.py)**
-    * Each branch's length (in time units) is multiplied by a rate that is sampled from a [Gamma distribution](https://en.wikipedia.org/wiki/Gamma_distribution) whose mean is the rate of the parent branch and whose variance is the branch length multiplied by a user-specified constant *v*
-        * This model is described in [Aris-Brosou & Yang, 2002](https://academic.oup.com/sysbio/article/51/5/703/1678442)
-    * Requirements:
-        * [NumPy](http://www.numpy.org/)
-        * [TreeSwift](https://github.com/niemasd/TreeSwift)
-    * Config Parameters:
-        * `tree_rate_v `: The scaling constant *v*
-        * `tree_rate_R0`: The mutation rate of the root branch
-* **[TreeUnit_AutocorrelatedLogNormal](../blob/master/modules/TreeUnit_AutocorrelatedLogNormal.py)**
-    * Each branch's length (in time units) is multiplied by a rate that is sampled from a [log-normal distribution](https://en.wikipedia.org/wiki/Log-normal_distribution) whose underlying mean is the rate of the parent branch and whose variance is the branch length multiplied by a user-specified constant *v*
-        * This model is described in [Thorne et al, 1998](https://academic.oup.com/mbe/article/15/12/1647/963101)
-    * Requirements:
-        * [NumPy](http://www.numpy.org/)
-        * [TreeSwift](https://github.com/niemasd/TreeSwift)
-    * Config Parameters:
-        * `tree_rate_v `: The scaling constant *v*
-        * `tree_rate_R0`: The mutation rate of the root branch
-* **[TreeUnit_ChiSquared](../blob/master/modules/TreeUnit_ChiSquared.py)**
-    * The rate of mutations per time is sampled from a user-parameterized [Chi-Squared distribution](https://en.wikipedia.org/wiki/Chi-squared_distribution)
-    * Requirements:
-        * [NumPy](http://www.numpy.org/)
-        * [TreeSwift](https://github.com/niemasd/TreeSwift)
-    * Config Parameters:
-        * `tree_rate_df`: The desired Chi-Squared distribution degrees of freedom parameter *df* (aka *k*)
-* **[TreeUnit_ConstantRate](../blob/master/modules/TreeUnit_ConstantRate.py)**
-    * The rate of mutations per time is constant across the entirety of all trees
-        * Basically, multiply all branches by a single scaling factor
-    * Requirements:
-        * [TreeSwift](https://github.com/niemasd/TreeSwift)
-    * Config Parameters:
-        * `tree_mutation_rate`: The desired scaling factor (mutation rate per time)
-* **[TreeUnit_CoxIngersollRoss](../blob/master/modules/TreeUnit_CoxIngersollRoss.py)**
-    * The rates of mutations per time are determined by a user-parameterized [Cox–Ingersoll–Ross process](https://www.sciencedirect.com/science/article/pii/S0025556405002051), which is an autocorrelated model
-        * The mutation rate at time *t* (*R<sub>t</sub>*) is described by the following differential equation, where *B<sub>t</sub>* is an infinitesimal "random" increment:
-            * <a href="https://www.codecogs.com/eqnedit.php?latex=dR_t&space;=&space;b(a-R_t)dt&plus;\sigma\sqrt{R_t}dB_t" target="_blank"><img src="https://latex.codecogs.com/gif.latex?dR_t&space;=&space;b(a-R_t)dt&plus;\sigma\sqrt{R_t}dB_t" title="dR_t = b(a-R_t)dt+\sigma\sqrt{R_t}dB_t" /></a>
-        * Given an initial rate *R<sub>0</sub>* = *r<sub>0</sub>*, the random variable *R<sub>t</sub>*|*r<sub>0</sub>* is a noncentral χ<sup>2</sup> random variable with the following parameters:
-            * <a href="https://www.codecogs.com/eqnedit.php?latex=\mathrm{Degrees\&space;of\&space;Freedom}\&space;k=\frac{4ab}{\sigma^2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\mathrm{Degrees\&space;of\&space;Freedom}\&space;k=\frac{4ab}{\sigma^2}" title="\mathrm{Degrees\ of\ Freedom}\ k=\frac{4ab}{\sigma^2}" /></a>
-            * <a href="https://www.codecogs.com/eqnedit.php?latex=\textrm{Noncentrality}\&space;\lambda=\frac{4br_{0}e^{-bt}}{\sigma^2&space;(1-e^{-bt})}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\textrm{Noncentrality}\&space;\lambda=\frac{4br_{0}e^{-bt}}{\sigma^2&space;(1-e^{-bt})}" title="\textrm{Noncentrality}\ \lambda=\frac{4br_{0}e^{-bt}}{\sigma^2 (1-e^{-bt})}" /></a>
-        * **WARNING: This module is currently bugged in that the rate each branch is multiplied by is the rate at the *end* of the branch, *NOT* the average rate over the *entire* branch. We are working to fix this**
-    * Requirements:
-        * [NumPy](http://www.numpy.org/)
-        * [TreeSwift](https://github.com/niemasd/TreeSwift)
-    * Config Parameters:
-        * `tree_rate_a`: The *a* parameter (see [paper](https://www.sciencedirect.com/science/article/pii/S0025556405002051))
-        * `tree_rate_b`: The *b* parameter (see [paper](https://www.sciencedirect.com/science/article/pii/S0025556405002051))
-        * `tree_rate_sigma`: The *σ* parameter (see [paper](https://www.sciencedirect.com/science/article/pii/S0025556405002051))
-        * `tree_rate_R0`: The initial mutation rate at time 0 (see [paper](https://www.sciencedirect.com/science/article/pii/S0025556405002051))
-* **[TreeUnit_Exponential](../blob/master/modules/TreeUnit_Exponential.py)**
-    * The rate of mutations per time is sampled from a user-parameterized [Exponential distribution](https://en.wikipedia.org/wiki/Exponential_distribution)
-    * Requirements:
-        * [NumPy](http://www.numpy.org/)
-        * [TreeSwift](https://github.com/niemasd/TreeSwift)
-    * Config Parameters:
-        * `tree_rate_scale`: The desired Exponential distribution scale parameter β = 1/λ
-* **[TreeUnit_Gamma](../blob/master/modules/TreeUnit_Gamma.py)**
-    * The rate of mutations per time is sampled from a user-parameterized [Gamma distribution](https://en.wikipedia.org/wiki/Gamma_distribution)
-    * Requirements:
-        * [NumPy](http://www.numpy.org/)
-        * [TreeSwift](https://github.com/niemasd/TreeSwift)
-    * Config Parameters:
-        * `tree_mutation_shape`: The desired Gamma distribution shape parameter *k*
-        * `tree_mutation_scale`: The desired Gamma distribution scale parameter θ
-* **[TreeUnit_LogNormal](../blob/master/modules/TreeUnit_LogNormal.py)**
-    * The rate of mutations per time is sampled from a user-parameterized [Log-Normal distribution](https://en.wikipedia.org/wiki/Log-normal_distribution)
-    * Requirements:
-        * [NumPy](http://www.numpy.org/)
-        * [TreeSwift](https://github.com/niemasd/TreeSwift)
-    * Config Parameters:
-        * `tree_mutation_mean`: The mean of the underlying Normal distribution of the desired Log-Normal distribution
-        * `tree_mutation_stdev`: The standard deviation of the underlying Normal distribution of the desired Log-Normal distribution
-* **[TreeUnit_NoncentralChiSquared](../blob/master/modules/TreeUnit_NoncentralChiSquared.py)**
-    * The rate of mutations per time is sampled from a user-parameterized [Noncentral Chi-Squared distribution](https://en.wikipedia.org/wiki/Noncentral_chi-squared_distribution)
-    * Requirements:
-        * [NumPy](http://www.numpy.org/)
-        * [TreeSwift](https://github.com/niemasd/TreeSwift)
-    * Config Parameters:
-        * `tree_rate_df `: The desired Chi-Squared distribution degrees of freedom parameter *df* (aka *k*)
-        * `tree_rate_lambda `: The desired Chi-Squared distribution noncentrality parameter *λ*
-* **[TreeUnit_Same](../blob/master/modules/TreeUnit_Same.py)**
-    * No changes are made to the input tree
-    * Requirements:
-        * None
-    * Config Parameters:
-        * None
+### **[TreeUnit_AutocorrelatedConstantIncrement](../blob/master/modules/TreeUnit_AutocorrelatedConstantIncrement.py)**
+* Each branch's length (in time units) is multiplied by a rate. The rate of a given branch is either equal to the rate of its parent with probability 1-*p* or is incremented or decremented by δ with probability *p*/2. The root edge has rate R0. The rates are bounded above and below by `rate_max` and `rate_min`, respectively.
+    * This model is described in [Sanderson, 1997](https://academic.oup.com/mbe/article/14/12/1218/1273011)
+* Requirements:
+    * [TreeSwift](https://github.com/niemasd/TreeSwift)
+* Config Parameters:
+    * `tree_rate_p`: The probability of either incrementing or decrementing when inheriting the parent's rate
+    * `tree_rate_delta`: The amount to either increment or decrement the rate
+    * `tree_rate_rate_min`: The minimum allowed rate
+    * `tree_rate_rate_max`: The minimum allowed rate
+    * `tree_rate_R0`: The mutation rate of the root branch
+        * [Sanderson, 1997](https://academic.oup.com/mbe/article/14/12/1218/1273011) uses `tree_rate_R0 = 0.5*tree_rate_max`
+
+### **[TreeUnit_AutocorrelatedExponential](../blob/master/modules/TreeUnit_AutocorrelatedExponential.py)**
+* Each branch's length (in time units) is multiplied by a rate that is sampled from an [exponential distribution](https://en.wikipedia.org/wiki/Exponential_distribution) whose mean is the rate of the parent branch
+    * This model is described in [Aris-Brosou & Yang, 2002](https://academic.oup.com/sysbio/article/51/5/703/1678442)
+* Requirements:
+    * [NumPy](http://www.numpy.org/)
+    * [TreeSwift](https://github.com/niemasd/TreeSwift)
+* Config Parameters:
+    * `tree_rate_R0`: The mutation rate of the root branch
+
+### **[TreeUnit_AutocorrelatedGamma](../blob/master/modules/TreeUnit_AutocorrelatedGamma.py)**
+* Each branch's length (in time units) is multiplied by a rate that is sampled from a [Gamma distribution](https://en.wikipedia.org/wiki/Gamma_distribution) whose mean is the rate of the parent branch and whose variance is the branch length multiplied by a user-specified constant *v*
+    * This model is described in [Aris-Brosou & Yang, 2002](https://academic.oup.com/sysbio/article/51/5/703/1678442)
+* Requirements:
+    * [NumPy](http://www.numpy.org/)
+    * [TreeSwift](https://github.com/niemasd/TreeSwift)
+* Config Parameters:
+    * `tree_rate_v `: The scaling constant *v*
+    * `tree_rate_R0`: The mutation rate of the root branch
+
+### **[TreeUnit_AutocorrelatedLogNormal](../blob/master/modules/TreeUnit_AutocorrelatedLogNormal.py)**
+* Each branch's length (in time units) is multiplied by a rate that is sampled from a [log-normal distribution](https://en.wikipedia.org/wiki/Log-normal_distribution) whose underlying mean is the rate of the parent branch and whose variance is the branch length multiplied by a user-specified constant *v*
+    * This model is described in [Thorne et al, 1998](https://academic.oup.com/mbe/article/15/12/1647/963101)
+* Requirements:
+    * [NumPy](http://www.numpy.org/)
+    * [TreeSwift](https://github.com/niemasd/TreeSwift)
+* Config Parameters:
+    * `tree_rate_v `: The scaling constant *v*
+    * `tree_rate_R0`: The mutation rate of the root branch
+
+### **[TreeUnit_ChiSquared](../blob/master/modules/TreeUnit_ChiSquared.py)**
+* The rate of mutations per time is sampled from a user-parameterized [Chi-Squared distribution](https://en.wikipedia.org/wiki/Chi-squared_distribution)
+* Requirements:
+    * [NumPy](http://www.numpy.org/)
+    * [TreeSwift](https://github.com/niemasd/TreeSwift)
+* Config Parameters:
+    * `tree_rate_df`: The desired Chi-Squared distribution degrees of freedom parameter *df* (aka *k*)
+
+### **[TreeUnit_ConstantRate](../blob/master/modules/TreeUnit_ConstantRate.py)**
+* The rate of mutations per time is constant across the entirety of all trees
+    * Basically, multiply all branches by a single scaling factor
+* Requirements:
+    * [TreeSwift](https://github.com/niemasd/TreeSwift)
+* Config Parameters:
+    * `tree_mutation_rate`: The desired scaling factor (mutation rate per time)
+
+### **[TreeUnit_CoxIngersollRoss](../blob/master/modules/TreeUnit_CoxIngersollRoss.py)**
+* The rates of mutations per time are determined by a user-parameterized [Cox–Ingersoll–Ross process](https://www.sciencedirect.com/science/article/pii/S0025556405002051), which is an autocorrelated model
+    * The mutation rate at time *t* (*R<sub>t</sub>*) is described by the following differential equation, where *B<sub>t</sub>* is an infinitesimal "random" increment:
+        * <a href="https://www.codecogs.com/eqnedit.php?latex=dR_t&space;=&space;b(a-R_t)dt&plus;\sigma\sqrt{R_t}dB_t" target="_blank"><img src="https://latex.codecogs.com/gif.latex?dR_t&space;=&space;b(a-R_t)dt&plus;\sigma\sqrt{R_t}dB_t" title="dR_t = b(a-R_t)dt+\sigma\sqrt{R_t}dB_t" /></a>
+    * Given an initial rate *R<sub>0</sub>* = *r<sub>0</sub>*, the random variable *R<sub>t</sub>*|*r<sub>0</sub>* is a noncentral χ<sup>2</sup> random variable with the following parameters:
+        * <a href="https://www.codecogs.com/eqnedit.php?latex=\mathrm{Degrees\&space;of\&space;Freedom}\&space;k=\frac{4ab}{\sigma^2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\mathrm{Degrees\&space;of\&space;Freedom}\&space;k=\frac{4ab}{\sigma^2}" title="\mathrm{Degrees\ of\ Freedom}\ k=\frac{4ab}{\sigma^2}" /></a>
+        * <a href="https://www.codecogs.com/eqnedit.php?latex=\textrm{Noncentrality}\&space;\lambda=\frac{4br_{0}e^{-bt}}{\sigma^2&space;(1-e^{-bt})}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\textrm{Noncentrality}\&space;\lambda=\frac{4br_{0}e^{-bt}}{\sigma^2&space;(1-e^{-bt})}" title="\textrm{Noncentrality}\ \lambda=\frac{4br_{0}e^{-bt}}{\sigma^2 (1-e^{-bt})}" /></a>
+    * **WARNING: This module is currently bugged in that the rate each branch is multiplied by is the rate at the *end* of the branch, *NOT* the average rate over the *entire* branch. We are working to fix this**
+* Requirements:
+    * [NumPy](http://www.numpy.org/)
+    * [TreeSwift](https://github.com/niemasd/TreeSwift)
+* Config Parameters:
+    * `tree_rate_a`: The *a* parameter (see [paper](https://www.sciencedirect.com/science/article/pii/S0025556405002051))
+    * `tree_rate_b`: The *b* parameter (see [paper](https://www.sciencedirect.com/science/article/pii/S0025556405002051))
+    * `tree_rate_sigma`: The *σ* parameter (see [paper](https://www.sciencedirect.com/science/article/pii/S0025556405002051))
+    * `tree_rate_R0`: The initial mutation rate at time 0 (see [paper](https://www.sciencedirect.com/science/article/pii/S0025556405002051))
+
+### **[TreeUnit_Exponential](../blob/master/modules/TreeUnit_Exponential.py)**
+* The rate of mutations per time is sampled from a user-parameterized [Exponential distribution](https://en.wikipedia.org/wiki/Exponential_distribution)
+* Requirements:
+    * [NumPy](http://www.numpy.org/)
+    * [TreeSwift](https://github.com/niemasd/TreeSwift)
+* Config Parameters:
+    * `tree_rate_scale`: The desired Exponential distribution scale parameter β = 1/λ
+
+### **[TreeUnit_Gamma](../blob/master/modules/TreeUnit_Gamma.py)**
+* The rate of mutations per time is sampled from a user-parameterized [Gamma distribution](https://en.wikipedia.org/wiki/Gamma_distribution)
+* Requirements:
+    * [NumPy](http://www.numpy.org/)
+    * [TreeSwift](https://github.com/niemasd/TreeSwift)
+* Config Parameters:
+    * `tree_mutation_shape`: The desired Gamma distribution shape parameter *k*
+    * `tree_mutation_scale`: The desired Gamma distribution scale parameter θ
+
+### **[TreeUnit_LogNormal](../blob/master/modules/TreeUnit_LogNormal.py)**
+* The rate of mutations per time is sampled from a user-parameterized [Log-Normal distribution](https://en.wikipedia.org/wiki/Log-normal_distribution)
+* Requirements:
+    * [NumPy](http://www.numpy.org/)
+    * [TreeSwift](https://github.com/niemasd/TreeSwift)
+* Config Parameters:
+    * `tree_mutation_mean`: The mean of the underlying Normal distribution of the desired Log-Normal distribution
+    * `tree_mutation_stdev`: The standard deviation of the underlying Normal distribution of the desired Log-Normal distribution
+
+### **[TreeUnit_NoncentralChiSquared](../blob/master/modules/TreeUnit_NoncentralChiSquared.py)**
+* The rate of mutations per time is sampled from a user-parameterized [Noncentral Chi-Squared distribution](https://en.wikipedia.org/wiki/Noncentral_chi-squared_distribution)
+* Requirements:
+    * [NumPy](http://www.numpy.org/)
+    * [TreeSwift](https://github.com/niemasd/TreeSwift)
+* Config Parameters:
+    * `tree_rate_df `: The desired Chi-Squared distribution degrees of freedom parameter *df* (aka *k*)
+    * `tree_rate_lambda `: The desired Chi-Squared distribution noncentrality parameter *λ*
+
+### **[TreeUnit_Same](../blob/master/modules/TreeUnit_Same.py)**
+* No changes are made to the input tree
+* Requirements:
+    * None
+* Config Parameters:
+    * None
