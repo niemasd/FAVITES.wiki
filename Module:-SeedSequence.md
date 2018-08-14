@@ -334,6 +334,7 @@ The **SeedSequence** module generates initial infection sequence(s) and infectio
 * Requirements:
     * [HMMER](http://hmmer.org/)
     * [Seq-Gen](https://github.com/rambaut/Seq-Gen)
+    * [TreeSAP](https://github.com/niemasd/TreeSAP)
     * [TreeSwift](https://github.com/niemasd/TreeSwift)
 * Config Parameters:
     * `hmmemit_path`: The path to your `hmmemit` executable (or simply `"hmmemit"` if it is in your `PATH` variable)
