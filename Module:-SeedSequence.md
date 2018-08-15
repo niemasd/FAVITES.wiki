@@ -278,6 +278,34 @@ The **SeedSequence** module generates initial infection sequence(s) and infectio
     * `seqgen_gamma_shape`: The desired shape parameter of the Gamma distribution for site rate heterogeneity
     * `seqgen_num_gamma_rate_categories`: The desired number of rate categories of the Gamma distribution for site rate heterogeneity (or `""` for the default value, which is 0)
 
+### **[SeedSequence_VirusNonHomYuleHeightGTRGamma](../blob/master/modules/SeedSequence_VirusYuleHeightGTRGamma.py)**
+* A single root sequence is randomly generated from a profile HMM prebuilt for a user-specified virus using the `hmmemit` tool in the [HMMER](http://hmmer.org/) toolkit, a non-homogeneous Yule tree with one leaf per seed node is simulated, and the root sequence that was generated is evolved down the tree under a GTR Gamma model to generate a seed sequence for each seed node 
+* Requirements:
+    * [HMMER](http://hmmer.org/)
+    * [Seq-Gen](https://github.com/rambaut/Seq-Gen)
+    * [TreeSAP](https://github.com/niemasd/TreeSAP)
+    * [TreeSwift](https://github.com/niemasd/TreeSwift)
+* Config Parameters:
+    * `hmmemit_path`: The path to your `hmmemit` executable (or simply `"hmmemit"` if it is in your `PATH` variable)
+    * `seqgen_path`: The path to your `seq-gen` executable (or simply `"seq-gen"` if it is in your `PATH` variable)
+    * `viral_sequence_type`: The desired type of viral sequence to generate
+        * See the `URL` variable at the beginning of the [SeedSequence_Virus source code](../blob/master/modules/SeedSequence_Virus.py) for valid options
+    * `seed_height`: The desired height of the simulated non-homogeneous Yule tree
+    * `seed_speciation_rate_func`: The desired speciation rate function of the simulated non-homogeneous Yule tree
+        * E.g. ``"x**2 + 5"``
+    * `seqgen_a_to_c`: The desired transition rate from A to C (and C to A)
+    * `seqgen_a_to_g`: The desired transition rate from A to G (and G to A)
+    * `seqgen_a_to_t`: The desired transition rate from A to T (and T to A)
+    * `seqgen_c_to_g`: The desired transition rate from C to G (and G to C)
+    * `seqgen_c_to_t`: The desired transition rate from C to T (and T to C)
+    * `seqgen_g_to_t`: The desired transition rate from G to T (and T to G)
+    * `seqgen_freq_a`: The desired frequency of A
+    * `seqgen_freq_c`: The desired frequency of C
+    * `seqgen_freq_g`: The desired frequency of G
+    * `seqgen_freq_t`: The desired frequency of T
+    * `seqgen_gamma_shape`: The desired shape parameter of the Gamma distribution for site rate heterogeneity
+    * `seqgen_num_gamma_rate_categories`: The desired number of rate categories of the Gamma distribution for site rate heterogeneity (or `""` for the default value, which is 0)
+
 ### **[SeedSequence_VirusPureCoalescentGTRCodon](../blob/master/modules/SeedSequence_VirusPureCoalescentGTRCodon.py)**
 * A single root sequence is randomly generated from a profile HMM prebuilt for a user-specified virus using the `hmmemit` tool in the [HMMER](http://hmmer.org/) toolkit, the a pure neutral [Kingman Coalescent](https://en.wikipedia.org/wiki/Coalescent_theory) tree with one leaf per seed node is simulated, and the root sequence that was generated is evolved down the tree under a GTR Codon model to generate a seed sequence for each seed node 
 * Requirements:
