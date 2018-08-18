@@ -111,6 +111,15 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
     * `tree_rate_df `: The desired Chi-Squared distribution degrees of freedom parameter *df* (aka *k*)
     * `tree_rate_lambda `: The desired Chi-Squared distribution noncentrality parameter *λ*
 
+### **[TreeUnit_Normal](../blob/master/modules/TreeUnit_Normal.py)**
+* The rate of mutations per time is sampled from a user-parameterized [Normal (Gaussian) distribution](https://en.wikipedia.org/wiki/Normal_distribution)
+* Requirements:
+    * [NumPy](http://www.numpy.org/)
+    * [TreeSwift](https://github.com/niemasd/TreeSwift)
+* Config Parameters:
+    * `tree_mutation_mean`: The mean of the desired Normal (Gaussian) distribution
+    * `tree_mutation_stdev`: The standard deviation of the desired Normal (Gaussian) distribution
+
 ### **[TreeUnit_Same](../blob/master/modules/TreeUnit_Same.py)**
 * No changes are made to the input tree
 * Requirements:
