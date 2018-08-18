@@ -180,7 +180,15 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
     * [NumPy](http://www.numpy.org/)
     * [TreeSwift](https://github.com/niemasd/TreeSwift)
 * Config Parameters:
-    * `tree_rate_shape`: The desired Pareto distribution shape parameter*λ*
+    * `tree_rate_shape`: The desired Pareto distribution shape parameter *λ*
+
+### **[TreeUnit_Power](../blob/master/modules/TreeUnit_Power.py)**
+* The rate of mutations per time is sampled from a user-parameterized [Power distribution](https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/powpdf.pdf)
+* Requirements:
+    * [NumPy](http://www.numpy.org/)
+    * [TreeSwift](https://github.com/niemasd/TreeSwift)
+* Config Parameters:
+    * `tree_rate_shape`: The desired Power distribution shape parameter *λ*
 
 ### **[TreeUnit_Same](../blob/master/modules/TreeUnit_Same.py)**
 * No changes are made to the input tree
