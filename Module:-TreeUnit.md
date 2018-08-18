@@ -85,6 +85,14 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
     * `tree_rate_sigma`: The *σ* parameter (see [paper](https://www.sciencedirect.com/science/article/pii/S0025556405002051))
     * `tree_rate_R0`: The initial mutation rate at time 0 (see [paper](https://www.sciencedirect.com/science/article/pii/S0025556405002051))
 
+### **[TreeUnit_Dirichlet](../blob/master/modules/TreeUnit_Dirichlet.py)**
+* The rate of mutations per time is sampled from a user-parameterized [Dirichlet distribution](https://en.wikipedia.org/wiki/Dirichlet_distribution)
+* Requirements:
+    * [NumPy](http://www.numpy.org/)
+    * [TreeSwift](https://github.com/niemasd/TreeSwift)
+* Config Parameters:
+    * `tree_mutation_alpha`: The *α* parameter of the desired Dirichlet distribution
+
 ### **[TreeUnit_Exponential](../blob/master/modules/TreeUnit_Exponential.py)**
 * The rate of mutations per time is sampled from a user-parameterized [Exponential distribution](https://en.wikipedia.org/wiki/Exponential_distribution)
 * Requirements:
