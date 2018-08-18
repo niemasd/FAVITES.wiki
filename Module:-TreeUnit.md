@@ -214,3 +214,11 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
     * `tree_rate_left`: The desired Triangular distribution lower limit parameter *a*
     * `tree_rate_mode`: The desired Triangular distribution mode parameter *c*
     * `tree_rate_right`: The desired Triangular distribution upper limit parameter *b*
+
+### **[TreeUnit_Uniform](../blob/master/modules/TreeUnit_Uniform.py)**
+* The rate of mutations per time is sampled from a user-parameterized [Uniform distribution](https://en.wikipedia.org/wiki/Uniform_distribution_(continuous))
+* Requirements:
+    * [TreeSwift](https://github.com/niemasd/TreeSwift)
+* Config Parameters:
+    * `tree_rate_min`: The desired Uniform distribution lower limit parameter *a*
+    * `tree_rate_max`: The desired Uniform distribution upper limit parameter *b*
