@@ -231,3 +231,12 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
 * Config Parameters:
     * `tree_rate_min`: The desired Uniform distribution lower limit parameter *a*
     * `tree_rate_max`: The desired Uniform distribution upper limit parameter *b*
+
+### **[TreeUnit_Weibull](../blob/master/modules/TreeUnit_Weibull.py)**
+* The rate of mutations per time is sampled from a user-parameterized [Weibull distribution](https://en.wikipedia.org/wiki/Weibull_distribution)
+* Requirements:
+    * [NumPy](http://www.numpy.org/)
+    * [TreeSwift](https://github.com/niemasd/TreeSwift)
+* Config Parameters:
+    * `tree_mutation_shape`: The desired Weibull distribution shape parameter *k*
+    * `tree_mutation_scale`: The desired Weibull distribution scale parameter *λ*
