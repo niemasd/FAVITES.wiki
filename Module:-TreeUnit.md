@@ -174,6 +174,14 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
     * `tree_mutation_mean`: The mean of the desired Normal (Gaussian) distribution
     * `tree_mutation_stdev`: The standard deviation of the desired Normal (Gaussian) distribution
 
+### **[TreeUnit_Pareto](../blob/master/modules/TreeUnit_Pareto.py)**
+* The rate of mutations per time is sampled from a user-parameterized [Pareto distribution](https://en.wikipedia.org/wiki/Pareto_distribution)
+* Requirements:
+    * [NumPy](http://www.numpy.org/)
+    * [TreeSwift](https://github.com/niemasd/TreeSwift)
+* Config Parameters:
+    * `tree_rate_shape`: The desired Pareto distribution shape parameter*λ*
+
 ### **[TreeUnit_Same](../blob/master/modules/TreeUnit_Same.py)**
 * No changes are made to the input tree
 * Requirements:
