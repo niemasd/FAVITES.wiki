@@ -2,7 +2,7 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
 
 ## List of Implementations
 ### **[TreeUnit_AutocorrelatedConstantIncrement](../blob/master/modules/TreeUnit_AutocorrelatedConstantIncrement.py)**
-* Each branch's length (in time units) is multiplied by a rate. The rate of a given branch is either equal to the rate of its parent with probability 1-*p* or is incremented or decremented by δ with probability *p*/2. The root edge has rate R0. The rates are bounded above and below by `rate_max` and `rate_min`, respectively.
+* Each branch's length (in time units) is multiplied by a rate. The rate of a given branch is either equal to the rate of its parent with probability 1-*p* or is incremented or decremented by *δ* with probability *p*/2. The root edge has rate R0. The rates are bounded above and below by `rate_max` and `rate_min`, respectively.
     * This model is described in [Sanderson, 1997](https://academic.oup.com/mbe/article/14/12/1218/1273011)
 * Requirements:
     * [TreeSwift](https://github.com/niemasd/TreeSwift)
