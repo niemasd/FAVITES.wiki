@@ -43,6 +43,15 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
     * `tree_rate_v `: The scaling constant *v*
     * `tree_rate_R0`: The mutation rate of the root branch
 
+### **[TreeUnit_Beta](../blob/master/modules/TreeUnit_Beta.py)**
+* The rate of mutations per time is sampled from a user-parameterized [Beta distribution](https://en.wikipedia.org/wiki/Beta_distribution)
+* Requirements:
+    * [NumPy](http://www.numpy.org/)
+    * [TreeSwift](https://github.com/niemasd/TreeSwift)
+* Config Parameters:
+    * `tree_mutation_a`: The *α* parameter of the desired Beta distribution
+    * `tree_mutation_stdev`: The *β* parameter of the desired Beta distribution
+
 ### **[TreeUnit_ChiSquared](../blob/master/modules/TreeUnit_ChiSquared.py)**
 * The rate of mutations per time is sampled from a user-parameterized [Chi-Squared distribution](https://en.wikipedia.org/wiki/Chi-squared_distribution)
 * Requirements:
