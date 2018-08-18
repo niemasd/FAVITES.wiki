@@ -128,6 +128,15 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
     * `tree_mutation_shape`: The desired Gumbel distribution location parameter *μ*
     * `tree_mutation_scale`: The desired Gumbel distribution scale parameter *β*
 
+### **[TreeUnit_InverseGaussian](../blob/master/modules/TreeUnit_InverseGaussian.py)**
+* The rate of mutations per time is sampled from a user-parameterized [Inverse Gaussian (Wald) distribution](https://en.wikipedia.org/wiki/Inverse_Gaussian_distribution)
+* Requirements:
+    * [NumPy](http://www.numpy.org/)
+    * [TreeSwift](https://github.com/niemasd/TreeSwift)
+* Config Parameters:
+    * `tree_mutation_mean`: The desired Inverse Gaussian (Wald) distribution mean *μ*
+    * `tree_mutation_shape`: The desired Inverse Gaussian (Wald) distribution shape parameter *λ*
+
 ### **[TreeUnit_Logistic](../blob/master/modules/TreeUnit_Logistic.py)**
 * The rate of mutations per time is sampled from a user-parameterized [Logistic distribution](https://en.wikipedia.org/wiki/Logistic_distribution)
 * Requirements:
@@ -171,8 +180,8 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
     * [NumPy](http://www.numpy.org/)
     * [TreeSwift](https://github.com/niemasd/TreeSwift)
 * Config Parameters:
-    * `tree_mutation_mean`: The mean of the desired Normal (Gaussian) distribution
-    * `tree_mutation_stdev`: The standard deviation of the desired Normal (Gaussian) distribution
+    * `tree_mutation_mean`: The desired Normal (Gaussian) distribution mean *μ*
+    * `tree_mutation_stdev`: The desired Normal (Gaussian) distribution standard deviation *σ*
 
 ### **[TreeUnit_Pareto](../blob/master/modules/TreeUnit_Pareto.py)**
 * The rate of mutations per time is sampled from a user-parameterized [Pareto distribution](https://en.wikipedia.org/wiki/Pareto_distribution)
