@@ -50,7 +50,7 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
     * [TreeSwift](https://github.com/niemasd/TreeSwift)
 * Config Parameters:
     * `tree_mutation_a`: The *α* parameter of the desired Beta distribution
-    * `tree_mutation_stdev`: The *β* parameter of the desired Beta distribution
+    * `tree_mutation_b`: The *β* parameter of the desired Beta distribution
 
 ### **[TreeUnit_ChiSquared](../blob/master/modules/TreeUnit_ChiSquared.py)**
 * The rate of mutations per time is sampled from a user-parameterized [Chi-Squared distribution](https://en.wikipedia.org/wiki/Chi-squared_distribution)
