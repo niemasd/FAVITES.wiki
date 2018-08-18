@@ -128,6 +128,15 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
     * `tree_mutation_shape`: The desired Gumbel distribution location parameter *μ*
     * `tree_mutation_scale`: The desired Gumbel distribution scale parameter *β*
 
+### **[TreeUnit_Logistic](../blob/master/modules/TreeUnit_Logistic.py)**
+* The rate of mutations per time is sampled from a user-parameterized [Logistic distribution](https://en.wikipedia.org/wiki/Logistic_distribution)
+* Requirements:
+    * [NumPy](http://www.numpy.org/)
+    * [TreeSwift](https://github.com/niemasd/TreeSwift)
+* Config Parameters:
+    * `tree_mutation_shape`: The desired Logistic distribution location parameter *μ*
+    * `tree_mutation_scale`: The desired Logistic distribution scale parameter *β*
+
 ### **[TreeUnit_LogNormal](../blob/master/modules/TreeUnit_LogNormal.py)**
 * The rate of mutations per time is sampled from a user-parameterized [Log-Normal distribution](https://en.wikipedia.org/wiki/Log-normal_distribution)
 * Requirements:
