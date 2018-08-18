@@ -99,7 +99,7 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
     * [NumPy](http://www.numpy.org/)
     * [TreeSwift](https://github.com/niemasd/TreeSwift)
 * Config Parameters:
-    * `tree_rate_scale`: The desired Exponential distribution scale parameter β = 1/λ
+    * `tree_rate_scale`: The desired Exponential distribution scale parameter *β* = 1/*λ*
 
 ### **[TreeUnit_F](../blob/master/modules/TreeUnit_F.py)**
 * The rate of mutations per time is sampled from a user-parameterized [F distribution](https://en.wikipedia.org/wiki/F-distribution)
