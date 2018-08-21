@@ -224,6 +224,17 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
     * `tree_rate_mode`: The desired Triangular distribution mode parameter *c*
     * `tree_rate_right`: The desired Triangular distribution upper limit parameter *b*
 
+### **[TreeUnit_TruncatedNormal](../blob/master/modules/TreeUnit_TruncatedNormal.py)**
+* The rate of mutations per time is sampled from a user-parameterized [Truncated Normal distribution](https://en.wikipedia.org/wiki/Truncated_normal_distribution)
+* Requirements:
+    * [SciPy](https://scipy.org/)
+    * [TreeSwift](https://github.com/niemasd/TreeSwift)
+* Config Parameters:
+    * `tree_mutation_loc`: The desired Truncated Normal distribution location parameter *μ*
+    * `tree_mutation_scale`: The desired Truncated Normal distribution scale parameter *σ*
+    * `tree_mutation_min`: The desired Truncated Normal distribution minimum parameter *a*
+    * `tree_mutation_max`: The desired Truncated Normal distribution maximum parameter *b*
+
 ### **[TreeUnit_Uniform](../blob/master/modules/TreeUnit_Uniform.py)**
 * The rate of mutations per time is sampled from a user-parameterized [Uniform distribution](https://en.wikipedia.org/wiki/Uniform_distribution_(continuous))
 * Requirements:
