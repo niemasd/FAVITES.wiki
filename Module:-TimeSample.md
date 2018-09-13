@@ -9,7 +9,7 @@ The **TimeSample** module chooses times at which a given individual in the Conta
     * None
 
 ### **[TimeSample_Gamma](../blob/master/modules/TimeSample_Gamma.py)**
-* Each sampling time of a given individual is chosen from a Gamma distribution of the individual's infection time window
+* Each sampling time of a given individual is chosen from a [Gamma distribution](https://en.wikipedia.org/wiki/Gamma_distribution) of the individual's infection time window
     * If the individual has multiple infection time windows (i.e., from recovery and reinfection), a single time window is chosen randomly with equal probability
     * The Truncated Normal distribution is in the window [0,1], and the user can move the mode of the underlying Normal distribution via the `ts_truncnorm_loc` parameter, and the user can scale the underlying Normal distribution via the `ts_truncnorm_scale` parameter (larger scale = longer tails)
 * Requirements:
@@ -62,7 +62,7 @@ The **TimeSample** module chooses times at which a given individual in the Conta
         * Use `""` for default
 
 ### **[TimeSample_TruncatedExponential](../blob/master/modules/TimeSample_TruncatedExponential.py)**
-* Each sampling time of a given individual is chosen from a Truncated Exponential distribution of the individual's infection time window
+* Each sampling time of a given individual is chosen from a [Truncated](https://en.wikipedia.org/wiki/Truncated_distribution) [Exponential distribution](https://en.wikipedia.org/wiki/Exponential_distribution) of the individual's infection time window
     * If the individual has multiple infection time windows (i.e., from recovery and reinfection), a single time window is chosen randomly with equal probability
 * Requirements:
     * [SciPy](https://www.scipy.org/)
@@ -70,7 +70,7 @@ The **TimeSample** module chooses times at which a given individual in the Conta
     * None
 
 ### **[TimeSample_TruncatedNormal](../blob/master/modules/TimeSample_TruncatedNormal.py)**
-* Each sampling time of a given individual is chosen from a Truncated Normal distribution of the individual's infection time window
+* Each sampling time of a given individual is chosen from a [Truncated Normal distribution](https://en.wikipedia.org/wiki/Truncated_normal_distribution) of the individual's infection time window
     * If the individual has multiple infection time windows (i.e., from recovery and reinfection), a single time window is chosen randomly with equal probability
     * The Truncated Normal distribution is in the window [0,1], and the user can move the mode of the underlying Normal distribution via the `ts_truncnorm_loc` parameter, and the user can scale the underlying Normal distribution via the `ts_truncnorm_scale` parameter (larger scale = longer tails)
 * Requirements:
@@ -82,7 +82,7 @@ The **TimeSample** module chooses times at which a given individual in the Conta
         * Larger values of `ts_truncnorm_scale` result in longer tails (equivalent of zooming out the distribution)
 
 ### **[TimeSample_Uniform](../blob/master/modules/TimeSample_Uniform.py)**
-* Each sampling time of a given individual is chosen from a uniform distribution of the individual's infection time window(s)
+* Each sampling time of a given individual is chosen from a [Uniform distribution](https://en.wikipedia.org/wiki/Uniform_distribution_(continuous)) of the individual's infection time window(s)
 * Requirements:
     * None
 * Config Parameters:
