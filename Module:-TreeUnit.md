@@ -15,7 +15,7 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
         * [Sanderson, 1997](https://academic.oup.com/mbe/article/14/12/1218/1273011) uses `tree_rate_R0 = 0.5*tree_rate_max`
 
 ### **[TreeUnit_AutocorrelatedExponential](../blob/master/modules/TreeUnit_AutocorrelatedExponential.py)**
-* Each branch's length (in time units) is multiplied by a rate that is sampled from an [exponential distribution](https://en.wikipedia.org/wiki/Exponential_distribution) whose mean is the rate of the parent branch
+* Each branch's length (in time units) is multiplied by a rate that is sampled from an [Exponential distribution](https://en.wikipedia.org/wiki/Exponential_distribution) whose mean is the rate of the parent branch
     * This model is described in [Aris-Brosou & Yang, 2002](https://academic.oup.com/sysbio/article/51/5/703/1678442)
 * Requirements:
     * [NumPy](http://www.numpy.org/)
