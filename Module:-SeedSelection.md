@@ -78,4 +78,3 @@ The **SeedSelection** module chooses which nodes in the [ContactNetwork](./Modul
     * Must use `TransmissionTimeSample_TransmissionFile` module
 * Config Parameters:
     * `transmission_network_file`: The desired transmission network, represented in the [FAVITES Transmission Network File Format](./File-Formats#transmission-network-file-format)
-    * `seed_file`: The desired seed nodes, represented in the [FAVITES Seed File Format](./File-Formats#seed-file-format)
