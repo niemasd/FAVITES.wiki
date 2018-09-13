@@ -11,7 +11,6 @@ The **TimeSample** module chooses times at which a given individual in the Conta
 ### **[TimeSample_Gamma](../blob/master/modules/TimeSample_Gamma.py)**
 * Each sampling time of a given individual is chosen from a [Gamma distribution](https://en.wikipedia.org/wiki/Gamma_distribution) of the individual's infection time window
     * If the individual has multiple infection time windows (i.e., from recovery and reinfection), a single time window is chosen randomly with equal probability
-    * The Truncated Normal distribution is in the window [0,1], and the user can move the mode of the underlying Normal distribution via the `ts_truncnorm_loc` parameter, and the user can scale the underlying Normal distribution via the `ts_truncnorm_scale` parameter (larger scale = longer tails)
 * Requirements:
     * [NumPy](http://www.numpy.org/)
 * Config Parameters:
