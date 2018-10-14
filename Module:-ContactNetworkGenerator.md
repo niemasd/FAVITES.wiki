@@ -78,6 +78,25 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
 * Config Parameters:
     * `num_cn_nodes`: Desired number of nodes in the contact network
 
+### **[ContactNetworkGenerator_ConnectedWattsStrogatz](../blob/master/modules/ContactNetworkGenerator_ConnectedWattsStrogatz.py)**
+* Implements the ContactNetworkGenerator using the [Newman-Watts-Strogatz model](https://doi.org/10.1016/S0375-9601(99)00757-4)
+    * The algorithm behind the WS model is as follows:
+        1. Create a ring over *n* nodes
+        2. Each node in the ring is connected with its *k* nearest neighbors (*k*-1 neighbors if *k* is odd)
+        3. Shortcuts are created by replacing some edges as follows:
+            * For each edge (*u*,*v*) in the underlying "*n*-ring with *k* nearest neighbors":
+                * With probability *p*, add a new edge (*u*,*w*) with a uniformly random choice of existing node *w*
+        4. The entire process is repeated until a connected graph results
+    * The resulting graphs are undirected
+* The contact network that was generated is written to a file named `contact_network.txt.gz` in the user-specified output directory
+* Requirements:
+    * [NetworkX](https://networkx.github.io/)
+* Config Parameters:
+    * `num_cn_nodes`: Desired number of nodes in the contact network (*n*)
+    * `cws_k`: Each node is connected to *k* nearest neighbors in ring topology
+    * `cws_prob`: The probability of rewiring each edge (*p*)
+    * `cws_tries`: The number of tries to generate the graph
+
 ### **[ContactNetworkGenerator_DegreeDistribution](../blob/master/modules/ContactNetworkGenerator_DegreeDistribution.py)**
 * Implements the ContactNetworkGenerator by generating a random graph with a user-given degree distribution
     * The resulting graphs are undirected
