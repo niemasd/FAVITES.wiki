@@ -181,19 +181,24 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
     * `rpg_p_out`: Probability of edges between groups
     * `d_or_u`: "d" if you want directed edges, or "u" if you want undirected edges
 
-### **[ContactNetworkGenerator_WattsStrogatz](../blob/master/modules/ContactNetworkGenerator_WattsStrogatz.py)**
-* Implements the ContactNetworkGenerator using the [Watts-Strogatz (WS) model](https://en.wikipedia.org/wiki/Watts_and_Strogatz_model)
-    * The algorithm behind the WS model is as follows:
-        1. Create a ring over *n* nodes
-        2. Each node in the ring is connected with its *k* nearest neighbors (*k*-1 neighbors if *k* is odd)
-        3. Shortcuts are created by replacing some edges as follows:
-            * For each edge (*u*,*v*) in the underlying "*n*-ring with *k* nearest neighbors":
-                * With probability *p*, replace it with a new edge (*u*,*w*) with a uniformly random choice of existing node *w*
+### **[ContactNetworkGenerator_BarabasiAlbert](../blob/master/modules/ContactNetworkGenerator_BarabasiAlbert.py)**
+* Implements the ContactNetworkGenerator using the [Barabási-Albert (BA) model](https://en.wikipedia.org/wiki/Barab%C3%A1si%E2%80%93Albert_model)
+    * Under the BA model, a graph of *n* nodes is grown by attaching new nodes each with *m* edges that are preferentially attached to existing nodes with high degree
     * The resulting graphs are undirected
 * The contact network that was generated is written to a file named `contact_network.txt.gz` in the user-specified output directory
 * Requirements:
     * [NetworkX](https://networkx.github.io/)
 * Config Parameters:
     * `num_cn_nodes`: Desired number of nodes in the contact network (*n*)
-    * `ws_k`: Each node is connected to *k* nearest neighbors in ring topology
-    * `ws_prob`: The probability of rewiring each edge (*p*)
+    * `num_edges_from_new`: The number of edges that are attached from new nodes to existing nodes (*m*)
+        * This number is roughly half the average node degree
+
+### **[ContactNetworkGenerator_RegularGraph](../blob/master/modules/ContactNetworkGenerator_RegularGraph.py)**
+* Implements the ContactNetworkGenerator using the [*k*-Regular Graph model](https://en.wikipedia.org/wiki/Regular_graph)
+    * The resulting graphs are undirected
+* The contact network that was generated is written to a file named `contact_network.txt.gz` in the user-specified output directory
+* Requirements:
+    * [NetworkX](https://networkx.github.io/)
+* Config Parameters:
+    * `num_cn_nodes`: Desired number of nodes in the contact network (*n*)
+    * `cn_degree`: The desired degree of each node in the contact network (*k*)
