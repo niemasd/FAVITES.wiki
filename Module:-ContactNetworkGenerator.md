@@ -107,6 +107,23 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
 * Config Parameters:
     * `contact_network_file`: Full path to the file storing the contact network, represented in the [FAVITES Contact Network File Format](./File-Formats#contact-network-file-format).
 
+### **[ContactNetworkGenerator_NewmanWattsStrogatz](../blob/master/modules/ContactNetworkGenerator_NewmanWattsStrogatz.py)**
+* Implements the ContactNetworkGenerator using the [Newman-Watts-Strogatz model](https://doi.org/10.1016/S0375-9601(99)00757-4)
+    * The algorithm behind the WS model is as follows:
+        1. Create a ring over *n* nodes
+        2. Each node in the ring is connected with its *k* nearest neighbors (*k*-1 neighbors if *k* is odd)
+        3. Shortcuts are created by replacing some edges as follows:
+            * For each edge (*u*,*v*) in the underlying "*n*-ring with *k* nearest neighbors":
+                * With probability *p*, add a new edge (*u*,*w*) with a uniformly random choice of existing node *w*
+    * The resulting graphs are undirected
+* The contact network that was generated is written to a file named `contact_network.txt.gz` in the user-specified output directory
+* Requirements:
+    * [NetworkX](https://networkx.github.io/)
+* Config Parameters:
+    * `num_cn_nodes`: Desired number of nodes in the contact network (*n*)
+    * `ws_k`: Each node is connected to *k* nearest neighbors in ring topology
+    * `ws_prob`: The probability of rewiring each edge (*p*)
+
 ### **[ContactNetworkGenerator_PANGEA](../blob/master/modules/ContactNetworkGenerator_PANGEA.py)**
 * Wrapper for [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
 * This is not supported in the Docker/Singularity images from FAVITES 1.1.11 onward
