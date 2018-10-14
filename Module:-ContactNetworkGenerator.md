@@ -121,8 +121,8 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
     * [NetworkX](https://networkx.github.io/)
 * Config Parameters:
     * `num_cn_nodes`: Desired number of nodes in the contact network (*n*)
-    * `ws_k`: Each node is connected to *k* nearest neighbors in ring topology
-    * `ws_prob`: The probability of rewiring each edge (*p*)
+    * `nws_k`: Each node is connected to *k* nearest neighbors in ring topology
+    * `nws_prob`: The probability of rewiring each edge (*p*)
 
 ### **[ContactNetworkGenerator_PANGEA](../blob/master/modules/ContactNetworkGenerator_PANGEA.py)**
 * Wrapper for [PANGEA.HIV.sim](https://github.com/olli0601/PANGEA.HIV.sim)
