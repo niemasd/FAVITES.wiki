@@ -166,6 +166,17 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
     * All `pangea_` parameters, which correspond to PANGEA.HIV.sim parameters (see entry in [FAVITES_ModuleList.json](../blob/master/modules/FAVITES_ModuleList.json) for complete list, and see PANGEA.HIV.sim help for details)
         * Use `""` for default
 
+### **[ContactNetworkGenerator_PowerlawClusterGraph](../blob/master/modules/ContactNetworkGenerator_PowerlawClusterGraph.py)**
+* Implements the ContactNetworkGenerator using the [Powerlaw Cluster Graph model](https://arxiv.org/ct?url=http%3A%2F%2Fdx.doi.org%2F10%252E1103%2FPhysRevE%252E65%252E026107&v=754924bd)
+    * The resulting graphs are undirected
+* The contact network that was generated is written to a file named `contact_network.txt.gz` in the user-specified output directory
+* Requirements:
+    * [NetworkX](https://networkx.github.io/)
+* Config Parameters:
+    * `num_cn_nodes`: Desired number of nodes in the contact network (*n*)
+    * `pcg_m`: The number of random edges to add for each new node (*m*)
+    * `pcg_p`: The probability of adding a triangle after adding a random edge (*p*)
+
 ### **[ContactNetworkGenerator_RandomPartitionGraph](../blob/master/modules/ContactNetworkGenerator_RandomPartitionGraph.py)**
 * Implements the ContactNetworkGenerator using the [Random Partition Graph](https://networkx.github.io/documentation/stable/reference/generated/networkx.generators.community.random_partition_graph.html)
 * The contact network that was generated is written to a file named `contact_network.txt.gz` in the user-specified output directory
