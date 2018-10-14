@@ -13,6 +13,21 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
     * `num_edges_from_new`: The number of edges that are attached from new nodes to existing nodes (*m*)
         * This number is roughly half the average node degree
 
+### **[ContactNetworkGenerator_BarabasiAlbertExtended](../blob/master/modules/ContactNetworkGenerator_BarabasiAlbertExtended.py)**
+* Implements the ContactNetworkGenerator using the [Extended Barabási-Albert (BA) model](https://doi.org/10.1103/PhysRevLett.85.5234)
+    * With *p* probability, *m* new edges are added to the graph, starting from randomly chosen existing nodes and attached preferentially at the other end
+    * With *q* probability, *m* existing edges are rewired by randomly choosing an edge and rewiring one end to a preferentially chosen node
+    * With (1−*p*−*q*) probability, *m* new nodes are added to the graph with edges attached preferentially
+    * When *p* = *q* = 0, the model behaves just like the Barabási–Albert model
+    * The resulting graphs are undirected
+* The contact network that was generated is written to a file named `contact_network.txt.gz` in the user-specified output directory
+* Requirements:
+    * [NetworkX](https://networkx.github.io/)
+* Config Parameters:
+    * `num_cn_nodes`: Desired number of nodes in the contact network (*n*)
+    * `num_edges_from_new`: The number of edges that are attached from new nodes to existing nodes (*m*)
+        * This number is roughly half the average node degree
+
 ### **[ContactNetworkGenerator_Barbell](../blob/master/modules/ContactNetworkGenerator_Barbell.py)**
 * Implements the ContactNetworkGenerator using the [Barbell Graph](https://en.wikipedia.org/wiki/Barbell_graph)
     * Two identical complete graphs *K*{*m1*} form the left and right bells and are connected by a path *P*{*m2*}.
