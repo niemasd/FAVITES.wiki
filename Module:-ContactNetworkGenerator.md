@@ -5,7 +5,7 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
 * Implements the ContactNetworkGenerator using the [Barabási-Albert (BA) model](https://en.wikipedia.org/wiki/Barab%C3%A1si%E2%80%93Albert_model)
     * Under the BA model, a graph of *n* nodes is grown by attaching new nodes each with *m* edges that are preferentially attached to existing nodes with high degree
     * The resulting graphs are undirected
-* The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
+* The contact network that was generated is written to a file named `contact_network.txt.gz` in the user-specified output directory
 * Requirements:
     * [NetworkX](https://networkx.github.io/)
 * Config Parameters:
@@ -17,7 +17,7 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
 * Implements the ContactNetworkGenerator using the [Barbell Graph](https://en.wikipedia.org/wiki/Barbell_graph)
     * Two identical complete graphs *K*{*m1*} form the left and right bells and are connected by a path *P*{*m2*}.
     * The resulting graphs are undirected
-* The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
+* The contact network that was generated is written to a file named `contact_network.txt.gz` in the user-specified output directory
 * Requirements:
     * [NetworkX](https://networkx.github.io/)
 * Config Parameters:
@@ -27,7 +27,7 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
 ### **[ContactNetworkGenerator_Caveman](../blob/master/modules/ContactNetworkGenerator_Caveman.py)**
 * Implements the ContactNetworkGenerator using the [Caveman Graph](http://mathworld.wolfram.com/CavemanGraph.html)
     * The resulting graphs are undirected
-* The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
+* The contact network that was generated is written to a file named `contact_network.txt.gz` in the user-specified output directory
 * Requirements:
     * [NetworkX](https://networkx.github.io/)
 * Config Parameters:
@@ -37,7 +37,7 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
 ### **[ContactNetworkGenerator_CavemanConnected](../blob/master/modules/ContactNetworkGenerator_CavemanConnected.py)**
 * Implements the ContactNetworkGenerator using the [Connected Caveman Graph](http://mathworld.wolfram.com/CavemanGraph.html)
     * The resulting graphs are undirected
-* The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
+* The contact network that was generated is written to a file named `contact_network.txt.gz` in the user-specified output directory
 * Requirements:
     * [NetworkX](https://networkx.github.io/)
 * Config Parameters:
@@ -47,7 +47,7 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
 ### **[ContactNetworkGenerator_CavemanRelaxed](../blob/master/modules/ContactNetworkGenerator_CavemanRelaxed.py)**
 * Implements the ContactNetworkGenerator using the [Relaxed Caveman Graph](https://networkx.github.io/documentation/networkx-1.10/reference/generated/networkx.generators.community.relaxed_caveman_graph.html)
     * The resulting graphs are undirected
-* The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
+* The contact network that was generated is written to a file named `contact_network.txt.gz` in the user-specified output directory
 * Requirements:
     * [NetworkX](https://networkx.github.io/)
 * Config Parameters:
@@ -58,7 +58,7 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
 ### **[ContactNetworkGenerator_Communities](../blob/master/modules/ContactNetworkGenerator_Communities.py)**
 * Implements the ContactNetworkGenerator such that each community in the graph is generated from a user-specified existing ContactNetworkGenerator implementation, and random edges are placed between the communities with some probability
     * The edges that connect individuals across communities are undirected
-* The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
+* The contact network that was generated is written to a file named `contact_network.txt.gz` in the user-specified output directory
 * Requirements:
     * [NumPy](http://www.numpy.org/)
     * Any requirements for any of the chosen ContactNetworkGenerator module implementations
@@ -72,16 +72,27 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
 ### **[ContactNetworkGenerator_Complete](../blob/master/modules/ContactNetworkGenerator_Complete.py)**
 * Implements the ContactNetworkGenerator using the [Complete Graph](https://en.wikipedia.org/wiki/Complete_graph)
     * The resulting graphs are undirected
-* The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
+* The contact network that was generated is written to a file named `contact_network.txt.gz` in the user-specified output directory
 * Requirements:
     * [NetworkX](https://networkx.github.io/)
 * Config Parameters:
     * `num_cn_nodes`: Desired number of nodes in the contact network
 
+### **[ContactNetworkGenerator_DegreeDistribution](../blob/master/modules/ContactNetworkGenerator_DegreeDistribution.py)**
+* Implements the ContactNetworkGenerator by generating a random graph with a user-given degree distribution
+    * The resulting graphs are undirected
+* The contact network that was generated is written to a file named `contact_network.txt.gz` in the user-specified output directory
+* Requirements:
+    * [NetworkX](https://networkx.github.io/)
+* Config Parameters:
+    * `cn_degree_distribution`: Desired degree distribution as a dictionary in which keys are degrees (positive integers) and values are counts (positive integers) denoting the number of individuals with a given degree
+    * `cn_tries`: The number of tries to generate the graph
+        * This function is not guaranteed to succeed. See the [NetworkX documentation](https://networkx.github.io/documentation/latest/reference/generated/networkx.generators.degree_seq.random_degree_sequence_graph.html) for more information
+
 ### **[ContactNetworkGenerator_ErdosRenyi](../blob/master/modules/ContactNetworkGenerator_ErdosRenyi.py)**
 * Implements the ContactNetworkGenerator using the [Erdős–Rényi (ER) model](https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93R%C3%A9nyi_model)
     * Under the ER model, each of the possible n(n-1)/2 undirected or n(n-1) directed edges is chosen with a probability *p*
-* The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
+* The contact network that was generated is written to a file named `contact_network.txt.gz` in the user-specified output directory
 * Requirements:
     * [NetworkX](https://networkx.github.io/)
 * Config Parameters:
@@ -125,7 +136,7 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
 
 ### **[ContactNetworkGenerator_RandomPartitionGraph](../blob/master/modules/ContactNetworkGenerator_RandomPartitionGraph.py)**
 * Implements the ContactNetworkGenerator using the [Random Partition Graph](https://networkx.github.io/documentation/stable/reference/generated/networkx.generators.community.random_partition_graph.html)
-* The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
+* The contact network that was generated is written to a file named `contact_network.txt.gz` in the user-specified output directory
 * Requirements:
     * [NetworkX](https://networkx.github.io/)
 * Config Parameters:
@@ -143,7 +154,7 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
             * For each edge (*u*,*v*) in the underlying "*n*-ring with *k* nearest neighbors":
                 * With probability *p*, replace it with a new edge (*u*,*w*) with a uniformly random choice of existing node *w*
     * The resulting graphs are undirected
-* The contact network that was generated is written to a file named `contact_network.txt` in the user-specified output directory
+* The contact network that was generated is written to a file named `contact_network.txt.gz` in the user-specified output directory
 * Requirements:
     * [NetworkX](https://networkx.github.io/)
 * Config Parameters:
