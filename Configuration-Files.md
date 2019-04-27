@@ -59,4 +59,4 @@ The configuration file is a JSON file containing all module implementation and p
 FAVITES has been used to perform simulation experiments in the following manuscripts:
 * Moshiri N, Ragonnet-Cronin M, Wertheim JO, Mirarab S. "FAVITES: simultaneous simulation of transmission networks, phylogenetic trees, and sequences." *Bioinformatics*. [doi:10.1093/bioinformatics/bty921](https://doi.org/10.1093/bioinformatics/bty921)
     * [All simulated data](https://gitlab.com/niemasd/favites-paper-final/tree/master/simulations)
-    * [Default parameterset](https://gitlab.com/niemasd/favites-paper-final/tree/master/simulations/HIV_FAVITES_DEFAULT)
+    * [Default study parameters](https://gitlab.com/niemasd/favites-paper-final/tree/master/simulations/HIV_FAVITES_DEFAULT)
