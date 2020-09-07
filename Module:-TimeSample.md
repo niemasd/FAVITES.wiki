@@ -8,6 +8,13 @@ The **TimeSample** module chooses times at which a given individual in the Conta
 * Config Parameters:
     * None
 
+### **[TimeSample_File](../blob/master/modules/TimeSample_File.py)**
+* Implements the TimeSample_File module such that the sample times are read from file
+* Requirements:
+    * Must use `NumTimeSample_File` module
+* Config Parameters:
+    * `sample_time_file`: Full path to the file storing the contact network, represented in the [FAVITES Sample Time File Format](./File-Formats#sample-time-file-format).
+
 ### **[TimeSample_Gamma](../blob/master/modules/TimeSample_Gamma.py)**
 * Each sampling time of a given individual is chosen from a [Gamma distribution](https://en.wikipedia.org/wiki/Gamma_distribution) of the individual's infection time window
     * If the individual has multiple infection time windows (i.e., from recovery and reinfection), a single time window is chosen randomly with equal probability
