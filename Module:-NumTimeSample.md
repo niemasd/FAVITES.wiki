@@ -1,6 +1,13 @@
 The **NumTimeSample** module chooses the number of times a given individual in the ContactNetwork will be sampled. See the [source code](../blob/master/modules/NumTimeSample.py) to see what is defined by the abstract class.
 
 ## List of Implementations
+### **[NumTimeSample_File](../blob/master/modules/NumTimeSample_File)**
+* Implements the NumTimeSample_File module such that the sample times are read from file
+* Requirements:
+    * None
+* Config Parameters:
+    * `sample_time_file`: Full path to the file storing the contact network, represented in the [FAVITES Sample Time File Format](./File-Formats#sample-time-file-format).
+
 ### **[NumTimeSample_Fixed](../blob/master/modules/NumTimeSample_Fixed.py)**
 * Each infected individual in the contact network is sampled a fixed user-specified number of times.
 * Requirements:
