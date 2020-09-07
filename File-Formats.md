@@ -56,3 +56,15 @@ Some modules may require that you pass in the desired seed nodes by file (the `s
 
     Eric
     Bill
+
+## Sample Time File Format
+The file format of sample times that can be used with FAVITES are in a simple tab-delimited format. Each line represents a single sample time via two tab-delimited attributes:
+
+1. The label of the node to be sampled
+2. The sample time
+
+Multiple sample times can be specified per person by simply having multiple lines for that person. Below is an example of this file format. Note that `<TAB>` is referring to a single tab character (i.e., `'\t'`).
+
+    Eric<TAB>1
+    Eric<TAB>2
+    Bill<TAB>3
