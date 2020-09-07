@@ -1,7 +1,7 @@
 The **NumTimeSample** module chooses the number of times a given individual in the ContactNetwork will be sampled. See the [source code](../blob/master/modules/NumTimeSample.py) to see what is defined by the abstract class.
 
 ## List of Implementations
-### **[NumTimeSample_File](../blob/master/modules/NumTimeSample_File)**
+### **[NumTimeSample_File](../blob/master/modules/NumTimeSample_File.py)**
 * Implements the NumTimeSample_File module such that the sample times are read from file
 * Requirements:
     * Must use `TimeSample_File` module
