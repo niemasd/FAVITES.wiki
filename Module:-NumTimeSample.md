@@ -4,7 +4,7 @@ The **NumTimeSample** module chooses the number of times a given individual in t
 ### **[NumTimeSample_File](../blob/master/modules/NumTimeSample_File.py)**
 * Implements the NumTimeSample_File module such that the sample times are read from file
 * Requirements:
-    * Must use `TimeSample_File` module
+    * Must use [TimeSample_File](../blob/master/modules/TimeSample_File.py) module
 * Config Parameters:
     * `sample_time_file`: Full path to the file storing the contact network, represented in the [FAVITES Sample Time File Format](./File-Formats#sample-time-file-format).
 
