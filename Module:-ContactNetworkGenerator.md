@@ -72,6 +72,26 @@ The **ContactNetworkGenerator** module creates an edge list representing the inp
     * `cave_clique_size`: Number of nodes in each clique
     * `cave_prob`: Probability of rewiring each edge
 
+### **[ContactNetworkGenerator_CCMnetPy](../blob/master/modules/ContactNetworkGenerator_CCMnetPy.py)**
+* Implements the ContactNetworkGenerator using [CCMnet_py](https://github.com/ravigoyalgit/CCMnet_py) ([Goyal *et al*., 2014](https://doi.org/10.1017/nws.2014.2))
+* The contact network that was generated is written to a file named `contact_network.txt.gz` in the user-specified output directory
+* Requirements:
+    * [NetworkX](https://networkx.github.io/)
+    * [NumPy](https://numpy.org/)
+    * [pandas](https://pandas.pydata.org/)
+* Config Parameters:
+    * `num_cn_nodes`: Desired number of nodes in the contact network (*n*)
+    * `network_stats`: List of network properties to include in the model. Options:
+        * `"Degree"`: Degree distribution
+        * `"Mixing"`: Mixing distribution
+        * `"Density"`: Network density (NOT IMPLEMENTED YET)
+        * `"DegMixing"`: Degree mixing matrix (NOT IMPLEMENTED YET)
+        * `"Triangles"`: Number of 3-cycles (NOT IMPLEMENTED YET)
+    * `prob_dists`: List of distributions associated with each network property listed in `network_stats`. Options:
+        * `"MultinomialPoisson"`: Multinomial Poisson distribution
+        * `"Normal"`: Normal distribution (NOT IMPLEMENTED YET)
+    * `prob_dist_params`: TODO CONTINUE HERE
+
 ### **[ContactNetworkGenerator_Communities](../blob/master/modules/ContactNetworkGenerator_Communities.py)**
 * Implements the ContactNetworkGenerator such that each community in the graph is generated from a user-specified existing ContactNetworkGenerator implementation, and random edges are placed between the communities with some probability
     * The edges that connect individuals across communities are undirected
