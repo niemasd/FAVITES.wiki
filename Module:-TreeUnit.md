@@ -164,8 +164,8 @@ The **TreeUnit** module converts a phylogenetic tree from units of time to units
     * `tree_rate_df `: The desired Chi-Squared distribution degrees of freedom parameter *df* (aka *k*)
     * `tree_rate_lambda `: The desired Chi-Squared distribution noncentrality parameter *λ*
 
-### **[TreeUnit_NoncentralF](../blob/master/modules/TreeUnit_F.py)**
-* The rate of mutations per time is sampled from a user-parameterized [*F*-distribution](https://en.wikipedia.org/wiki/Noncentral_F-distribution)
+### **[TreeUnit_NoncentralF](../blob/master/modules/TreeUnit_NoncentralF.py)**
+* The rate of mutations per time is sampled from a user-parameterized [Noncentral *F*-distribution](https://en.wikipedia.org/wiki/Noncentral_F-distribution)
 * Requirements:
     * [NumPy](http://www.numpy.org/)
     * [TreeSwift](https://github.com/niemasd/TreeSwift)
