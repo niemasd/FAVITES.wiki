@@ -32,6 +32,13 @@ The **TimeSample** module chooses times at which a given individual in the Conta
 * Config Parameters:
     * None
 
+### **[TimeSample_Infected](../blob/master/modules/TimeSample_Infected.py)**
+* All individuals are sampled (i.e., sequenced) once exactly at the moment they are first infected
+* Requirements:
+    * Must use [NumTimeSample_Once](../blob/master/modules/NumTimeSample_Once.py) module
+* Config Parameters:
+    * None
+
 ### **[TimeSample_None](../blob/master/modules/TimeSample_None.py)**
 * No individuals are ever sampled
 * Requirements:
